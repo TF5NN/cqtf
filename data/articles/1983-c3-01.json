@@ -1,0 +1,177 @@
+{
+  "issue": "1983-c3-01",
+  "pages": [1, 12],
+  "issue_meta": {
+    "date_text": "3. árgangur, 1. tölublað, júlí 1983",
+    "month": 7,
+    "editors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB"}],
+    "note": "Forsíða: teikning af refum við morselykil, „TF útileikarnir“, „CQ Tango Fox“, auglýsing um smíðasamkeppni ÍRA í tilefni fjarskiptaárs (verðlaun kr. 10.000) og merki alþjóða fjarskiptaársins 1983. Engir nafngreindir. Bls. 8 er auglýsing (Microtölvan); bls. 9–12 eru dagbókarblað, smækkað endurrit útileikareglna, kort af kallsvæðum og samantektarblað fyrir útileikana."
+  },
+  "officials": [
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 1983, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "formaður", "role_text": "formaður", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3SZ", "role": "varaformaður", "role_text": "varaformaður", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3JB", "role": "ritari", "role_text": "ritari", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3CC", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3LJ", "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Guðjón", "callsign": "TF3AC", "role": "varamaður", "role_text": "varamaður", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3DC", "role": "varamaður", "role_text": "varamaður", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3GV", "role": "annað", "role_text": "fjáröflunarnefnd", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3EKG", "role": "annað", "role_text": "fjáröflunarnefnd", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3OF", "role": "annað", "role_text": "fjáröflunarnefnd", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3BP", "role": "annað", "role_text": "fjarskiptaársnefnd", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3DC", "role": "annað", "role_text": "fjarskiptaársnefnd", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "annað", "role_text": "fjarskiptaársnefnd", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3YH", "role": "annað", "role_text": "fjarskiptaársnefnd", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3BP", "role": "annað", "role_text": "framkvæmdanefnd fjarskiptaársins", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3DC", "role": "annað", "role_text": "framkvæmdanefnd fjarskiptaársins", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": null, "callsign": "TF3YH", "role": "annað", "role_text": "framkvæmdanefnd fjarskiptaársins", "year": 1983, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Guðjón", "callsign": "TF3AC", "role": "annað", "role_text": "formaður diplómnefndar", "year": 1983, "year_end": null, "source": "grein", "page": 3},
+    {"name": null, "callsign": "TF3CW", "role": "annað", "role_text": "diplómnefnd", "year": 1983, "year_end": null, "source": "grein", "page": 3},
+    {"name": null, "callsign": "TF3JB", "role": "annað", "role_text": "diplómnefnd", "year": 1983, "year_end": null, "source": "grein", "page": 3},
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "annað", "role_text": "diplómnefnd", "year": 1983, "year_end": null, "source": "grein", "page": 3},
+    {"name": null, "callsign": "TF3DX", "role": "prófnefnd", "role_text": "formaður prófnefndar", "year": 1983, "year_end": null, "source": "grein", "page": 3},
+    {"name": null, "callsign": "TF3CW", "role": "annað", "role_text": "keppnisstjóri ÍRA", "year": 1983, "year_end": null, "source": "grein", "page": 5},
+    {"name": null, "callsign": "TF3CC", "role": "annað", "role_text": "tæknistjóri ÍRA", "year": 1983, "year_end": null, "source": "grein", "page": 6}
+  ],
+  "review": [
+    {
+      "page": 4,
+      "kind": "ósamræmi",
+      "text": "Skilafrestur dagbóka í útileikunum er prentaður „1985“ en á líklega að vera 1983."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Bréf að vestan",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Kristinn Andersen, TF3KX/W4, skrifar frá Nashville í Tennessee um sked-tíma við íslenska amatöra á 20 m (TF3KG, N1TF, TF3UA, TF3IRA) og um hlustun á útvarp Reykjavík frá Gufunesi á 13797 kHz frá mars til júní, með eigin læsileikakvarða. Hann smíðar CW-QRP sendiviðtæki og vonast til að ná Íslandi í útileikunum.",
+      "authors": [{"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Sæmi", "callsign": "TF3UA"},
+        {"name": null, "callsign": "N1TF"},
+        {"name": null, "callsign": "TF3KG"}
+      ],
+      "callsigns": ["TF3KX", "TF3UA", "N1TF", "TF3KG", "TF3IRA", "W4VSV"],
+      "tags": ["bréf", "Bandaríkin", "20 m", "sked", "skilyrði", "Gufunes"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Textalag: „NITF“ lesið N1TF; kvarðinn hefur tvisvar „R=5“ (á að vera R=3 í fyrra skiptið)."
+    },
+    {
+      "title": "Fréttir",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Stjórn ÍRA kjörin á aðalfundi í febrúar 1983 og nefndir (fjáröflunarnefnd, fjarskiptaársnefnd). Á vorönn voru sjö fundir, þar af fimm fræðslufundir. Félagsfundur 24. mars samþykkti tillögur fjarskiptaársnefndar: framkvæmdanefnd, tímaáætlun fyrir fjarskiptaárið 1983 og smíðasamkeppni um nýliðasendiviðtæki; verðlaun einnig veitt í fimmtu útileikunum.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Kristján Benediktsson", "callsign": "TF3KB"},
+        {"name": null, "callsign": "TF3SZ"},
+        {"name": null, "callsign": "TF3JB"},
+        {"name": null, "callsign": "TF3CC"},
+        {"name": null, "callsign": "TF3LJ"},
+        {"name": "Guðjón", "callsign": "TF3AC"},
+        {"name": null, "callsign": "TF3DC"},
+        {"name": null, "callsign": "TF3GV"},
+        {"name": null, "callsign": "TF3EKG"},
+        {"name": null, "callsign": "TF3OF"},
+        {"name": null, "callsign": "TF3BP"},
+        {"name": null, "callsign": "TF3YH"}
+      ],
+      "callsigns": ["TF3KB", "TF3SZ", "TF3JB", "TF3CC", "TF3LJ", "TF3AC", "TF3DC", "TF3GV", "TF3EKG", "TF3OF", "TF3BP", "TF3YH", "TF3-028"],
+      "tags": ["aðalfundur", "stjórn", "nefndir", "fjarskiptaár", "félagsfundur", "fræðslufundir"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Fréttir af IRAA-viðurkenningunni og amatörprófum eru sérfærslur. „TF30F“ lesið TF3OF. TF3-028 (hlustaranúmer) kjörinn í framkvæmdanefnd."
+    },
+    {
+      "title": "Íslenska viðurkenningin IRAA",
+      "title_inferred": true,
+      "type": "keppnir",
+      "summary": "Íslenska viðurkenningarskjalið IRAA (The Icelandic Radio Amateurs Award) er komið út. Diplómnefnd undir forystu Guðjóns, TF3AC, sem sá um prentun, vann að málinu ásamt TF3CW, TF3JB og TF3KB, sem annaðist teikningu og uppsetningu.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Guðjón", "callsign": "TF3AC"},
+        {"name": null, "callsign": "TF3CW"},
+        {"name": null, "callsign": "TF3JB"},
+        {"name": "Kristján Benediktsson", "callsign": "TF3KB"}
+      ],
+      "callsigns": ["TF3AC", "TF3CW", "TF3JB", "TF3KB"],
+      "tags": ["viðurkenningar", "IRAA", "diplómnefnd"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Hluti af fréttadálkinum „Fréttir“."
+    },
+    {
+      "title": "Amatörpróf",
+      "title_inferred": true,
+      "type": "námskeið",
+      "summary": "Nýliðapróf 28. maí 1983 í umsjá prófnefndar: fjórir þreyttu og einn stóðst, Jón Ingvar Óskarsson. A- og T-próf voru haldin í Reykjavík og á Akureyri 25. júní með fulltrúum ÍRA (TF3DX, TF5GW) viðstöddum; C-próf fyrirhugað í september.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Jón Ingvar Óskarsson", "callsign": null},
+        {"name": null, "callsign": "TF3DX"},
+        {"name": null, "callsign": "TF5GW"}
+      ],
+      "callsigns": ["TF3DX", "TF5GW"],
+      "tags": ["próf", "nýliðapróf", "prófnefnd", "Akureyri"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Hluti af fréttadálkinum „Fréttir“."
+    },
+    {
+      "title": "Fimmtu TF útileikarnir 1983",
+      "title_inferred": true,
+      "type": "keppnir",
+      "summary": "Breyttar reglur fimmtu TF útileikanna um verslunarmannahelgina 30.–31. júlí 1983: nú eru gefin stig fyrir QTC-skilaboð og viðbótarupplýsingar, bönd skiptast í 160 m, 80 m og önnur, nýr margfaldari fyrir burðarstöðvar og tveir flokkar. Dagbókum skal skila til keppnisstjóra TF3CW; einnig sked-tímar á 3710 kHz.",
+      "authors": [],
+      "mentioned": [{"name": null, "callsign": "TF3CW"}],
+      "callsigns": ["TF3CW"],
+      "tags": ["útileikar", "keppnisreglur", "QTC", "160 m", "80 m", "verslunarmannahelgi"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 5,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Skiladagur prentaður „15. sept. 1985“ (á líklega að vera 1983). Neðst á bls. 5 smáauglýsing: Kenwood TS-520 til sölu. Eyðublöð (dagbókarblað bls. 9, samantektarblað bls. 12), smækkað endurrit reglnanna (bls. 10) og kort af kallsvæðum (bls. 11) fylgja."
+    },
+    {
+      "title": "Tæknimál",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Spennumargfaldari úr venjulegum CMOS-hliðum, díóðum og þéttum („díóðu hleðslupumpa“), byggt á grein í ETI í apríl 1983: spennutvöföldun, ±10 V og rás sem gefur 2 mA við 433 V, með ráðum um díóður (1N4148), þéttastærðir og tíðni.",
+      "authors": [{"name": null, "callsign": "TF3CC", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3CC"],
+      "tags": ["smíði", "spennumargfaldari", "CMOS", "aflgjafi"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Undirritað „73 de TF3CC tæknistjóri ÍRA“."
+    },
+    {
+      "title": "Smíðasamkeppni ÍRA í tilefni fjarskiptaárs",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Stjórn ÍRA kynnir samkeppni um hönnun og smíði einfalds og ódýrs sendiviðtækis fyrir nýliða í tilefni alþjóða fjarskiptaársins 1983. Skilafrestur er 31. desember 1983, verðlaun alls 10.000 kr., dómnefnd skipuð 1984 metur tækin eftir sjö atriðum og verðlaun afhent á aðalfundi 1984.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["smíðasamkeppni", "fjarskiptaár", "sendiviðtæki", "nýliðar", "smíði"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": "Í nafni stjórnar ÍRA."
+    }
+  ]
+}

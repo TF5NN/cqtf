@@ -1,0 +1,204 @@
+{
+  "issue": "1988-c6-02",
+  "pages": [1, 8],
+  "issue_meta": {
+    "date_text": "2. tbl. 1988",
+    "month": 3,
+    "editors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB"}],
+    "note": "6. árgangur; á forsíðu stendur „Fréttabréf 2/88“. Forsíðan sýnir teikningar nemenda af hljóðlíkjum morsestafa (S, I, E, F, Ð, U, V, H), sem Jón Arason gerði samkvæmt bls. 4; enginn nafngreindur á forsíðunni sjálfri. Mánuður ályktaður: aðalfundurinn 18. febrúar og atburðir 3.–10. mars eru liðnir en námskeið 21. mars fram undan. Auglýsingar á bls. 5 (Allt mögulegt, Laugavegi 134) og bls. 8 (Yaesu loftnetssnúningar, Hljóðtækni TF3JB)."
+  },
+  "officials": [
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 1988, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "formaður", "role_text": "formaður", "year": 1988, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Bjarni Magnússon", "callsign": "TF3BM", "role": "meðstjórnandi", "role_text": "í stjórn", "year": 1988, "year_end": 1989, "source": "aðalfundur", "page": 3},
+    {"name": "Heimir Þór Sverrisson", "callsign": "TF3ANT", "role": "meðstjórnandi", "role_text": "í stjórn", "year": 1988, "year_end": 1989, "source": "aðalfundur", "page": 3},
+    {"name": "Þórður Ívarsson", "callsign": "TF3PXT", "role": "meðstjórnandi", "role_text": "í stjórn", "year": 1988, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Stefán Arndal", "callsign": "TF3SA", "role": "meðstjórnandi", "role_text": "í stjórn", "year": 1988, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Sæmundur Þorsteinsson", "callsign": "TF3UA", "role": "varamaður", "role_text": "varamaður", "year": 1988, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Jakob Helgason", "callsign": "TF3EJN", "role": "varamaður", "role_text": "varamaður", "year": 1988, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Guðjón Einarsson", "callsign": "TF3AC", "role": "endurskoðandi", "role_text": "endurskoðandi", "year": 1988, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Ásbjörn Harðarson", "callsign": "TF3ATT", "role": "endurskoðandi", "role_text": "endurskoðandi", "year": 1988, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Óskar Sverrisson", "callsign": "TF3DC", "role": "endurskoðandi", "role_text": "varaendurskoðandi", "year": 1988, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Guðjón Einarsson", "callsign": "TF3AC", "role": "annað", "role_text": "formaður diplómnefndar", "year": 1988, "year_end": null, "source": "aðalfundur", "page": 3}
+  ],
+  "review": [
+    {
+      "page": 3,
+      "kind": "leiðrétt",
+      "text": "Kallmerki leiðrétt: TP3PXT/TP3SA → TF3PXT/TF3SA."
+    },
+    {
+      "page": null,
+      "kind": "óvíst",
+      "text": "Frásögn af stjórnarkjöri segir ekki hvaða embætti hver nýr stjórnarmaður fékk. Þeir eru skráðir meðstjórnendur, og þeir tveir sem voru kjörnir til tveggja ára með lokaár 1989."
+    },
+    {
+      "page": 6,
+      "kind": "óvíst",
+      "text": "Ekki ljóst hvort YB0AQL er kallmerki Irisar eða Lloyds Colvin (og YB0AQM hins)."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Okkur virðist...",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Leiðari með vangaveltum um hvar radíóamatörar voru fyrir daga radíósins og hvar þeir verða í framtíðinni. Vitnað er í stefnumarkandi samþykkt aðalfundar ÍRA 1988 um að efla amatörradíó til sjálfsþjálfunar í tækni, einkum meðal ungs fólks, rannsóknir, neyðarfjarskipti og radíóíþróttir.",
+      "authors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3KB"],
+      "tags": ["amatörradíó", "framtíðin", "stefnumótun", "aðalfundur"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Undirritað (TF3KB); nafn úr haus blaðsins."
+    },
+    {
+      "title": "Námskeið til nýliðaprófs, í pakkvaki og til A-prófs",
+      "title_inferred": true,
+      "type": "námskeið",
+      "summary": "Tilkynning um ný námskeið: nýliðanámskeið hefst 21. mars 1988 (10 skipti, hljóðlíkisaðferð í morsi) og pakkaradíónámskeið hefst sama dag (4 síðdegi, verklegt með Kantronics KAM og PAC-COM TNC-200). Námskeið til A-prófs er orðið líklegra.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["nýliðanámskeið", "pakkaradíó", "A-próf", "morse"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Aðalfundur Í.R.A.",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Aðalfundur ÍRA var haldinn 18. febrúar 1988 á Hótel Loftleiðum. Samþykktar voru lagabreytingar: endurskoðuð markmið í samræmi við IARU, kjörgengi hlustara rýmkað og umsækjendur skulu samþykkja markmiðin. TF3KB var kjörinn formaður og í stjórn TF3BM, TF3ANT, TF3PXT og TF3SA; félagsgjald 1500 kr.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Þorvaldur Stefánsson", "callsign": "TF6PS"},
+        {"name": "Kristján Benediktsson", "callsign": "TF3KB"},
+        {"name": "Bjarni Magnússon", "callsign": "TF3BM"},
+        {"name": "Heimir Þór Sverrisson", "callsign": "TF3ANT"},
+        {"name": "Þórður Ívarsson", "callsign": "TF3PXT"},
+        {"name": "Stefán Arndal", "callsign": "TF3SA"},
+        {"name": "Sæmundur Þorsteinsson", "callsign": "TF3UA"},
+        {"name": "Jakob Helgason", "callsign": "TF3EJN"},
+        {"name": "Guðjón Einarsson", "callsign": "TF3AC"},
+        {"name": "Ásbjörn Harðarson", "callsign": "TF3ATT"},
+        {"name": "Óskar Sverrisson", "callsign": "TF3DC"}
+      ],
+      "callsigns": ["TF6PS", "TF3KB", "TF3BM", "TF3ANT", "TF3PXT", "TF3SA", "TF3UA", "TF3EJN", "TF3AC", "TF3ATT", "TF3DC"],
+      "tags": ["aðalfundur", "lagabreytingar", "stjórn", "markmið", "félagsgjöld"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „QSP...“. Prentað „TP3PXT“ og „TP3SA“ (= TF3PXT, TF3SA). Á fundinum var sýnd kvikmyndin „Amateur Radio's New Frontier“ í eigu TF6PS. Tillagan um IRA Zone-40 Award er sér færsla."
+    },
+    {
+      "title": "IRA Zone-40 Award",
+      "title_inferred": true,
+      "type": "keppnir",
+      "summary": "Á aðalfundi 1988 lagði Guðjón Einarsson, TF3AC, formaður diplómnefndar, fram nýtt íslenskt viðurkenningarskjal, IRA Zone-40 Award, unnið með aðstoð TF5BW. Það fæst fyrir sambönd við öll DXCC-lönd í CQ-svæði 40 (TF, OX, JX, JW, UA1-Franz Josef Land); íslenskar stöðvar þurfa að auki 15 TF-stöðvar.",
+      "authors": [],
+      "mentioned": [{"name": "Guðjón Einarsson", "callsign": "TF3AC"}, {"name": "Brynjólfur Jónsson", "callsign": "TF5BW"}],
+      "callsigns": ["TF3AC", "TF5BW"],
+      "tags": ["viðurkenningar", "diplómur", "CQ-svæði 40", "aðalfundur"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Hluti af frásögn af aðalfundinum í dálkinum „QSP...“."
+    },
+    {
+      "title": "Hljóðlíkin í morsinu",
+      "title_inferred": false,
+      "type": "námskeið",
+      "summary": "Lýsing á hljóðlíkisaðferðinni við morsekennslu: hver stafur er kenndur með stuttri sögu sem endar á orðum í sama takti og stafurinn, t.d. „FÍLL Í FÝLU“ fyrir F, ásamt æfingum sem virkja sjón, heyrn, snertingu og hreyfingu. Teikningarnar á forsíðunni gerði Jón Arason, þátttakandi á nýliðanámskeiði.",
+      "authors": [],
+      "mentioned": [{"name": "Jón Arason", "callsign": null}],
+      "callsigns": [],
+      "tags": ["morse", "hljóðlíkisaðferð", "kennsla", "nýliðanámskeið"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „QSP...“."
+    },
+    {
+      "title": "Félagsheimilið",
+      "title_inferred": true,
+      "type": "félagsstarf",
+      "summary": "Uppbygging félagsheimilisins miðar með hjálp sjálfboðaliða: Baldvin Þórarinsson hellulagði og innréttaði kjallarann, TF3SA útvegaði bókahillur og sófa, TF3JO smíðaði QSL-skáp, TF3PXT sá um tvo rafmagnsstaura fyrir loftnet með TF3LJ og Elíasi H. Árnasyni, sem útvegaði einnig tússtöflu, og TF3GBN vinnur að bættri aðkomu.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Baldvin Þórarinsson", "callsign": null},
+        {"name": "Stefán Arndal", "callsign": "TF3SA"},
+        {"name": "Jóhannes Pétursson", "callsign": "TF3JO"},
+        {"name": "Þórður Ívarsson", "callsign": "TF3PXT"},
+        {"name": "Loftur E. Jónasson", "callsign": "TF3LJ"},
+        {"name": "Elías H. Árnason", "callsign": null},
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GBN"}
+      ],
+      "callsigns": ["TF3-033", "TF3SA", "TF3JO", "TF3PXT", "TF3LJ", "TF3GBN"],
+      "tags": ["félagsaðstaða", "félagsheimili", "sjálfboðaliðar", "loftnet", "QSL"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „QSP...“. Baldvin Þórarinsson er með hlustendanúmerið TF3-033."
+    },
+    {
+      "title": "Pakkvaknámskeið TF3KB",
+      "title_inferred": true,
+      "type": "námskeið",
+      "summary": "Pakkaradíónámskeið TF3KB hófst 6. febrúar 1988 með sjö þátttakendum; farið var yfir AX.25, OSI-líkanið, endurvarpa, NET/ROM, KA-NODE og TCP/IP og Carlos J. Acevedo, KA3KIW, á Keflavíkurflugvelli hélt gestafyrirlestur. Níu Kantronics KAM tæki eru í pöntun og nefnd eru PK-232 og Digicom-forritið fyrir Commodore C-64.",
+      "authors": [],
+      "mentioned": [{"name": "Kristján Benediktsson", "callsign": "TF3KB"}, {"name": "Carlos J. Acevedo", "callsign": "KA3KIW"}, {"name": "Stefán Arndal", "callsign": "TF3SA"}],
+      "callsigns": ["TF3KB", "KA3KIW", "TF3SA"],
+      "tags": ["pakkaradíó", "AX.25", "námskeið", "TNC", "tölvur"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „QSP...“."
+    },
+    {
+      "title": "Spáð í ... DX",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Fjallað er um tölvupósthólf á pakkaradíói sem nýja leið til að fá DX-fréttir og fréttabréf, og að CQ TF verði líklega fáanlegt á tölvuformi. DX-fréttir: Vestur-Sahara (S0) kemur á DXCC-listann, Bouvet-tilraun SM7DSE (3Y0FP) mistókst, Colvin-hjónin eru í Jakarta, BY-stöðvar í Kína, KH1-leiðangur og TF3YH kominn heim frá Kanada.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Kent", "callsign": "SM7DSE"},
+        {"name": "Iris Colvin", "callsign": "YB0AQL"},
+        {"name": "Lloyd Colvin", "callsign": "YB0AQM"},
+        {"name": "Jim", "callsign": "VK9NS"},
+        {"name": "Yngvi Harðarson", "callsign": "TF3YH"}
+      ],
+      "callsigns": ["S0RASD", "SM7DSE", "3Y0FP", "YB0AQL", "YB0AQM", "BY1QH", "BY4RB", "VK9NS", "T30JS", "TF3YH"],
+      "tags": ["DX", "pakkaradíó", "tölvupósthólf", "DXCC", "Bouvet", "KH1"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 7,
+      "printed_page_start": 6,
+      "confidence": "medium",
+      "notes": "Óundirritað. Ekki ljóst hvort YB0AQL er kallmerki Irisar eða Lloyds (prentað „Iris og Lloyd Colvin … YB0AQL og YB0AQM“). Frásögnin af skíðaleiðangrinum yfir norðurpólinn er sér færsla. TF3JB minnir (V-071) að kallmerki Irisar hafi endað á L, þ.e. YB0AQL (sbr. YL), og Lloyds þá YB0AQM."
+    },
+    {
+      "title": "Skíðaleiðangur yfir norðurpólinn",
+      "title_inferred": true,
+      "type": "dx",
+      "summary": "Þrettán kanadískir og sovéskir skíðamenn lögðu af stað 3. mars 1988 frá Sovétríkjunum til Kanada yfir norðurpólinn, um 2000 km á 90–100 dögum, með amatörfjarskipti. Staðsetning er ákvörðuð um SARSAT/COSPAS og send um UoSAT-OSCAR 11 á 145,825 MHz; fastar stöðvar eru m.a. EX0KP, CI8C, EK0QCG og 4K0DCG, og gerður var gagnkvæmnissamningur.",
+      "authors": [],
+      "mentioned": [{"name": "Leonid Labutin", "callsign": "UA3CR"}, {"name": "Dimitri Shparo", "callsign": "UA3AJH"}, {"name": "Richard Weber", "callsign": "VE8RW"}],
+      "callsigns": ["UA3CR", "EX0KP", "CI8C", "EK0QCG", "4K0DCG", "UA3AJH", "VE8RW"],
+      "tags": ["leiðangur", "norðurpóllinn", "gervitungl", "UoSAT-OSCAR 11", "20 m", "Sovétríkin"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 7,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „Spáð í ... DX“; upplýsingar sóttar í pakkaradíópósthólf."
+    }
+  ]
+}

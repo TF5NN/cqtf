@@ -1,0 +1,244 @@
+{
+  "issue": "1966-d3-01",
+  "pages": [1, 32],
+  "issue_meta": {
+    "date_text": "3. tbl. 1966, janúar",
+    "month": 1,
+    "editors": [{"name": "Ágúst H. Bjarnason", "callsign": "TF3OM"}],
+    "note": "Á forsíðu stendur „3. TBL. JAN. 1966 3. ÁR“ (í issues.json skráð sem 1. tbl.). Aukablað sem gefið var út að tillögu á félagsfundi; nær allt efnið fjallar um ósk björgunarsveita um afnot af tíðninni 3505 kc. Forsíðan er skopmynd með vísu eftir TF3KB. Ritstjóri samkvæmt stjórnarlista á bls. 30. Síða 32 er Philips-auglýsing (Snorri P. B. Arnar)."
+  },
+  "officials": [
+    {"name": "Jón Þ. Jónsson", "callsign": "TF3JA", "role": "formaður", "role_text": "formaður", "year": 1966, "year_end": null, "source": "haus", "page": 30},
+    {"name": "Garðar Gíslason", "callsign": "TF3IC", "role": "varaformaður", "role_text": "varaformaður", "year": 1966, "year_end": null, "source": "haus", "page": 30},
+    {"name": "Carl J. Eiríksson", "callsign": "TF3CJ", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 1966, "year_end": null, "source": "haus", "page": 30},
+    {"name": "Hallgrímur Steinarsson", "callsign": "TF3HS", "role": "ritari", "role_text": "ritari", "year": 1966, "year_end": null, "source": "haus", "page": 30},
+    {"name": "Guðjón Einarsson", "callsign": null, "role": "annað", "role_text": "spjaldskrárritari", "year": 1966, "year_end": null, "source": "haus", "page": 30},
+    {"name": "Ágúst H. Bjarnason", "callsign": "TF3OM", "role": "ritstjóri", "role_text": "ritstjóri TF", "year": 1966, "year_end": null, "source": "haus", "page": 30},
+    {"name": "Vilhjálmur Þ. Kjartansson", "callsign": "TF3DX", "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 1966, "year_end": null, "source": "haus", "page": 30},
+    {"name": "Ásgeir Magnússon", "callsign": "TF3AB", "role": "QSL-stjóri", "role_text": "QSL manager", "year": 1966, "year_end": null, "source": "haus", "page": 30}
+  ],
+  "review": [
+    {
+      "page": 1,
+      "kind": "ósamræmi",
+      "text": "Á forsíðu stendur „3. TBL. JAN. 1966“ en á vef ÍRA er blaðið skráð sem 1. tbl."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Ávarp formanns",
+      "title_inferred": true,
+      "type": "leiðari",
+      "summary": "Formaðurinn óskar félögum gleðilegs árs og kynnir nýja stjórn. Hann rekur ósk þriggja björgunarsveita um afnot af 3505 kc, sem félagsfundur frestaði, og segir að blaðið sé gefið út til að ræða málið. Flugbjörgunarsveitin hyggst nú sækja um 3495 kc og hugsanlegt er að ÍRA stofni hjálpardeild.",
+      "authors": [{"name": "Jón Þ. Jónsson", "callsign": "TF3JA", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3JA"],
+      "tags": ["neyðarfjarskipti", "björgunarsveitir", "3505 kc", "80 m", "stjórn"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Hefst á „Kæru félagar“; undirritað „TF3JA formaður“, nafn úr stjórnarlista á bls. 30. Á eftir greininni er stutt aðsend vísa, „Vinnubrögð“ (ekki skráð sérstaklega)."
+    },
+    {
+      "title": "Nýjar reglur um leyfi radíóáhugamanna",
+      "title_inferred": true,
+      "type": "reglur",
+      "summary": "Nýjar leyfisreglur sem tóku gildi um áramótin 1965/66 skipta leyfum í A-, B- og C-leyfi með mismunandi hámarksafli (A: 50 W, eingöngu A1). Stjórnin fékk m.a. fram styttingu A-leyfistímans í hálft ár, 17 ára lágmarksaldur fyrir B-leyfi og 250 W fyrir C-leyfi; við bætast 3775–3800 kc og tal á 7040–7100 kc, en SSB er ekki leyft á B-leyfi.",
+      "authors": [{"name": "Jón Þ. Jónsson", "callsign": "TF3JA", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3JA"],
+      "tags": ["leyfisreglur", "leyfi", "Póst- og símamálastjórnin", "SSB", "80 m", "40 m"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Seinni hluti ávarps formanns, skráður sérstaklega vegna efnisins."
+    },
+    {
+      "title": "Amatörar og fjarskiptamál",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Carl J. Eiríksson rekur meðferð beiðni Flugbjörgunarsveitarinnar, Hjálparsveitar skáta og Slysavarnafélagsins um afnot af 3505 kc á aðalfundi 11. des., stjórnarfundi 16. des. og félagsfundi 19. des. 1965, þar sem málinu var frestað. Hann færir rök fyrir samstarfinu, vitnar í erlendar reglugerðir, ARRL-handbókina og ræðu Herberts Hoover yngri, formanns ARRL, og birtir sérbókun Einars Pálssonar.",
+      "authors": [{"name": "Carl J. Eiríksson", "callsign": "TF3CJ", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Gunnar Jóhannesson", "callsign": "TF3GU"},
+        {"name": "Sveinn Guðmundsson", "callsign": "TF3SG"},
+        {"name": "Einar Pálsson", "callsign": "TF3EA"},
+        {"name": "Vilhjálmur Þ. Kjartansson", "callsign": "TF3DX"},
+        {"name": "Þorvaldur Mawby", "callsign": null},
+        {"name": "Garðar Gíslason", "callsign": "TF3IC"},
+        {"name": "Jón Þ. Jónsson", "callsign": "TF3JA"},
+        {"name": "Jóhann Löve", "callsign": null},
+        {"name": "Ragnar Otterstad", "callsign": "LA5HE"},
+        {"name": "Björn Staib", "callsign": null},
+        {"name": "Herbert Hoover Jr.", "callsign": null},
+        {"name": "Hiram Percy Maxim", "callsign": null}
+      ],
+      "callsigns": ["TF3CJ", "TF3GU", "TF3SG", "TF3EA", "TF3DX", "TF3IC", "TF3JA", "LA5HE", "LI2C"],
+      "tags": ["neyðarfjarskipti", "björgunarsveitir", "3505 kc", "félagsfundur", "ARRL", "RACES", "tíðnimál", "ITU"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 18,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Löng grein; inniheldur þýðingu á meginhluta ræðu Herberts Hoover yngri (1. sept. 1965) og sérbókun og dagskrártillögu Einars Pálssonar. Kallmerki Sveins, Einars og Jóns fengin annars staðar úr heftinu."
+    },
+    {
+      "title": "Viðskipti við hjálparsveitir á 3505",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Sveinn Guðmundsson, TF3SG, telur að fara verði varlega í að hleypa hjálparsveitum á aðalkallbylgju amatöra og að amatörar eigi eingöngu að skipta við amatöra. Hann leggur til að amatörar í hjálparsveitum skipuleggi samband við félaga sína og að sótt verði um rýmri reglur um hreyfanlegar stöðvar og þriðja aðila; einnig fjallar hann um atkvæðisrétt félagsmanna án sendileyfis.",
+      "authors": [{"name": "Sveinn Guðmundsson", "callsign": "TF3SG", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Einar Pálsson", "callsign": "TF3EA"}
+      ],
+      "callsigns": ["TF3SG", "TF3EA"],
+      "tags": ["neyðarfjarskipti", "björgunarsveitir", "3505 kc", "hreyfanlegar stöðvar", "félagsmál"],
+      "pdf_page_start": 19,
+      "pdf_page_end": 20,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirkaflar: „Hvað skal gera?“ og „Um félagið og nokkur grundvallaratriði“."
+    },
+    {
+      "title": "3505 krs",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Vilhjálmur Kjartansson rekur hvers vegna björgunarsveitir (Hjálparsveit skáta, Flugbjörgunarsveitin, Slysavarnafélagið) óska eftir 3505 kc: 2790 kc bílabylgjan er ótrygg og morse bætir læsileika. Hann rekur fundina þar sem málinu var frestað og svarar rökum andstæðinga, m.a. að 80 m sviðinu sé ekki eingöngu úthlutað amatörum.",
+      "authors": [{"name": "Vilhjálmur Þ. Kjartansson", "callsign": "TF3DX", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Einar Pálsson", "callsign": "TF3EA"},
+        {"name": "Sveinn Guðmundsson", "callsign": "TF3SG"}
+      ],
+      "callsigns": ["TF3DX", "TF3EA", "TF3SG"],
+      "tags": ["neyðarfjarskipti", "björgunarsveitir", "3505 kc", "Hjálparsveit skáta", "morse", "80 m"],
+      "pdf_page_start": 21,
+      "pdf_page_end": 23,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Samvinna hjálparsveita og radíóamatöra",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Garðar Gíslason, TF3IC, telur að amatörar eigi einir að nota sín tíðnisvið; samvinnan ætti að byggjast á amatörum innan sveitanna sem hafi samband við aðra amatöra, en í ýtrustu neyð megi aðrir nota stöðvarnar. Hann varar við óþolinmæði og vill að málið verði rætt betur.",
+      "authors": [{"name": "Garðar Gíslason", "callsign": "TF3IC", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3IC"],
+      "tags": ["neyðarfjarskipti", "björgunarsveitir", "3505 kc", "morse"],
+      "pdf_page_start": 23,
+      "pdf_page_end": 24,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Á eftir greininni er stutt aðsend vísa, „Einræði“ (ekki skráð sérstaklega)."
+    },
+    {
+      "title": "Sameiginleg notkun radíóamatöra og hjálparsveita á tíðninni 3505 kc",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Eggert Steinsen, TF3AS, mælir með því að ÍRA verði við beiðni björgunarsveitanna um afnot af 3505 kc í neyðartilfellum. Óþægindi amatöra yrðu lítil og þetta sé tækifæri til að láta áhugamálið koma að gagni, en undirbúa þurfi samstarfið fyrir fram.",
+      "authors": [{"name": "Eggert Steinsen", "callsign": "TF3AS", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3AS"],
+      "tags": ["neyðarfjarskipti", "björgunarsveitir", "3505 kc", "80 m"],
+      "pdf_page_start": 25,
+      "pdf_page_end": 26,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Dagsett í Kópavogi í janúar 1966."
+    },
+    {
+      "title": "Orð í belg",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "TF3KB telur 3505 kc óheppilega kall- og viðskiptatíðni innanlands, þar sem hún sé á eina svæði 80 m þar sem CW-DX er gagnlegt. Hann leggur til að ÍRA og björgunarsveitir finni sameiginlega tíðni á 3550–3775 kc og að amatörar geti fengið hjálparstöðvarleyfi til að senda á tíðnum björgunarsveitanna.",
+      "authors": [{"name": null, "callsign": "TF3KB", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3KB"],
+      "tags": ["3505 kc", "kalltíðni", "björgunarsveitir", "80 m", "CW"],
+      "pdf_page_start": 27,
+      "pdf_page_end": 27,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Nafn TF3KB ekki gefið í heftinu."
+    },
+    {
+      "title": "Aðstoð radíóamatöra í neyð",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Ágúst H. Bjarnason telur rangt að samstarf við björgunarsveitir stofni 80 m bandinu í hættu; það myndi þvert á móti styrkja stöðu amatöra fyrir næstu tíðniráðstefnu ITU, þar sem ný ríki sækjast eftir stuttbylgjutíðnum. Hann segir meðferð málsins á félagsfundum félaginu til skammar.",
+      "authors": [{"name": "Ágúst H. Bjarnason", "callsign": "TF3OM", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3OM"],
+      "tags": ["neyðarfjarskipti", "björgunarsveitir", "ITU", "tíðnimál", "80 m"],
+      "pdf_page_start": 28,
+      "pdf_page_end": 29,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað „TF30M“ í textalagi = TF3OM; nafn úr stjórnarlista á bls. 30."
+    },
+    {
+      "title": "Fréttir",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Stuttar fréttir: tvö aðalblöð eiga að koma út 1. mars og 1. nóvember 1966; QSL-stjóri félagsins, Ásgeir Magnússon, TF3AB, fékk skrautritað þakkarskjal á aðfangadag; QSL-stofa VERON; Jamboree-on-the-Air 22.–23. október 1966; HB9US varar við misnotkun kallmerkis síns; tilraunasendingar Alþjóða Rauða krossins á 7210 kc; skipti á frímerkjum við sænska amatöra.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Ásgeir Magnússon", "callsign": "TF3AB"},
+        {"name": null, "callsign": "HB9US"}
+      ],
+      "callsigns": ["TF3AB", "HB9US"],
+      "tags": ["fréttir", "QSL", "JOTA", "Rauði krossinn", "VERON"],
+      "pdf_page_start": 29,
+      "pdf_page_end": 31,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Tafla yfir sendingartíma Rauða krossins er brengluð í textalagi. Stjórnarlistinn á bls. 30 er skráður sérstaklega."
+    },
+    {
+      "title": "Stjórn félagsins",
+      "title_inferred": true,
+      "type": "félagsstarf",
+      "summary": "Stjórn ÍRA: Jón Þ. Jónsson, TF3JA, formaður; Garðar Gíslason, TF3IC, varaformaður; Carl J. Eiríksson, TF3CJ, gjaldkeri; Hallgrímur Steinarsson, TF3HS, ritari; Guðjón Einarsson spjaldskrárritari; Ágúst H. Bjarnason, TF3OM, ritstjóri; Vilhjálmur Þ. Kjartansson, TF3DX, meðstjórnandi; Ásgeir Magnússon, TF3AB, QSL-stjóri. Heimilisfang: Box 1058, Reykjavík.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Jón Þ. Jónsson", "callsign": "TF3JA"},
+        {"name": "Garðar Gíslason", "callsign": "TF3IC"},
+        {"name": "Carl J. Eiríksson", "callsign": "TF3CJ"},
+        {"name": "Hallgrímur Steinarsson", "callsign": "TF3HS"},
+        {"name": "Guðjón Einarsson", "callsign": null},
+        {"name": "Ágúst H. Bjarnason", "callsign": "TF3OM"},
+        {"name": "Vilhjálmur Þ. Kjartansson", "callsign": "TF3DX"},
+        {"name": "Ásgeir Magnússon", "callsign": "TF3AB"}
+      ],
+      "callsigns": ["TF3JA", "TF3IC", "TF3CJ", "TF3HS", "TF3OM", "TF3DX", "TF3AB"],
+      "tags": ["stjórn", "félagsstarf", "QSL"],
+      "pdf_page_start": 30,
+      "pdf_page_end": 30,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Hluti af „Fréttum“."
+    },
+    {
+      "title": "Stöðvar sem heyrst hafa á böndunum",
+      "title_inferred": true,
+      "type": "dx",
+      "summary": "Listi yfir stöðvar sem haft hefur verið samband við eða heyrst hafa á 80 m CW, 20 m CW og SSB, 15 m og 10 m, með tíma (GMT). Meðal þeirra eru leiðangursstöðvar á Svalbarða og Franz Jósefslandi og XP1AB á Grænlandi.",
+      "authors": [],
+      "mentioned": [
+        {"name": null, "callsign": "TF3KB"},
+        {"name": "Ágúst H. Bjarnason", "callsign": "TF3OM"},
+        {"name": null, "callsign": "TF2WHI"},
+        {"name": "Einar Pálsson", "callsign": "TF3EA"}
+      ],
+      "callsigns": ["TF3KB", "TF3OM", "TF2WHI", "TF3EA", "DJ6SI", "DL3JR", "G3ING", "G3RJH", "GI3JEK", "HI3PC", "K2DGT", "LA1K", "OH1SH", "OX3LP", "OZ1MG", "OZ7RQ", "PA0FBI", "PY1BTX", "SM5CFE", "SM6DVJ", "TA3AF", "UA2CA", "UA2CD", "UY5MU", "VE1ZZ", "VO1EM", "W1EVT", "W3MFW", "LA4FG", "UA1KED", "ZE1BC", "EA8CM", "FG8XX", "HI8XMT", "HP3MC", "JA8AA", "LA3P", "KL7EBK", "LA6XF", "LA5LA", "LA8FG", "OA4FM", "PJ2MI", "PJ3CD", "TF2WJK", "TT8AW", "UA0KAE", "VE7VE", "VP2KL", "VP5AR", "VP9CP", "W4TDI", "W7FKL", "XE1TL", "XP1AB", "ZB2AJ", "ZD8DL", "ZS6ZH", "K4RLO", "W4LIU"],
+      "tags": ["DX", "80 m", "20 m", "15 m", "10 m", "CW", "SSB"],
+      "pdf_page_start": 31,
+      "pdf_page_end": 31,
+      "printed_page_start": null,
+      "confidence": "medium",
+      "notes": "Hluti af „Fréttum“. Þeir sem sendu fregnir (TF3KB, TF3OM, TF2WHI, TF3EA) eru í mentioned; heyrðar stöðvar aðeins í callsigns. Forskeyti/viðskeyti fjarlægð (DJ6SI/LX, LA4FG/P o.fl.); „V01EM“ lesið sem VO1EM og „UA0-KAE“ sem UA0KAE. Nafn TF3EA (Einar Pálsson) úr greinum heftisins."
+    }
+  ]
+}

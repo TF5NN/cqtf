@@ -1,0 +1,185 @@
+{
+ "issue": "1946-u9-18",
+ "pages": [
+  418,
+  420
+ ],
+ "issue_meta": {
+  "date_text": "9. árg., 18. tbl., 21. október 1946",
+  "month": 10,
+  "editors": [],
+  "note": ""
+ },
+ "officials": [],
+ "review": [],
+ "terms": [
+  {
+   "term": "morse",
+   "variants": [
+    "morse-stafróf",
+    "morsekunnátta",
+    "morse-merki"
+   ],
+   "en": [
+    "Morse code"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Morsestafrófið og fjarskipti með því (CW).",
+   "quote": "Hér fer á eftir morse-stafrófið og ýmis merki, sem notuð eru í loftskeytaviðskiptum.",
+   "page": 419,
+   "check": false
+  },
+  {
+   "term": "leyfisbréf",
+   "variants": [],
+   "en": [
+    "licence"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Skriflegt leyfi yfirvalda til að reka sendistöð áhugamanns.",
+   "quote": "til þess að fá leyfisbréf fyrir sendistöð",
+   "page": 418,
+   "check": false
+  },
+  {
+   "term": "loftskeytamaður",
+   "variants": [],
+   "en": [
+    "radio operator",
+    "wireless operator"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Fagmaður sem annast loftskeytaviðskipti, t.d. á skipum.",
+   "quote": "skuli vera fær um að starfa við hana eins og loftskeytamaður",
+   "page": 418,
+   "check": false
+  },
+  {
+   "term": "morsestöð",
+   "variants": [
+    "morse-stöð"
+   ],
+   "en": [
+    "CW station"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Sendistöð sem aðeins sendir morse.",
+   "quote": "ráðlegt er fyrir byrjanda að láta sér nægja morse-stöð",
+   "page": 418,
+   "check": false
+  },
+  {
+   "term": "tal",
+   "variants": [],
+   "en": [
+    "phone",
+    "voice"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Talviðskipti (með talstöð), andstætt morse.",
+   "quote": "Á „tali“ (þ. e. a. s. með talstöð) er nauðsynlegt að vera fær í ensku",
+   "page": 418,
+   "check": false
+  },
+  {
+   "term": "loftskeytaviðskipti",
+   "variants": [],
+   "en": [
+    "radio communication"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Fjarskipti með loftskeytum (radíó), einkum morse.",
+   "quote": "ýmis merki, sem notuð eru í loftskeytaviðskiptum",
+   "page": 419,
+   "check": false
+  },
+  {
+   "term": "Hp cu agn",
+   "variants": [],
+   "en": [
+    "hope to see you again"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Morsekveðja: vona að heyra í þér aftur.",
+   "quote": "Hp cu agn OM!",
+   "page": 419,
+   "check": false
+  },
+  {
+   "term": "Í.R.A.",
+   "variants": [
+    "Í. R. A.",
+    "I R A"
+   ],
+   "en": [
+    "IRA"
+   ],
+   "kind": "stofnun",
+   "meaning": "Skammstöfun Íslenzkra radioamatöra.",
+   "quote": "Einn af meðlimum „Í.R.A.“ er nýkominn heim úr ferð um Bretlandseyjar",
+   "page": 419,
+   "check": false
+  },
+  {
+   "term": "TF",
+   "variants": [],
+   "en": [
+    "TF (Iceland prefix)"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Forskeyti íslenskra kallmerkja; hér haft um Ísland í fjarskiptum.",
+   "quote": "að fá tækifæri til þess að hafa samband við T F (Ísland)",
+   "page": 420,
+   "check": false
+  }
+ ],
+ "articles": [
+  {
+   "title": "Morse kunnátta eða ekki",
+   "title_inferred": false,
+   "type": "námskeið",
+   "summary": "Skýrt hvers vegna morsekunnátta er skilyrði fyrir sendileyfi (alþjóðareglur krefjast að amatör geti starfað sem loftskeytamaður) og ráðlagt byrjendum að byrja á morsestöð. Morsestafrófið birt í töflu.",
+   "authors": [
+    {
+     "name": "Einar Pálsson",
+     "callsign": null,
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "morse",
+    "CW",
+    "próf",
+    "leyfismál"
+   ],
+   "pdf_page_start": 418,
+   "pdf_page_end": 419,
+   "printed_page_start": 418,
+   "confidence": "high",
+   "notes": "Undirritað „E. P.“; Einar Pálsson var formaður félagsins (sbr. 15. tbl. 1946). Tafla með morsestafrófi á bls. 419; mynd á bls. 418."
+  },
+  {
+   "title": "Bréf: félagsmaður heimsótti erlend amatörfélög",
+   "title_inferred": true,
+   "type": "félagsstarf",
+   "summary": "Félagsmaður í Í.R.A. er kominn heim úr ferð um Bretland, Danmörku og Noreg þar sem hann heimsótti félög radíóamatöra; þau hafa sent stjórninni lög sín og upplýsingar og hlakka til sambands við TF. Sóknarprestur hefur sótt um inngöngu.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "erlend félög",
+    "Noregur",
+    "Danmörk",
+    "Bretland",
+    "inntaka"
+   ],
+   "pdf_page_start": 419,
+   "pdf_page_end": 420,
+   "printed_page_start": 419,
+   "confidence": "high",
+   "notes": "Fyrirsögnin er aðeins „Bréf“; félagsmaðurinn er ekki nafngreindur."
+  }
+ ]
+}

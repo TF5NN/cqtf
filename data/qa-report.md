@@ -1,0 +1,536 @@
+# QA report – CQ TF index
+
+Generated 2026-12-25T23:42Z
+
+- Issues done: 188 / 188
+- Articles: 4109
+- People: 3317 (2524 with a callsign)
+
+## Callsigns with more than one first name (reissued callsign or error?)
+
+- AA6DY: Mike / Michael
+- DF2BO: Thomas Schmenger / Mike / Tom Schmenger
+- DJ3HW: Jörg Jährig / Joerg Jaehrig
+- DK7LG: Hans Hilberling / Hans / Paul Hilberling
+- DL9RDZ: Hansi Reiser / Hans
+- G3FKM: J. Allaway / John Allaway
+- G4ODA: Belton K. Tatnall / Keith Tatnall
+- HB9CXZ: Luigi / Luis
+- JA1CJP: Katsumi Yamamoto / Ken Yamamoto
+- K1DG: Doug Grant / Norman D. Grant
+- K1EL: Steven T. Elliott / Steve
+- K1JT: Joe Taylor / Joseph H. Taylor / Joseph H. Taylor, Jr.
+- K1ZZ: Dave Sumner / David Sumner
+- K3NG: Anthony Good / Goody
+- LX1NO: Norbert / Norby
+- LZ1JK: Vasko / Vassil
+- N0AX: H. Ward Silver / Ward Silver
+- N0HJZ: Rich / Richard Westerberg
+- N1RR: Charlie / Chas
+- N8WFF: Mike / Steven
+- OH1MK: Maija / Maya
+- OH2BH: Martti Laine / Martti / Martii
+- ON4UN: John Devoldere / John / J. Devoldere
+- ON4WW: Mark Demeuleneere / Mark / M. Demeuleneere
+- OY1G: Össur / Øssur Gerðalíð
+- OY2H: H.J. Egholm / Hans J. Egholm
+- PA0LOU: Lou Nadort / Lou / Louis
+- R3KR: Victor / Viktor
+- S53CL: Luca Hrvatin / Luka
+- TF2WIN: Sigurður Óskar Óskarsson / Sigurður Óskarsson / Siggi / Sigurður Ó. Óskarsson / Sigurður Óskar Sigurðsson
+- TF3AB: Ásgeir Magnússon / Svanur Hjálmarsson
+- TF3AO: Ársæll Óskarsson / Ársæll / Sæli
+- TF3AU: Ágúst Sigurðsson / Ágúst Úlfar Sigurðsson / Ágúst Ú. Sigurðsson / Ágúst / Gústi
+- TF3AW: Ólafur Axelsson / Óli / Ólafur Axelson / Ól. Axelsson
+- TF3AWS: Wilhelm Sigurðsson / Arnþór Wilhelm Sigurðsson / Vilhelm Sigurðsson
+- TF3BB: Birgir Baldursson / Birgir / Biggi
+- TF3CC: Ómar Frits Erikson / Fritz
+- TF3CW: Sigurður R. Jakobsson / Sigurður Jakobsson / Siggi / Sigurður Rúnar Jakobsson
+- TF3CY: Benedikt Sveinsson / Benni / Benedikt
+- TF3DX: Vilhjálmur Þór Kjartansson / Vilhjálmur Kjartansson / Vilhjálmur Þ. Kjartansson / Villi / Vilhjálmur
+- TF3EET: Erling Guðnason / Elli
+- TF3EL: Björgúlfur Bachmann / B. Bachmann
+- TF3FA: Fannar Freyr Jónsson / Einar
+- TF3FH: Málfríður Haraldsdóttir / Fríða / Málfríður
+- TF3FIN: Gunnar Svanur Hjálmarsson / G. Svanur Hjálmarsson
+- TF3GC: Halldór Christensen / Halldór / Hal / Halldór Cristensen
+- TF3GN: Guðlaugur Ingason / Gulli / Guðlaugur
+- TF3GR: Huldar Hlynsson / Guðmundur Kvaran
+- TF3GS: Guðmundur Sigurðsson / Guðmundur / Gummi
+- TF3GW: Þór Þórisson / Þór / Daddi
+- TF3HAT: Bjarnfríður E. Hlöðversdóttir / Bjarnfríður Ester Hlöðversdóttir / Ester / Bjarnfríður Hlöðversdóttir
+- TF3HP: Haraldur Þórðarson / Halli
+- TF3HS: Hallgrímur Steinarsson / Hallgrímur / Haddi
+- TF3IGN: Guðmundur Ingi Hjálmtýsson / Guðmundur Ingi / Guðmundur Hjálmtýsson / Guðmundur I. Hjálmtýsson / Ingi
+- TF3JE: Jóhannes A. Kjartansson / Jóhannes Andri Kjartansson / Jóhannes Kjartansson / Andri Kjartansson
+- TF3JJ: Jóhannes Johannessen / Jóhannes / J. Johannessen
+- TF3KE: Konráð Þórisson / Konráð / Konni
+- TF3KJ: Carl Jóhann Lilliendahl / Karl Jóhann Lilliendahl / Karl J. Lilliendahl / Kalli / Karl Jóh. Lilliendahl / Karl Jóh. Lilliendal / Carl J. Lilliendahl
+- TF3KX: Kristinn Andersen / Kristinn / Kiddi
+- TF3LG: Leifur Guðmundsson / Gunnar Leifur Guðmundsson / G. Leifur Guðmundsson
+- TF3MA: Marteinn Sverrisson / Matti / Marteinn
+- TF3ML: Ólafur B. Ólafsson / Ólafur Björn Ólafsson / Ólafur Ólafsson / Ólafur Helgi Ólafsson / Óli
+- TF3OH: Óskar Ólafur Hauksson / Ólafur Óskar Hauksson
+- TF3OM: Ágúst H. Bjarnason / Ágúst Bjarnason / Ágúst / Gústi
+- TF3OO: Oddur Rúnar Oddsson / Oddur / Ómar Ólafsson
+- TF3RD: Arnlaugur Guðmundsson / Keli
+- TF3RS: Ríkharður Sumarliðason / Róbert Svansson / Ríkarður Sumarliðason
+- TF3S: Stefán Þórhallsson / Antonia Sabrina Stevens / Nenni
+- TF3SB: Sigurbjörn Þór Bjarnason / Sigurbjörn Bjarnason / Sigurbjörn Þ. Bjarnason / Doddi
+- TF3SE: Stefán Sæmundsson / Stebbi
+- TF3SF: Sigurður Finnbogason / Sigurður B. Finnbogason / Sigurður Breiðfjörð Finnbogason / Sig. Finnbogason
+- TF3TF: Kristþór B. Helgason / Kristþór Borg Helgason / Boggi / Kristþór Helgason / Kristþór
+- TF3UA: Sæmundur E. Þorsteinsson / Sæmundur Þorsteinsson / Sæmi / Sæmundur Einar Þorsteinsson / Sæmundur
+- TF3VF: Vilhjálmur Freyr Jónsson / Freyr Jónsson / Freyr
+- TF3VP: Valgeir Pétursson / Vigfús Pétursson
+- TF3WS: Sigurður Harðarson / Siggi Harðar / Siggi
+- TF5BW: Brynjólfur Jónsson / Billi / Brynjólfur
+- TF5TP: Þórhallur Pálsson / Tóti / Tóti Páls
+- TF8GX: Guðlaugur K. Jónsson / Guðlaugur Kristinn Jónsson / Gulli / Guðlaugur Jónsson / Guðlaugur
+- TF8KD: Kristinn Daníelsson / Kristinn V. Daníelsson / Kiddi / Kristinn
+- TF8SM: Sigurður Smári Hreinsson / Smári / Sigurður S. Hreinsson / Smári Hreinsson / S. Smári Hreinsson
+- TF8TY: Björn Þór Hrafnkelsson / Björn Hrafnkelsson / Björn Þór Sigurðsson / Bjössi
+- US5LB: Serge Matlash / Sergii Matlash
+- UT5UDX: Serhiy Rebrov / Sergii Rebrov
+- VE4SK: Skafti / Skip Skaptsson / Skip Skaptason
+- VE6SH: Timothy Ellam / Timothy S. Ellam / Tim Ellam / Timothy (Tim) Ellam / Tim St. John Ellam / Tim
+- W4KFC: Vic Clark / Victor C. Clark
+- WA6CR: Jack / John W. Woo / Jack Woo
+- WB4APR: Robert E. Bruninga / Bob Bruninga
+
+## Names that appear with more than one callsign
+
+- agust: {'TF3AU': 2, 'TF3OM': 4, 'TF3AGN': 1}
+- alex: {'ZL4IE': 2, 'VE3NEA': 4, 'RA3MR': 1, 'UR5ECV': 1, 'R2DAN': 2, 'TF3UT': 1}
+- anders: {'SM2ECL': 1, 'SM6CNN': 1}
+- andreas: {'HB9JOE': 1, 'DL3LRM': 1}
+- andy: {'RZ3EM': 1, 'UA3AB': 2}
+- anita: {'SM6FXW': 1, 'OH5FN': 2}
+- anna: {'TF3VB': 5, 'TF3ALT': 1}
+- arne: {'OX3AB': 1, 'OZ4VW': 2}
+- bernard: {'F9IE': 1, 'ON5WQ': 1}
+- birgir: {'TF3BB': 2, 'TF3BT': 1}
+- bjarni: {'TF3GB': 4, 'TF3BM': 4}
+- bob: {'W1CW': 1, 'N6TV': 1}
+- bragi: {'TF3BRT': 1, 'TF3BR': 1}
+- bragi reynisson: {'TF3BRT': 14, 'TF3ETN': 4, 'TF3BR': 3}
+- chris: {'A71CW': 1, 'A45XR': 1, 'VK3CAE': 1}
+- christian: {'DL2KCK': 1, 'DK2KCK': 1}
+- dave: {'W5UN': 1, 'VE6DV': 1, 'NT1N': 1, 'KE0OG': 1}
+- david: {'NK7Z': 1, 'AA2KF': 1}
+- dennis: {'AF7Y': 1, 'ZS4BS': 3}
+- einar: {'TF3EA': 5, 'TF3FA': 1, 'TF3EK': 2, 'TF3EHJ': 1}
+- eine: {'SM0UGW': 1, 'SM0UQW': 2}
+- eric: {'SM1TDE': 2, 'WA6HHQ': 2}
+- erling gudnason: {'TF3EET': 11, 'TF3EE': 117, 'TF3E': 61}
+- fritz: {'TF3CC': 1, 'OZ3CC': 2}
+- gene: {'N4PGL': 1, 'N2AA': 1}
+- georg: {'TF2LL': 5, 'TF3GZ': 2}
+- george: {'VE3FXT': 1, 'VE7FRE': 1, 'G3RJV': 1}
+- gerald: {'K5SDR': 3, 'A65CB': 1}
+- gudjon: {'TF3AC': 29, 'TF3WO': 4}
+- gudlaugur: {'TF8GX': 2, 'TF3GN': 1}
+- gudmundur: {'TF3GS': 4, 'TF3SG': 4}
+- gudrun: {'LB0B': 2, 'TF3GD': 4, 'SA4BTE': 2}
+- gulli: {'TF8GX': 16, 'TF3GN': 1}
+- gunnar: {'TF3GA': 2, 'TF3FB': 1, 'SM0SMK': 1}
+- gusti: {'TF3AU': 1, 'TF3OM': 2}
+- halldor: {'TF3GC': 19, 'TF3DK': 1, 'TF3DOR': 1}
+- halldor gudmundsson: {'TF3DOR': 1, 'TF3HZ': 6}
+- hans: {'PB2T': 4, 'HB9CBU': 1, 'G0UPL': 1, 'DK7LG': 2, 'DL9RDZ': 1}
+- haukur: {'TF3HN': 1, 'TF3HK': 10}
+- heimir: {'TF3TXT': 5, 'TF3ANN': 1, 'TF1ANT': 1}
+- hillar: {'N6HR': 8, 'N6RH': 1}
+- hrafnkell: {'TF3HR': 3, 'TF8KY': 5}
+- ian: {'ZD9GG': 1, 'G4IIY': 1, 'G3YWX': 1}
+- inger: {'OZ7AGR': 6, 'OZ6AGR': 1}
+- ingi: {'TF3SV': 2, 'TF3IGN': 1}
+- ivar: {'TF3BV': 4, 'TF3IM': 1}
+- jack: {'R1FJL': 1, 'G8DX': 1, 'WA6CR': 1}
+- jakob: {'TF3EJ': 3, 'TF3XO': 3}
+- jakob helgason: {'TF3EJ': 21, 'LA6QPA': 1}
+- jan: {'SM3CER': 1, 'VK9NK': 1}
+- jari: {'OH1EB': 1, 'OH2BU': 2, 'OH6PX': 1}
+- jesper: {'OX3KQ': 1, 'OZ1XB': 1}
+- jim: {'VK9NS': 1, 'VK7FJ': 1, 'W6PQL': 1}
+- joana: {'DJ5YL': 1, 'DL5YL': 1}
+- joe: {'W3HNK': 1, 'NJ1Q': 1}
+- joel: {'K8PSV': 1, 'F5PAC': 1, 'A65BX': 1}
+- johann: {'TF6JZ': 2, 'TF3WX': 2}
+- john: {'I1HYW': 1, 'VA3JQ': 1, 'VE6QSL': 1, 'G4IRN': 1, 'VK4OQ': 1, 'ON4UN': 2, 'K3KV': 2}
+- jon: {'TF3JA': 3, 'TF3JR': 2, 'TF5J': 1, 'TF3WJ': 1, 'TF3LMN': 1, 'TF3AVT': 1, 'TF8JX': 1, 'TF3ZA': 1}
+- jon ingvar oskarsson: {'TF1JI': 96, 'TF1JT': 1}
+- jon svavarsson: {'TF3LMN': 70, 'TF3JON': 104}
+- jonas: {'TF3JB': 2, 'TF3JF': 1, 'TF3JMN': 1}
+- juha: {'OH8NC': 1, 'OH2NLT': 1}
+- kari: {'ZL1KBY': 1, 'TF3KA': 1, 'OH2XX': 1}
+- kiddi: {'TF8KD': 3, 'TF3KX': 2}
+- kristinn: {'TF3KX': 2, 'TF8KD': 1}
+- kristjan: {'TF3KB': 19, 'TF3KM': 2}
+- lennart: {'LA1BP': 1, 'PA3L': 2}
+- linda: {'KA1ZD': 1, 'G0AJJ': 1}
+- loftur: {'TF3LJ': 4, 'TF3NNN': 1}
+- magnus: {'TF3MB': 1, 'TF1MT': 1}
+- marshall: {'N1FN': 1, 'K5QE': 1}
+- martin: {'GM8KPH': 1, 'G3ZAY': 1, 'K5FLU': 3, 'A65DC': 1}
+- mary: {'KL7P': 1, 'WB0PXM': 1}
+- mats: {'SM6LRR': 1, 'SM7PKK': 1, 'SM6EAN': 1}
+- matti: {'TF3MA': 13, 'OH6ZH': 1, 'OH7SV': 1}
+- michael: {'OZ2ELA': 1, 'OH2AUE': 1, 'G7VJR': 1, 'AA6DY': 1, 'OE3MZC': 1}
+- mike: {'K8CN': 1, 'DF2BO': 1, 'AA6DY': 2, 'N8WFF': 2, 'G0JXX': 1}
+- nick: {'VK9DX': 1, 'OH2XK': 1}
+- olafur: {'TF3SO': 2, 'TF3MX': 2}
+- oli: {'TF3AW': 3, 'TF3ML': 2}
+- oliver: {'SA5ODJ': 1, 'Z32TO': 3}
+- pat: {'VE6AAN': 1, 'AA6EG': 1}
+- paul: {'PA0GMW': 4, 'HB9AVK': 1, 'VK3AJJ': 1, 'VK4DJ': 1, 'N8PH': 3, 'A65DR': 1, 'G4KTZ': 2}
+- pekka: {'OH2TA': 1, 'OH1RY': 2}
+- pete: {'SQ9DIE': 1, 'N4ZR': 1}
+- peter: {'G3PLX': 1, 'ZL2JJ': 1, 'SM0BSO': 1, 'G3ZRS': 2, 'VK2EMR': 2}
+- phil: {'G3SWH': 1, 'N8VB': 1}
+- pierre: {'VE7LO': 1, 'KI7UA': 1}
+- rich: {'N0HJZ': 3, 'K2WR': 1}
+- richard: {'VE2DX': 1, 'K0PIR': 1, 'K1HTV': 1, 'G6VOV': 1}
+- rick: {'W1HZ': 1, 'NE8Z': 1}
+- robert: {'TF3RB': 2, 'ZL3ARM': 1}
+- robert harry jonsson: {'TF3RB': 8, 'TF3TTY': 2, 'TF8TTY': 3}
+- roger: {'GW4WND': 2, 'NA4RR': 1}
+- roland: {'DL2OM': 1, 'HB9VQQ': 3, 'OE1RSA': 1}
+- roman: {'HB9HCF': 1, 'RA3R': 1}
+- ron: {'HP2XSG': 1, 'GW3YDX': 1}
+- sergey: {'RA3NAN': 1, 'UR6QW': 1}
+- siggi: {'TF3CW': 10, 'TF3SI': 1, 'TF3WS': 2, 'TF2WIN': 5, 'DK2YL': 1}
+- stan: {'VE7GO': 1, 'SQ8X': 2}
+- stefan: {'TF3SA': 1, 'ON6TI': 2, 'LA0BY': 1}
+- steve: {'VE7SL': 1, 'K1EL': 1}
+- sveinn: {'TF3T': 11, 'TF3SNN': 4, 'TF4DLN': 1}
+- thomas: {'HB9FXU': 2, 'LA3PNA': 1, 'SM0KBD': 2}
+- thorvaldur: {'TF1PS': 30, 'TF6MM': 2}
+- thorvaldur stefansson: {'TF1PS': 117, '4W6MM': 1, 'TF6MM': 1}
+- tim: {'N4GN': 1, 'N3QE': 1, 'VE6SH': 1}
+- tom: {'JA8CFL': 1, 'N1KIO': 1, 'K8CX': 1, 'VE6OBA': 1, 'OH7HD': 1, 'LA4LN': 1, 'SQ9C': 1, 'DF5JL': 1}
+- tommi: {'SM6TAZ': 1, 'OH3FCB': 1}
+- victor: {'R3KR': 1, 'UA3QLC': 2}
+- vilhjalmur: {'TF3DX': 11, 'TF3VS': 5}
+
+## Offices with more than one holder in the same year (change of officer, or error?)
+
+- 1953 formaður: Ásgeir Magnússon / Árni Egilsson
+- 1976 formaður: Jón Þóroddur Jónsson / Kristján Benediktsson
+- 1978 formaður: Axel Sölvason / Jón Þóroddur Jónsson
+- 1978 gjaldkeri: Björgúlfur Bachmann / Sæmundur E. Þorsteinsson
+- 1979 formaður: Axel Sölvason / Kristján Benediktsson
+- 1980 ritari: Sigurður R. Jakobsson / Jónas Bjarnason
+- 1980 gjaldkeri: Helgi V. Karlsson / Gísli G. Ófeigsson
+- 1980 varaformaður: Sigurður R. Jakobsson / Jónas Bjarnason
+- 1981 gjaldkeri: Helgi V. Karlsson / Yngvi Harðarson
+- 1981 varaformaður: Sigurður R. Jakobsson / Helgi V. Karlsson
+- 1983 gjaldkeri: Ómar Frits Erikson / Óskar Sverrisson
+- 1983 varaformaður: Guðjón Einarsson / Steingrímur Sigfússon
+- 1991 formaður: Bjarni Sverrisson / Kristján Benediktsson
+- 1995 formaður: Kjartan H. Bjarnason / Sæmundur E. Þorsteinsson
+- 1996 ritari: Ársæll Óskarsson / Benedikt Sveinsson
+- 1996 formaður: Haraldur Þórðarson / Sveinn Guðmundsson
+- 1996 varaformaður: Haraldur Þórðarson / Sveinbjörn Jónsson
+- 1997 varaformaður: Haraldur Þórðarson / Sveinbjörn Jónsson
+- 1998 ritari: Ársæll Óskarsson / Vilhjálmur Í. Sigurjónsson
+- 1998 varaformaður: Heimir S. Jónsson / Sveinbjörn Jónsson
+- 2000 varaformaður: Bjarni Sverrisson / Heimir S. Jónsson
+- 2001 gjaldkeri: Ársæll Óskarsson / Guðjón H. Egilsson
+- 2001 varaformaður: Bjarni Sverrisson / Sveinbjörn Jónsson
+- 2003 ritari: Benedikt Guðnason / Vilhjálmur Í. Sigurjónsson
+- 2004 ritari: Bjarni Sverrisson / Benedikt Guðnason
+- 2004 varaformaður: Þór Þórisson / Sveinbjörn Jónsson
+- 2005 ritari: Bjarni Sverrisson / Benedikt Guðnason
+- 2006 ritari: Bjarni Sverrisson / Hrafnkell Eiríksson
+- 2007 ritari: Georg Magnússon / Hrafnkell Eiríksson
+- 2007 formaður: Haraldur Þórðarson / Hrafnkell Eiríksson
+- 2008 ritari: Georg Magnússon / Guðmundur Löve
+- 2008 varaformaður: Þór Þórisson / Guðmundur Sveinsson
+- 2009 formaður: Hrafnkell Eiríksson / Jónas Bjarnason
+- 2009 gjaldkeri: Ársæll Óskarsson / Erling Guðnason
+- 2010 ritari: Guðmundur Löve / Sæmundur E. Þorsteinsson
+- 2010 gjaldkeri: Erling Guðnason / Gísli G. Ófeigsson
+- 2010 varaformaður: Erling Guðnason / Guðmundur Sveinsson
+- 2011 varaformaður: Kjartan H. Bjarnason / Erling Guðnason
+- 2012 gjaldkeri: Kjartan H. Bjarnason / Gísli G. Ófeigsson
+- 2012 varaformaður: Andrés Þórarinsson / Kjartan H. Bjarnason
+- 2013 ritari: Sigurbjörn Þór Bjarnason / Sæmundur E. Þorsteinsson
+- 2013 formaður: Jónas Bjarnason / Guðmundur Sveinsson
+- 2013 gjaldkeri: Kjartan H. Bjarnason / Benedikt Sveinsson / Guðmundur Sveinsson
+- 2014 formaður: Haraldur Þórðarson / Guðmundur Sveinsson
+- 2015 formaður: Haraldur Þórðarson / Jón Þóroddur Jónsson
+- 2018 ritari: Georg Magnússon / Ölvir Styrr Sveinsson
+- 2018 formaður: Jón Þóroddur Jónsson / Jónas Bjarnason
+- 2019 gjaldkeri: Einar Kjartansson / Jón Björnsson
+- 2020 ritari: Georg Magnússon / Guðmundur Sigurðsson / Georg Kulp
+- 2021 ritari: Guðmundur Sigurðsson / Georg Kulp
+- 2022 varaformaður: Georg Magnússon / Óskar Sverrisson
+- 2023 ritari: Guðmundur Sigurðsson / Georg Kulp
+- 2023 varaformaður: Georg Magnússon / Andrés Þórarinsson
+- 2026 ritari: Georg Kulp / Njáll H. Hilmarsson
+
+## Medium/low-confidence articles
+
+- 1964-d1-01 p.6 [m] Tilkynning um refaveiðar: Undirritað „73, TF3PI, ritari“; ritari er Páll Gröndal skv. stjórnarlista á bls. 1. Kallmerkið TF3PI er eins og prentað (ekki TF3PG).
+- 1964-d1-01 p.6 [m] Til gamans: Af ýmsu tagi: „Formaðurinn“ (ónafngreindur í greininni) er Sveinn Guðmundsson, TF3SG, skv. bls. 1; kallmerkið kemur ekki fyrir í greininni sjálfri. „Marcony“ í texta = Marconi. Stöð formannsins: HT-44 (SX-117).
+- 1965-d2-01 p.1 [m] Refaveiðar: Höfundur ekki tilgreindur; undirskriftin (TF3PI) á bls. 5 kemur á eftir næsta kafla og gæti átt við alla greinina. Kallmerki Garðars Gíslasonar fengið úr klausunni „Frá húsnefnd“.
+- 1965-d2-01 p.5 [m] Ný miðunaraðferð Carls J. Eiríkssonar: Undirritað „(TP3PI)“ í textalagi, lesið sem TF3PI.
+- 1965-d2-01 p.15 [m] Félagsmenn athugið: Tilkynningin er undirrituð „(PI)“ og smáauglýsingin TF3IC.
+- 1966-d3-01 p.31 [m] Stöðvar sem heyrst hafa á böndunum: Hluti af „Fréttum“. Þeir sem sendu fregnir (TF3KB, TF3OM, TF2WHI, TF3EA) eru í mentioned; heyrðar stöðvar aðeins í callsigns. Forskeyti/viðskeyti fjarlægð (DJ6SI/LX, LA4FG/P o.fl.); „V01EM“ lesið sem VO1EM og „UA0-KAE“ sem UA0KAE. Nafn TF3EA (Einar Pálsson) úr greinum heftisins.
+- 1966-d3-02 p.19 [m] Skilyrði á amatörböndunum: Engin fyrirsögn; skilyrðayfirlitið er undirritað „73 TF3EA“. Óundirrituð klausa um sólbletti neðst á síðunni tekin með.
+- 1967-d4-01 p.5 [m] DX fréttir: Undirritað „TF/HS“, líklega TF3HS. „Einar“ er nefndur í kafla TF3EA og talinn vera hann. DX-stöðvar aðeins í callsigns; nokkur kallmerki leiðrétt úr textalagi (9LIKG→9L1KG, 9VIOE→9V1OE, ZEIGDS→ZE1GDS, EAOEJ→EA0EJ, 9VINV→9V1NV, UA1CK/JTI→UA1CK); PA9EO og ZA1VC óviss.
+- 1967-d4-01 p.8 [m] Transistorkonverter fyrir 80 metra – leiðréttingar: Textalag töflunnar er brenglað.
+- 1969-d6-01 p.5 [m] Hints and Kinks: Óundirritað; samkvæmt inngangi TF3PI á bls. 2 tók Ólafur P. Jakobsson þessi ráð saman og þýddi úr QST.
+- 1969-d6-01 p.6 [m] Aðalfundur: Varaformaður nefndur „Jón Jónsson“; talinn Jón Þ. Jónsson (í nýrri stjórn). „KB í Þrándheimi“ túlkað sem TF3KB. Dagsetning prentuð „1: febrúar“. Kallmerki TF3JJ, TF3PI, TF3MA og TF3HS fyllt inn úr öðrum greinum blaðsins.
+- 1969-d6-02 p.1 [m] Forsíðumynd: Nýtt félagsheimili ÍRA að Vesturgötu 68: Myndatexti er á bls. 3 (prentuð bls. 1). Guðjón Einarsson gerði forsíðuna; ekki sagt beinlínis að hann hafi tekið myndirnar.
+- 1969-d6-02 p.5 [m] Operation Hotspring: Sveinn talinn TF3SG (TF3SG kom með loftbelgina). Birgir Thomsen er líklega TF3BT en það er ekki sagt berum orðum; „Haddi“ óþekktur. Einnig nefndur „Ásgeir“ (eiginkona hans kom) – óljóst hvort það er Ásgeir Sigurðsson.
+- 1969-d6-02 p.7 [m] Refaveiðar: Undirritað „TFJJ“, túlkað sem TF3JJ. Jón, TF3JA („Jón John“), nefndur fullu nafni úr haus blaðsins.
+- 1970-d7-02 p.4 [m] IARU fréttir: Undirritað „73-’3HS“, túlkað sem TF3HS; nafn ekki gefið í þessu tölublaði. „‘3JJ ritaranum“ túlkað sem TF3JJ.
+- 1970-d7-02 p.8 [m] Stórsigur á VHF: Undirritað „73 ‘3ES“, túlkað sem TF3ES; nafn höfundar ekki gefið.
+- 1970-d7-03 p.2 [m] Heimsókn erlendra amatöra: Kallmerki Heinos er ritað bæði DL2EA og DL2LA; óvíst hvort er rétt. Kallmerki Karls ritað "DL 1 QK". Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-011): Heino er DL2EA (Heinrich Bongers); DL2LA er prentvilla og TF3TRA á að vera TF3IRA.
+- 1971-d8-01 p.5 [m] Innheimta árgjalda: Undirritað "S. B."; líklega Sigurbjörn Bjarnason ritstjóri. Póstávísunareyðublaðið fylgir ekki skönnuninni.
+- 1971-d8-01 p.5 [m] Súmmer til morsæfinga: Undirritað "S. B."; líklega Sigurbjörn Bjarnason. Teikningarnar eru ekki í textalaginu.
+- 1971-d8-02 p.1 [m] Frá formanni: Undirritað "73 de 3AW"; nafn formanns kemur ekki fram í þessu blaði. Fyrra kallmerki TF3SU prentað "TFSSV", líklega TF5SV.
+- 1971-d8-02 p.5 [m] Ástralía: Stutt tilkynning sem endar á "VK4LZ / TF3EB"; óljóst hvort það er sendandi/höfundur eða tengiliðir.
+- 1973-d9-01 p.11 [m] Nýliðar: Taflan (nýliði, staða "k.l.", aðstoðarmaður) er sundurtætt í textalaginu; pörun nýliða og aðstoðarmanna óviss.
+- 1973-d9-01 p.16 [m] Gagnkvæmar leyfisveitingar: Kallmerki leiðrétt úr textalagi: "WAIEDS" → WA1EDS, "WBBLAJ" → WB8LAJ, "WBBMWK" → WB8MWK (B/8 líklega ruglað). Öll kallmerkin eru notuð með /TF hér. Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-017): „O2CJ“ er OZ2CJ (Carl Johan Jensen, Randers).
+- 1973-d9-01 p.18 [m] RTTY: Kallmerki C. J. Jensen prentað "O2CJ" (líklega OZ?CJ); sleppt þar sem það er óljóst.
+- 1973-d9-01 p.21 [m] Fjarskiptagervitungl radíóamatöra: Höfundur ekki tilgreindur (líklega ritstjóri, TF3KB, sem einnig er viðmælandi). Brautartaflan á bls. 22 er ekki í textalaginu.
+- 1975-d11-01 p.6 [m] Emitterjarðtengd óstabíl vippa: Höfundur undirritar handskrifað á bls. 9; nafnið lesið sem „Ívar Magnússon, TF3IM“ – yfirfara. Útreikningar dæmisins eru handskrifaðir (myndir).
+- 1975-d11-01 p.15 [m] Ný kallmerki í Bandaríkjunum 1976: Hluti af dálkinum „QTC de TF3AC“ (bls. 15–16). Tafla yfir forskeyti brengluð í textalaginu.
+- 1975-d11-01 p.18 [m] Korn: Síðasta sagan endar á tvípunkti og virðist vanta endinn (líklega mynd).
+- 1975-d11-02 p.23 [m] Orðsending frá gjaldkera Í.R.A.: Undirritað „TF3EL/gjaldkeri“ en í blaðhaus er gjaldkeri Björgúlfur Bachmann, TF3EZ; hugsanlega prentvilla. Nafn ekki fyllt inn. Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-024): Björgúlfur Bachmann átti TF3EL; TF3EZ er prentvilla.
+- 1975-d11-02 p.24 [m] Röfl: Undirritað „“Bill”, TF3DX“; nafn fyllt inn úr grein TF3DX á bls. 26 (Vilhjálmur Kjartansson, TF3DX).
+- 1975-d11-02 p.27 [m] DX hornið: Haus: „Umsjón TF3KM“; undirritað „(Fyrir TF3KM), 73 de TF3JB“. „TF3BV/TF3TF“ óljóst hvort einn maður eða tveir; aðeins í callsigns. Nöfn TF3AW, TF3SE, TF3SB, TF3AX fyllt úr öðrum greinum/blaðhaus sama blaðs. Skopmyndir á bls. 28 ekki skráðar. Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-026): TF3BV/TF3TF eru tveir menn, Ívar Þórarinsson og Kristþór B. Helgason.
+- 1975-d11-02 p.31 [m] USA WFX ’76 Award: Hluti af dálkinum „QTC de TF3AC“ (bls. 31–34). Kallmerki Bernie Welch prentað „W8IM2“ (líklega W8IMZ) og því sleppt. Nafn TF3AC úr blaðhaus.
+- 1975-d11-02 p.31 [m] DZ AGCW QRP Contest 1975: Hluti af dálkinum „QTC de TF3AC“. Fyrirsögn prentuð „DZ AGCW QRF Contest 1975“; QRF leiðrétt í QRP.
+- 1975-d11-02 p.32 [m] Þátttaka TF-stöðva í CQ WW DX keppninni 1975: Engin sérfyrirsögn; hluti af dálkinum „QTC de TF3AC“, undirritað „73 de TF3AC“. Ummælin eru skrifuð af þátttakendum sjálfum. Myndasíða á bls. 33. TF3KM hafði samband við CT3/OZ5DX.
+- 1976-d12-01 p.1 [m] Forsíðumynd: TF3IRA í BARTG RTTY-keppninni: Myndatexti nefnir engin nöfn; þátttakendur teknir úr fréttinni á bls. 3. Fjórði maðurinn er skráður „3J8“ í textanum (líklega TF3JB, en óvíst) og er því sleppt.
+- 1976-d12-01 p.3 [m] TF3IRA í RTTY Contest: Einn þátttakenda er skráður „3J8“ (líklega TF3JB, en óvíst); sleppt.
+- 1976-d12-01 p.5 [m] Erlendar fréttir: Framhald á bls. 23, undirritað „73 de TF3JB“; óvíst hvort undirskriftin nær yfir allan fréttakaflann. Danski QSL-stjórinn skráður „OZSGF“ (leiðrétt í OZ5GF). Fráfarandi formaður RSGB skráður „GWBNP“ (ólæsilegt kallmerki, sleppt). OE1AA og OE3KL eru aðeins dæmi um kallmerki.
+- 1976-d12-01 p.17 [m] Hvaða áhrif mun rafeindatæknin hafa á menn árið 2000?: Titill aðeins í mynd. Undirritað „TF3IM. (Þýtt)“; nafn úr greininni á bls. 12–16. Nöfnin eru stafsett á ýmsa vegu í textanum (Dahlberg/Dalberg/Dahzberg, Eischer/Fischer).
+- 1976-d12-01 p.26 [m] Öld slagtinnutækninnar: Undirritað í gamni „TinnuFélagi þrír KrisBenz“, túlkað sem TF3KB (Kristján Benediktsson); yfirfara. Persónurnar bera gælunöfn (Stradívar, Duddi, Prófessor, Good-John, Skipper, Skeggur, Eimur, Garthúr) og eru ekki skráðar.
+- 1976-d12-01 p.31 [m] DX-hornið: Fullum nöfnum bætt við úr haus og öðrum greinum blaðsins. TF3BV er „Ívar“ hér (ekki Ívar Magnússon, TF3IM). Óljós kallmerki í textanum, sleppt: „DJBJY/HB0“, „CNJ8CF“, „TRBBJ“, „EZ7F“.
+- 1976-d12-01 p.33 [m] TF7V, III. hluti: Ártal leiðangurs ekki nefnt (líklega sumarið 1975). Stefán skráður „-35E“ í textanum, túlkað sem TF3SE; „Doddi“ túlkaður sem Sigurbjörn Bjarnason, TF3SB, út frá bls. 32. Nafn höfundar af bls. 5.
+- 1976-d12-01 p.37 [m] W8CYE silent key: Kallmerkið prentað „WBCYE“, leiðrétt í W8CYE. Hluti af dálkinum „QTC de TF3AC“.
+- 1976-d12-01 p.37 [m] Sked við Íslendinga búsetta erlendis: Hluti af dálkinum „QTC de TF3AC“. Kallmerki Öddu prentað bæði „WAITEL“ og „WA1TEZ“; WA1TEZ notað. Nafn TF5TP úr haus (heiðursfélagi á Akureyri); TF3BV „Ívar“ úr DX-horninu.
+- 1977-d13-01 p.4 [m] Fréttir úr félagsstarfinu: Samsafn stuttra frétta undir „Fréttir“ á bls. 4–5; nöfn bætt við úr öðrum hlutum blaðsins.
+- 1977-d13-01 p.22 [m] Nýliðapróf í radíótækni og reglugerð, 5. mars 1977: Lesið af myndum (ekkert textalag). Undirritað TF3JB, sem hefur líklega birt prófið fremur en samið það.
+- 1978-d14-01 p.3 [m] Nýir leyfishafar: Nafnalisti og kallmerkjalisti eru í aðskildum dálkum í textalaginu; pöruð saman eftir röð. Gísli Ófeigsson er bæði A-leyfishafi (TF3US) og T-leyfishafi (TF3UST); Heimir Þór Sverrisson bæði nýliði (TF3ANN) og T-leyfishafi (TF3ANT); Óskar Sverrisson hefur einnig TF5DC. Leiðréttar upplýsingar birtar um TF3DAN og TF3KVN (Guðmundur H. Ákason hét TF3MSN í síðasta blaði). Robert L. Husienga hét „Huisenga“ í síðasta blaði.
+- 1978-d14-01 p.6 [m] Fréttir úr félagsstarfinu: Samsafn stuttra frétta á bls. 6 (Afmælisblað, Félagsembætti) og bls. 7 (Bóka- og blaðaeign). Nafn TF3KD tekið af bls. 2.
+- 1978-d14-01 p.16 [m] „Ég hef meira gaman af CW“ – viðtal við TF3SV: Undirritað „(TF3JB)“; Guðjón Einarsson, TF3AC, tók einnig þátt í viðtalinu. KH6BB er kallaður „Bola/Bóla“. „Tóti Páls (TF5TP)“ fyllt út sem Þórhallur Pálsson úr haus á bls. 2. „Einar hjá Landssímanum“ er hugsanlega sami maður og Einar Pálsson, en það kemur ekki fram.
+- 1978-d14-01 p.25 [m] 144 MHz og fl.: Heldur áfram á bls. 20 (fyrri síðu), þar undirritað „Í fjarv. VHF-Manager, 73 de TF3BJT“. Kort af útbreiðslu Péturs á bls. 26 (mynd). Kallmerki oft stytt („‘3HS“); nöfn fyllt út úr öðrum hlutum blaðsins. „TF3GST“ gæti verið villa fyrir TF0GST (Heinz G. Stroebel).
+- 1979-c1-01 p.3 [m] Í loftinu: Óvíst lesin kallmerki „V060NT“ og „9A0A“ sleppt; EA2OP og 4Z4OL lesin úr „EA20P“ og „4Z40L“. Nafn TF3YH úr frásögn af aðalfundi.
+- 1979-d15-01 p.3 [m] Fréttir: Regnhlífarfærsla fyrir styttri fréttir í dálkinum „Fréttir“ (bls. 3–11); stærri undirkaflar skráðir sér. Höfundur ekki tilgreindur við einstakar fréttir; dálkurinn endar á „(TF3JB)“ á bls. 11 og er líklega allur eftir Jónas Bjarnason, TF3JB.
+- 1979-d15-01 p.20 [m] QTC de TF3AC: Undirkaflar: „Kallmerkin í Bandaríkjunum“ og „Ýmiss kallmerki og breytingar“. „Kristjón Eldjárn“ leiðrétt í Kristján. Kallmerkið sem TA1HY notaði prentast „YNllHY“ (líklega YM1HY) og er sleppt. Stuttri tilkynningu „Frá gjaldkera“ (TF3US) á bls. 22 um félagsgjöld sleppt.
+- 1979-d15-01 p.23 [m] DX-hornið: Þátturinn er „í umsjá TF3CW“ en skrifaður í fjarveru hans: „(Í fjarveru TF3CW) 73 de TF3JB“. Óljós kallmerki í textalagi sleppt: „THBJM“ (TL8?), „ALlAMO“ (meðleiðangursmaður ZL2ADI), „DLSNJ“ (QSL fyrir ZB2EY) og „DJBVC“ (DIG Awards-Manager). William Henry Whitworth er QSL-heimilisfang S79MC og Klaus Müller (prentað „Miiller“) heimilisfang DF6SL/KC6; skráðir sér þar sem ekki er sagt beint að þeir séu sömu menn.
+- 1979-c1-02 p.3 [m] Námskeið til undirbúnings A-prófi: Hluti af pistlinum „Frá stjórninni“. Kallmerkin TF3GNN, TF5JXN og TF3NNN eru eins og í textanum en líta út eins og dulnefni/óúthlutuð merki; þarf að athuga.
+- 1979-c1-02 p.6 [m] DX-sambönd: „K9VCM HRl“ í textanum, líklega K9VCM/HR1 (Hondúras). Nafn TF3YH (Yngvi) tekið úr QTC-frétt sama blaðs.
+- 1979-c1-03 p.6 [m] QTC-sendingarnar: Tími prentaður „kl. 20:50 til 21:00“ en í 2. tbl. „20:30 til 21:00“; gæti verið prentvilla.
+- 1979-c1-04 p.1 [m] Norðlingar láta sitt ekki eftir liggja: Ritstjóri endursegir bréf TF5DC; Óskar skráður höfundur sem bréfritari. Tóti yngri er hlustandi TF5-002.
+- 1979-c1-04 p.3 [m] DX fréttir: Textalag skemmt í kallmerkjalista: 'M1D', 'JY1' og 'OH2BP/OH^' óljós (sleppt eða leiðrétt). SV0AA/3 og SV0AA/5 bæði nefnd í texta. Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-039): M1D (San Marínó) og JY1 (Hussein Jórdaníukonungur) eru gild kallmerki; „OH2BP/OH^“ er OH2BP/OH0.
+- 1979-c1-06 p.3 [m] QTC-QTC-QTC: Undirritað „TF3?? og TF3??“ – höfundar ónafngreindir.
+- 1979-c1-06 p.3 [m] DX-fréttir: Kallmerkið „UK90AA/UI8“ óljóst í textalagi og sleppt. Bandið „15m,CW“ kemur tvisvar fyrir; annað kann að vera rangt. Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-042): „UK90AA/UI8“ er UK9OAA/UI8.
+- 1979-c1-07 p.7 [m] DX-fréttir: Óljóst hvort hluti DX-upplýsinganna er skrifaður af TF3DC eða TF3YH. Kallmerki stöðva sem heyrðust (W2TDQ/SV9, K3ALS/HB0, WA4UAZ/HC1) eru skráð án viðskeytis.
+- 1979-c1-08 p.5 [m] DX-fréttir: „VEJBTV“ leiðrétt í VE7BTV, „C02DR“ í CO2DR. „VE1CE/1“ líklega prentvilla fyrir VE1CR/1 og sleppt. „CL0NA“ óvíst.
+- 1979-c1-09 p.6 [m] DX-fréttir: Óljós kallmerki í textalagi sleppt: QSL-leiðir „VB4CSW“, „V3HNK“, „VB8ZJW“, „G40BV“, „W70PL“. „ZK10R“ túlkað sem ZK1OR.
+- 1979-c1-10 p.6 [m] TF3IRA, félagsstöðin okkar: Teikning TF3KX af aðstæðum fylgir ekki textalaginu. Gert ráð fyrir að Ingi Sveinsson og TF3SV séu sami maður („átti einnig hugmyndina“).
+- 1979-c1-10 p.7 [m] Fréttasendingar á stuttbylgju: Tíðnitaflan er brengluð í textalagi; skipting tíðna milli tals og morse óviss.
+- 1979-c1-10 p.7 [m] Þátttaka í CQ WW-keppnunum: Siggi tengdur við TF3CW af samhenginu (Jónas og Siggi kepptu heiman frá sér, þ.e. TF3JB og TF3CW). Nafn Guðjóns úr bls. 8.
+- 1980-c2-01 p.1 [m] DXCC-staðan: Kallmerkið „TF3IJ“ (41 land) óvíst (l/I) og sleppt; í 10. tbl. 1979 prentað TF3LJ. „TF3S0“ leiðrétt í TF3SO. Hlustaranúmer prentuð „TF3035“ og „TF3033“.
+- 1980-c2-02 p.4 [m] DXCC-staðan: „TF3AMN 1“ túlkað sem TF3ANN (var með 1 land í fyrri listum). TF3DC/TF5DC með 132 hér en 152 í síðasta blaði; önnur talan er líklega prentvilla.
+- 1980-c2-03 p.5 [m] DXCC-listinn: Leiðrétt: „TF3HM“ → TF3HN, „TP3KX“ → TF3KX, „TF3AHN“ → TF3ANN (samkvæmt fyrri listum). TF5DC skráður sem TF3DC/TF5DC. Tölur í textalagi í sérdálki; pörun kallmerkja og talna gæti skeikað.
+- 1980-c2-04 p.4 [m] DXCC-staðan: „TF3AKN 1“ túlkað sem TF3ANN (fyrri listar). Kallmerki og tölur í aðskildum dálkum í textalagi; pörun skv. röð.
+- 1980-c2-05 p.6 [m] Gervitunglið AMSAT OSCAR-9: Skýringarmynd fylgir ekki textalaginu. „NIDM“ (umsjónarmaður SSC L1) óljóst og sleppt; „G3BRWL“/„G3RWl“ túlkað sem G3RWL.
+- 1980-c2-05 p.8 [m] DX-fréttir: Óljós kallmerki sleppt: „V6ENK/KH4“, „V7KTI“ (QSL-leið 9Q5GB). „C02JA“ → CO2JA, „UQ20C“ → UQ2OC. „8Q7AW“ og „8Q7AV“ báðir prentaðir; annað líklega prentvilla.
+- 1980-c2-05 p.8 [m] Frá gjaldkera: Undirritað „75 de TF5SA“; í 3.–4. tbl. 1980 er gjaldkeri Helgi V. Karlsson, TF3RA, svo undirskriftin kann að vera brengluð. Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-047): TF5SA er OCR-villa fyrir TF3RA, Helga V. Karlsson.
+- 1980-c2-05 p.10 [m] PÍRA getur afgreitt: Undirritað „TF5ANN“; gæti verið prentvilla fyrir TF3ANN.
+- 1980-c2-05 p.12 [m] Radíódagbækur og aðrar söluvörur ÍRA: Lesið af mynd síðunnar; texti að hluta ógreinilegur.
+- 1980-c2-06 p.1 [m] QSL-bæklingur og QSL-möppur frá TF3AC: Fréttin á bls. 1 vísar á framhald „sjá blaðsíðu 5“ en framhaldið (um QSL-möppurnar) er á bls. 3; útileikagreinin er á milli.
+- 1980-c2-07 p.1 [m] Fyrstu SSTV-sambönd frá Íslandi: Dagsetning óljós: textinn segir „23. júlí“ en fyrsta sambandið „24/6“ (líklega 23. júní). Í listanum stendur „W2GHD(Harry)“, líklega sama stöð og W2GND (sést á forsíðumynd). „WA40AA“ lesið sem WA4OAA.
+- 1980-c2-07 p.6 [m] DX-fréttir: Undirritað „75 de TF3NA“ (kallmerki gæti verið rangt lesið). Óljós kallmerki sleppt: „U8L“, „9YVU“, „524YU“ (5Z4YU?).
+- 1980-c2-07 p.7 [m] TF1: Undirritað „73's de TF3SO/TF2HN“; í samantekt stendur TF3HN/1, svo TF2HN er líklega prentvilla. „Óli“ er annar ferðafélaganna en ekki ljóst hvor. Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-051): TF2HN er prentvilla fyrir TF3HN.
+- 1980-c2-09 p.6 [m] DX-fréttir: Undirritað „73 de TF3YH“. Textalagið ruglar kallmerkjum (0/O, 1/I): „600DX“ lesið 6O0DX, „VK30T“ VK3OT. Óljósum „6/8IA“ og „A7XGI“ sleppt. „TF3DC 189“ í DXCC-lista (TF5DC í 6. tbl.).
+- 1981-d16-01 p.21 [m] TF-stuttbylgjuhlustarar: Fyrirsögn í myndhaus, illlæsileg („…TF-STUTTBYLGJUHLUSTARAR…“). Undirritað „73 de TF3JB“. JT1-008 er hlustandanúmer.
+- 1981-d16-02 p.2 [m] Frá ritstjóra: Óundirritað; höfundur talinn ritstjórinn skv. haus (Kristján Benediktsson, TF3KB). Á sömu síðu stutt orðsending gjaldkera (TF3YH) um félagsgjöld 1981 (kr. 250), ekki skráð sérstaklega.
+- 1981-d16-02 p.15 [m] Viðskiptamál: DX-fréttir og dagbók TF3YH: Textalag ruglar 1/I (SVIIW, VEIBL, LAIKI o.fl., lesið sem SV1IW, VE1BL, LA1KI). Stöðvar í dagbókarskrá aðeins í callsigns. „Samplo“ líklega nafn stjórnanda XZ5A, óljóst.
+- 1983-d18-01 p.2 [m] Smáauglýsingar: Textalagið er ruglað milli dálka; lesið af síðumynd. TF3-014 er hlustendanúmer. „TF30F“ lesið sem TF3OF.
+- 1983-d18-01 p.6 [m] I.A.R.U. sendirinn – leiðréttingar og breytingar: Undirritað „73 de TF3-014“ (hlustendanúmer, nafn höfundar ekki gefið).
+- 1983-d18-01 p.8 [m] Tæknimál: Dálkurinn er undirritaður TF3KB í lok bls. 9; undirkaflar eru sér færslur.
+- 1983-d18-01 p.8 [m] Fasaðir vertíkalar: Hluti af dálkinum Tæknimál, sem er undirritaður TF3KB í lok dálksins.
+- 1983-d18-01 p.8 [m] Skarðsía: Hluti af dálkinum Tæknimál, sem er undirritaður TF3KB í lok dálksins.
+- 1983-d18-01 p.8 [m] Radíóamatörar og eiturefni: Hluti af dálkinum Tæknimál, sem er undirritaður TF3KB í lok dálksins.
+- 1983-d18-01 p.9 [m] Amma Dreki og DX-inn: Hluti af dálkinum Tæknimál, undirritað TF3KB.
+- 1983-d18-01 p.10 [m] Ohm: Undirritað „´3DX“; túlkað sem TF3DX (Vilhjálmur Kjartansson, skv. bls. 2).
+- 1983-d18-01 p.14 [m] DX-fréttir: QSL-listinn er mynd; kallmerki lesin af síðumynd og gætu verið ónákvæm. „VK1943“ í textalagi ólæsilegt. Á bls. 15 eru tvær myndir af TF5TP í „Sjakkanum“ án texta.
+- 1985-c4-02 p.1 [m] Amatörradíóþjónustan: Óundirritað; líklega eftir ritstjórann (TF3KB), en það er ekki tekið fram.
+- 1985-c4-02 p.4 [m] Frá aðalfundi ÍRA 1985: Skýrsla formanns; formaðurinn er ekki nafngreindur í blaðinu. Útileikarnir, EME-viðtaka og útvarpslagafrumvarpið eru sér færslur. Matthías Hagvaag er nefndur með hlustendanúmerið TF3-035.
+- 1986-c5-01 p.3 [m] Frá aðalfundi: Hluti af dálkinum „QSP...“ sem er undirritaður (TF3JB) í lok hans á bls. 4; höfundur því líklega TF3JB. Prentað er „TFATT“ (=TF3ATT), „TFIPS“ (=TF1PS), „TF1PSN“ og „TF3TTN“ (túlkað sem TF1PS og TF3TT). Nafnið prentað „Ívars Þórarinnssonar“. Endurskoðandi TF3-030 er hlustendanúmer án nafns. Kynningin í Hljómskálagarðinum var 17. júní 1985. Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-065): TF1PSN og TF3TTN voru rétt prentuð nýliðakallmerki.
+- 1986-c5-01 p.4 [m] Af félagsmönnum: Hluti af dálkinum „QSP...“, undirritaður (TF3JB) í lok dálksins.
+- 1988-c6-01 p.3 [m] Nýliðapróf og nýir leyfishafar: Hluti af dálkinum „QSP...“; sameinar listann yfir þá sem stóðust og fréttina um fyrstu leyfisbréfin (bls. 4). Kallmerkjum tengt við fullt nafn út frá fornöfnum (Heimir, Finnur, Bjarni) í sömu grein.
+- 1988-c6-01 p.7 [m] Námskeið til nýliðaprófs, í pakkvaki og til A-prófs: Rammi á bls. 7 með lóðréttum stimpli „Frestast eina viku“.
+- 1988-c6-02 p.6 [m] Spáð í ... DX: Óundirritað. Ekki ljóst hvort YB0AQL er kallmerki Irisar eða Lloyds (prentað „Iris og Lloyd Colvin … YB0AQL og YB0AQM“). Frásögnin af skíðaleiðangrinum yfir norðurpólinn er sér færsla. TF3JB minnir (V-071) að kallmerki Irisar hafi endað á L, þ.e. YB0AQL (sbr. YL), og Lloyds þá YB0AQM.
+- 1988-c6-03 p.7 [m] Aldur Guðjóns stórlega orðum aukinn: Úrklippa úr Tímanum, texti óreglulegur í textalaginu. Guðjón er líklega TF3AC (sbr. bls. 6) en kallmerki ekki gefið hér.
+- 1989-c7-01 p.8 [m] Núverandi nýliðar og þeir sem hafa staðist nýliðapróf: Listinn virðist enda á J (Jón Börkur); e.t.v. vantar framhald. Ásbjörn Harðarson er hér (TF3ATN) en TF3ATT annars staðar í blaðinu; Elías H. Árnason TF3EAN hér en TF3AEN í myndatexta bls. 5. „TFIEIN“ lesið sem TF1EIN. Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-072): Elías H. Árnason er TF3AEN (TF3EAN er prentvilla); TF3ATN og TF3ATT eru bæði rétt, á sitt hvorum tíma.
+- 1991-c9-01 p.3 [m] QRM...QTC: Smáfréttadálkurinn birtist á þremur stöðum (bls. 3, 13 og 15); hér sem ein færsla. Á bls. 15 eru dálkar ruglaðir í textalaginu. „ZLIOK“ leiðrétt í ZL1OK. „Pétur“ er heiti endurvarpa, ekki maður.
+- 1992-c10-01 p.6 [m] Frá nefndum og ráðum: Höfundur skrifar sem „undirritaður“ en er ekki nafngreindur. Ein málsgrein („Undanfarið hafa menn komið saman…“) er prentuð tvisvar (bls. 6 og 7). Baldvin er hlustandi TF3-033.
+- 1992-c10-01 p.7 [m] Erlendir amatörar með leyfi á Íslandi 1992: Birtist undir fyrirsögninni QRM....QTC. Leiðrétt: „Hans-Jöm“ → Hans-Jörn, „Lehmami“ → Lehmann, „PAOJLS“ → PA0JLS, „DLIMDH“ → DL1MDH (villur í endurgerðum texta).
+- 1992-c10-02 p.4 [l] Kallbók: Bls. 5 er ljósrit af TF-hluta kallbókarinnar 1992 (um 150 kallmerki með nöfnum og heimilisföngum) en skönnunin er svo gróf að hvorki nöfn né kallmerki verða lesin með vissu; listinn er því ekki skráður. Þarfnast handvirkrar yfirferðar eða betra eintaks.
+- 1992-c10-02 p.7 [m] Erlendir amatörar með leyfi á Íslandi 1992: Undir fyrirsögninni QRM....QTC, sami listi og í 1. tbl. 1992. Leiðrétt: „Hans-Jom“ → Hans-Jörn, „DLIEKK“ → DL1EKK, „PAOJLS“ → PA0JLS.
+- 1992-c10-02 p.9 [m] Hvaða reit ert þú??: Myndsíða án textalags, lesin af mynd.
+- 1992-c10-02 p.10 [m] TF útileikarnir 1992: Myndsíða á hlið, gróf skönnun; aðeins aðalatriði lesin. Eyðublöð fylgja á bls. 11 (samantektarblað) og bls. 12 (radíódagbók).
+- 1993-c11-01 p.9 [m] Erlendir radíóamatörar á Íslandi: Leiðrétt augljós innsláttarvillur: OEICLA → OE1CLA, OEIRAB → OE1RAB, OZIKNM → OZ1KNM, G40DA → G4ODA, GOJLF → G0JLF, GOSVO → G0SVO, „Gl0resen“ → Gløresen. „SP5ZKZbyszko Kupczyk“: óljóst hvort kallmerkið er SP5ZK eða SP5ZKZ, því sleppt. „Hans J. Bevg“ eins og prentað (e.t.v. Berg).
+- 1993-c11-01 p.13 [m] Hvaða reit ert þú??: Myndsíða án textalags; sama kort og í 2. tbl. 1992.
+- 1993-c11-01 p.14 [m] TF útileikarnir 1993: Myndsíða á hlið, gróf skönnun; aðeins aðalatriði lesin. Eyðublöð fylgja á bls. 15 (samantektarblað) og bls. 16 (radíódagbók).
+- 1994-c12-02 p.13 [m] TF útileikarnir 1994: Bls. 13 kort af kallsvæðum og QTH-reitum, bls. 14 reglurnar (á hlið, illlæsilegar), bls. 15 samantektarblað og bls. 16 radíódagbók (eyðublöð).
+- 1996-c14-01 p.5 [m] 80M Scout – smíði refaviðtækis: Bls. 5 er teikning án textalags (fyrirsögn „80M SCOUT“); bls. 6 smíðalýsing án höfundarnafns. Hönnuður er Haukur TF3HKT skv. bls. 4.
+- 1996-c14-01 p.8 [m] Skilyrði og sambönd í sumar: Fyrirsagnarlausir molar undirritaðir „'3HP“. Nafn TF3GC úr stjórnarfréttinni á bls. 1.
+- 1997-c15-03 p.5 [m] Í hvaða reit ert þú? Kallsvæði Íslands og QTH-lokator: Síðan er án textalags og kortið prentað á hlið; lesið af mynd. Fyrirsögn á kortinu: „Íslenzkir radíóamatörar – Kallsvæði Íslands og QTH-locator“.
+- 1997-c15-05 p.2 [m] Frá formanni: Um reglugerðina: Textalagið blandar saman dálkum á síðunni. Mynd frá félagsfundinum 12. október 1997 (ljósmynd TF5BW) fylgir.
+- 1998-c16-01 p.11 [m] Reikningar ÍRA fyrir árin 94, 95, 96 og 1997: Taflan er sundurslitin í textalaginu; tölurnar lesnar eftir dálkaröð.
+- 1998-c16-01 p.15 [m] Afsláttur til radíóamatöra: Undir „Úr ýmsum áttum“; undirritað TF5BW, sem gæti átt við allan dálkinn.
+- 1998-c16-02 p.7 [m] Félagatal ÍRA 1998: Fylgirit sem kippa má úr blaðinu. Á bls. 8 eru dálkar sundurlausir í textalaginu; pörun nafna og kallmerkja fylgir röðinni. Þórhallur Pálsson, TF5TP, er merktur „Silent Key“ meðal heiðursfélaga. Hlustendanúmer (TF3-033 o.fl.) eru aðeins í callsigns. Birgir Baldursson er einnig OZ1LVD og Bjarki Brynjarsson LA0GD.
+- 1998-c16-03 p.6 [m] Dræm þátttaka í TF-útileikunum 1997: 
+- 1998-c16-04 p.12 [m] Heimsókn hjá TF3EA í Reykjavík: LA0BX (TF5SJ) skrifar eftirmálann; tvö kallmerki sama manns.
+- 1998-c16-05 p.10 [m] Ræðan sem ekki var flutt í hófi Landssímans þann 24.11.1998: Textalagið er í rugli vegna mynda; lesið af síðumynd. Myndir: frá hófi Landssímans og stjórn ÍRA við afhendingu Collins-tækjanna (TF3TXT).
+- 1999-c17-01 p.4 [m] Reikningar ÍRA fyrir árið 1998: Taflan er sundurlaus í textalaginu; tölur fyrir 1998 lesnar úr dálkaröð.
+- 1999-c17-02 p.2 [m] Skýrsla formanns á aðalfundi ÍRA 28.02.99: Upphaf texta á bls. 2 er í ruglaðri röð vegna myndar. „Bjarni“ og „Halldór“ sem settu upp 5 banda stangarloftnet eru aðeins nefndir með fornafni. Mynd frá aðalfundinum tók TF3GB. Nöfn TF3UA fyllt út úr félagatali.
+- 1999-c17-02 p.4 [m] Fundargerð aðalfundar ÍRA 28.02.99: Framhald á bls. 22. Myndir frá fundinum (TF3GB tók) á bls. 4–6. Nöfn við kallmerki fyllt út úr félagatali blaðsins; TF3-030 (Valtýr Einarsson) er hlustunarnúmer. Fram kom að IARU-gjald á félaga hækkar úr CHF 1,55 í 2,25.
+- 1999-c17-02 p.11 [m] Félagatal ÍRA 1999: Í textalagi bls. 11 og 13 eru nafnadálkur og kallmerkjadálkur aðskildir; parað eftir röð (fjöldi lína stemmir). Hlustunarnúmer (TF3-033 o.fl.) eru í callsigns en ekki sem kallmerki fólks. TF3BB er einnig OZ1LVD; TF3CW skráður sem OZ/TF3CW í Danmörku. Heiðursfélagarnir Ásgeir Magnússon, Sveinn Guðmundsson og Þórhallur Pálsson merktir „Silent Key“.
+- 1999-c17-02 p.17 [m] Ársreikningar ÍRA 1998: Tölur í textalagi eru aðskildar frá skýringum; samtölur lesnar úr samhengi.
+- 1999-c17-02 p.20 [m] Hvernig getur nokkur heilvita maður lært Mors: „Axel“ í texta; fullt nafn úr bls. 18.
+- 1999-c17-02 p.23 [m] Bráðum 20 ára gamalt Evrópumet TF3YH á 15 m CW stendur enn: Hluti af „Úr ýmsum áttum“. Keppnin er ekki nefnd. Heimild TF3DC. Nafn TF3YH úr félagatali.
+- 1999-c17-02 p.24 [m] Nemendur á radíóamatörnámskeiði ÍRA: Ævar, Haukur, Hrafnkell, Valtýr, Jóna og Bergur voru viðstödd en ekki á myndinni.
+- 1999-c17-04 p.2 [m] Frá formanni: Kristján fylltur út sem Kristján Benediktsson TF3KB, fulltrúi á NRAU-fundinum (bls. 7–8, 17). „NARU“ í textanum → NRAU. Samkvæmt AI-rannsókn 15.12.2026 (óstaðfest af ÍRA) (V-210): opinbert nafn klúbbsins er Radíóklúbbur Reykjaness (TF8RX); TF7RX var kallmerki hans í IOTA-keppninni frá Vestmannaeyjum.
+- 1999-c17-04 p.5 [m] Vitahelgin 21–22 ágúst 1999: Framhald á bls. 18. Textalagið á bls. 5 er ruglað vegna myndar; lesið af mynd. „Halli“ með „skókassann“ er líklega TF3HP en það er ekki tekið fram. Anna í myndatexta er ekki nánar tilgreind.
+- 1999-c17-04 p.19 [m] Úr ýmsum áttum: Aðrir pistlar dálksins (JOTA, Hell fréttir, refaveiðar á 40 m, Smíðagamanið) eru sérstakar færslur. Textalagið blandar pistlunum saman.
+- 1999-c17-04 p.19 [m] Foxhunt – refaveiðar á 40 m: Undirritað „Kveðja de TF3JA“; textalagið aðskilur vefslóð og undirskrift frá meginmálinu.
+- 1999-c17-04 p.20 [m] Radíóskátar á landsmóti skáta í júlí ´99: Vala Dröfn Hauksdóttir er bæði á mynd og ljósmyndari (Myndir TF3VD); skráð sem ljósmyndari. Kallmerki Konráðs og Rúnars fyllt út af bls. 3 og 19; HP og KET úr skammstöfunum.
+- 2000-c18-01 p.4 [m] Fundargerðir stjórnarfunda: Framhald á bls. 14.
+- 2000-c18-01 p.8 [m] Útbreiðsla endurvarpa: Myndasíður án texta; titill úr efnisyfirliti. Kortin eru eftir TF3LJ samkvæmt greininni á bls. 14.
+- 2000-c18-01 p.16 [m] Frá fundi POF og ÍRA: Myndasíða án texta; fólkið á myndunum er ekki nafngreint.
+- 2000-c18-02 p.5 [m] Félagatal ÍRA 2000: Hlustendanúmer (t.d. TF3-033, TF8-004, TF5-252) eru í callsigns en ekki skráð sem kallmerki viðkomandi. Textalagið brýtur töfluna upp; röðun nafna og kallmerkja virðist þó heil.
+- 2000-c18-03 p.15 [m] Ársreikningar Í.R.A.: Taflan er rugluð í textalaginu.
+- 2000-c18-04 p.10 [m] Bananatruflanir: 
+- 2000-c18-04 p.12 [m] QRP Tokyo ferð 2000: Textalag blandað milli dálka; samantekt byggð á lesanlegum hlutum.
+- 2000-c18-04 p.14 [m] Hugleiðingar um áhugamálið: Textalag blandað við framhald Frá ritstjóra á sömu síðu.
+- 2000-c18-04 p.15 [m] Chip Margelli aðstoðaði við viðgerð klúbbstöðvarinnar: Fyrsta frétt dálksins „Úr ýmsum áttum“; netfang Janet er kl7mf@dxer.com.
+- 2000-c18-04 p.16 [m] Uppsetning á endurvarpa í Bláfjöllum 99: Aðeins myndir, enginn meginmálstexti.
+- 2000-c18-05 p.4 [m] Fundargerðir stjórnarfunda: Textalag ruglað milli dálka. Andlát tveggja félaga (fundur 2.11.) er skráð sem sérstök færsla.
+- 2000-c18-05 p.14 [m] Í þá gömlu góðu daga: Ekki fullljóst af texta hvort Joel sé sjálfur K8PSV, greinarhöfundur í QST; skráð saman.
+- 2001-c19-01 p.10 [m] Er þetta skemmtilegt áhugamál?: 
+- 2001-c19-01 p.15 [m] Úr ýmsum áttum: Liðirnir 50 MHz Beacon, Söfnun fyrir endurvarpa, Bill Orr og Miðbæjarradíó flutt eru skráðir sérstaklega.
+- 2001-c19-01 p.15 [m] Bill Orr: Heimild: ARRL.
+- 2001-c19-02 p.12 [m] Aðgerðarmagnarar: Framhald í næsta blaði.
+- 2001-c19-02 p.15 [m] Úr ýmsum áttum: Liðirnir GB3CJ, Smá fyrirspurn frá Austur Timor, Söguleg stund, Pírati??? og TF í RadCom eru skráðir sérstaklega.
+- 2001-c19-02 p.15 [m] Söguleg stund: Heimild ARRL.
+- 2001-c19-02 p.15 [m] Pírati???: 
+- 2001-c19-02 p.15 [m] TF í RadCom: Heimild TF3DX.
+- 2001-c19-03 p.10 [m] Ársreikningur ÍRA 2000: Taflan er sundurlaus í textalaginu; dálkapörun er ályktuð út frá samtölum.
+- 2001-c19-03 p.14 [m] Aðgerðarmagnarar (framhald): Framhald úr síðasta blaði. Jöfnur og teikningar eru illa læsilegar í textalaginu.
+- 2001-c19-03 p.16 [m] Frá aðalfundi ÍRA 19. maí 2001: Ein myndin virðist sýna afhendingu silfurmerkis (ályktað af myndinni, ekki texta). Neðst er tilkynning um að næsta blað komi út í byrjun september 2001.
+- 2001-c19-04 p.7 [m] Félagatal ÍRA 2001: Fjórir heiðursfélagar eru merktir „Silent Key“ (TF3AB, TF3SV, TF5TP, TF6GI). Birgir Baldursson er einnig OZ1LVD. Hlustendanúmer (TF3-0xx o.fl.) eru í kallmerkjalistanum; ýmsir félagar eru án kallmerkis. „Ingimundur Björgvinson“ skráð eins og prentað.
+- 2002-c20-04 p.3 [m] Fundargerðir stjórnarfunda: Framhald á bls. 15.
+- 2003-c21-01 p.6 [m] Smá /M upplýsingar: Dálkar blandast í textalaginu á bls. 6–8. Nafnið er prentað „Don Johnsson“.
+- 2003-c21-01 p.9 [m] Það var gaman í den tíð frh.: Framhald úr 4. tbl. 2002. Textinn er í blönduðum dálkum með myndum (Fig 1–5) og erfiður aflestrar í textalaginu.
+- 2003-c21-01 p.13 [m] 14.330 MHz: Nöfn við kallmerki í listanum eru fyllt út úr öðrum stöðum í blaðinu (haus, auglýsing Þórs Þórissonar TF3GW á bls. 15, Birgir TF3BB/OZ1LVD á bls. 11, Stefán TF3S); TF5GW/TF3GW og TF5S/TF3S eru tengd út frá sama kallmerki. Siggi er skráður undir TF3SI (GM5ECO, GM/TF3SI, G4/TF3SI).
+- 2003-c21-01 p.15 [m] Amatörnámskeið: Hluti af dálkinum „Úr ýmsum áttum“.
+- 2003-c21-02 p.3 [m] Fundargerðir stjórnarfunda: Nöfn fundarmanna fengin úr stjórnarlista á bls. 2.
+- 2003-c21-02 p.7 [m] Félagatal ÍRA 2003: Dálkar riðlast í textalagi, einkum á bls. 9, en nöfn og kallmerki eru í réttri röð. Hlustendanúmer: Baldvin Þórarinsson TF3-033, Ingimundur Björgvinson TF3-005, Karl Sigurðsson TF3-073, Matthías Hagvaag TF3-035, Reynir H. Stefánsson TF6-005, Sigurður E. Davíðsson TF5-252, Stefán E. Sigurðsson TF3-029. Birgir Baldursson er einnig OZ1LVD. Klúbbstöðin TF3IRA er í listanum.
+- 2003-c21-03 p.3 [m] Fundargerð aðalfundar ÍRA 17.05.03: Í upphafi fundar var minnst Þóris Mustico TF3EZT sem lést á árinu. Fylgiskjöl: viðverulisti, lagabreytingartillaga TF3KB (88% regla) og tillaga TF3DX um kynningarátak. Ritstjóri tekur fram að fundargerðin hafi ekki verið samþykkt. Nöfn fengin úr stjórnarlista og öðrum greinum blaðsins.
+- 2003-c21-03 p.15 [m] 4W3DX fréttir: Textinn er á ensku.
+- 2003-c21-03 p.16 [m] Frá aðalfundi ÍRA 2003: Engir myndatextar; fólkið á myndunum er ekki nafngreint. Tækin eru væntanlega smíði TF3KX sem hann sýndi á fundinum.
+- 2003-c21-04 p.16 [m] Vetraráætlun ÍRA 2003-2004: Höfundur prentaður sem TF8VET. Dagatalið er ruglað í textalaginu.
+- 2003-c21-05 p.15 [m] Úr ýmsum áttum: Dálkurinn er merktur TF5BW en fréttin undirrituð „73 de TF3KB“ (Kristján); ritstjóri biðst afsökunar á að hún birtist ekki í síðasta blaði.
+- 2003-c21-05 p.15 [m] 50 ára sjakkur eða þar um bil: Skýringartexti á bls. 15, myndir á bls. 16.
+- 2004-c22-01 p.4 [m] Prófað SSTV: Framhald á bls. 14 ásamt athugasemd ritstjóra um að greinin hafi lengi beðið birtingar. Textalagið á bls. 4 er í ruglaðri dálkaröð.
+- 2004-c22-01 p.7 [m] Turninn: Upprunalega frá Tokyo International Radio Association.
+- 2004-c22-01 p.15 [m] DX DX segðu mér hver virkastur á Íslandi er: Hluti af dálkinum Úr ýmsum áttum.
+- 2004-c22-02 p.13 [m] Dippe dutter: „Formaðurinn okkar“ fyllt út sem Haraldur Þórðarson TF3HP. TFY er gamla kallmerki loftskeytastöðvarinnar á Seyðisfirði.
+- 2004-c22-03 p.7 [m] Ársreikningur ÍRA 2003/2004: Tölur í textalagi ruglaðar.
+- 2004-c22-04 p.3 [m] Frá formanni: Framhald á bls. 14. Textalag á bls. 3 blandar saman meginmáli og hliðardálki með ensku broti úr CEPT T/R 61-01 og svari European Radiocommunications Office.
+- 2004-c22-04 p.12 [m] Ferðin til "Mekka" (Dayton): Framhald á bls. 14.
+- 2004-c22-05 p.3 [m] Frá formanni: Textalagið er í blönduðum dálkum og torlesið, en efnið skilst.
+- 2004-c22-05 p.4 [m] Fundargerðir stjórnarfunda: Textalagið blandar dálkum saman; röð liða er sums staðar óljós.
+- 2005-c23-01 p.9 [m] „Langir“ vírar, „stutt“ svar!: Bls. 10 er handteiknuð skýringarmynd á hlið (sendir, kæfing, tjúner, RF-jörð) án textalags. Tilvitnuð innlegg Jakobs TF3SWN, Yngva TF3YH og Kalla TF3KJ eru á bls. 13. Textalagið blandar dálkum.
+- 2005-c23-02 p.3 [m] Fundargerð félagsfundar 15.01.05: Fullum nöfnum bætt við eftir kallmerkjum úr félagatali sama blaðs (t.d. „Kiddi“, „Villi“, „Karl Jóhann“ = TF3KJ). „TF3 KJ“ leiðrétt í TF3KJ.
+- 2005-c23-02 p.4 [m] Fundargerðir stjórnarfunda: Dálkar blandaðir í textalagi. Einnig rætt um bréf vegna rangrar starfrækslu erlendra amatöra á Íslandi og rangra upplýsinga í CQ-DL, og IMD-starfrækslu frá Höfða (verður frá klúbbstöð).
+- 2005-c23-02 p.5 [m] Keppnismál: Textalag með blönduðum dálkum og töflum. Nafn TF3SNN fyllt út úr félagatali; einnig nefndar UBA, Russian PSK, REF, ARRL SSB, WPX SSB, SP DX og EA DX RTTY keppnir.
+- 2005-c23-03 p.3 [m] Fundargerð aðalfundar ÍRA 28.05.05: Textalag með blönduðum dálkum. TF3TF kallaður „Boggi“ og TF8SM „Smári“ í sama blaði. Fullu nafni Smára og ýmissa sem aðeins koma fram með kallmerki er ekki gefið í blaðinu. Einnig rætt um lokað félagssvæði á vef fyrir CQ TF og tillögu TF5BW um að skipta um tölustaf í kallmerki eftir svæðum (TF3BW). Neðst á bls. 7 er auglýsing um sölu á fánum og könnum ÍRA (1.200 kr., hjá Sveini TF3SNN).
+- 2005-c23-03 p.8 [m] Ársreikningur Í.R.A. 2004/2005: Taflan er sundurlaus í textalagi og ekki er alltaf ljóst hvaða tala á við hvaða lið og ár.
+- 2005-c23-03 p.13 [m] Innanlandsfjarskipti með hækkandi sól: TF3GW kallaður „Daddi“; nafn fyllt út úr haus. Taflan er sundurlaus í textalagi; röðun TF3RB (48 QSO, 1.218 stig) og TF3MA (55 QSO, 1.102 stig) er lesin úr samhengi. Sýnishorn viðurkenningarskjals TF1GW fylgir.
+- 2005-c23-04 p.3 [m] Frá formanni: Textalag blandar saman dálkum þessarar greinar og „Afl og truflanir“ á sömu síðu.
+- 2005-c23-04 p.3 [m] Afl og truflanir: Textalag blandar saman dálkum á bls. 3–4.
+- 2005-c23-05 p.3 [m] Frá formanni: Textalag blandar saman tveimur dálkum.
+- 2005-c23-05 p.14 [m] Hver man ekki eftir: Heimild sögð „internetið“; enginn höfundur nefndur. Romeo Stepanenko og Roman Vega eru sami maður samkvæmt greininni en skráðir sem tvö nöfn.
+- 2005-c23-05 p.15 [m] Ég og fleiri TF...: Textalag blandar saman dálkum; skil milli tilvitnunar í TF3KB og texta TF3HP eru óljós.
+- 2006-c24-01 p.4 [m] Fundargerðir stjórnarfunda: Framhald á bls. 15. Textinn á bls. 4 er í blönduðum dálkum.
+- 2006-c24-01 p.8 [m] TF á DX-Summit: 
+- 2006-c24-02 p.1 [m] Forsíðumynd: Otradalur: Myndefnið sjálft er ekki lýst í textanum; líklega Otradalur eða loftnet TF4M. Nöfn fyllt út úr félagatali.
+- 2006-c24-02 p.12 [m] TF á DX-Summit: Framhald á bls. 15. Fullt nafn Jóns Ágústs og Þorvaldar fyllt út úr félagatali.
+- 2006-c24-03 p.16 [m] Keppnismál: Dagsetningar og keppnir í lista TF3AO eru aðskildar í textalagi; pörun þeirra óviss.
+- 2006-c24-04 p.5 [m] Fundargerðir stjórnarfunda: Framhald á bls. 14.
+- 2007-c25-02 p.5 [m] Fundargerð félagsfundar 20.01.07: Kennarar og nefndarmenn eru nefndir með skammstöfunum (KX, HR, HK, AM, GW, KB, GB) sem fylltar voru út úr félagatali blaðsins.
+- 2007-c25-02 p.13 [m] Félagatal Í.R.A. 2007: Hlustendanúmer: Baldvin Þórarinsson TF3-033, Ingimundur Björgvinsson TF3-005, Matthías Hagvaag TF3-035, Sigurður E. Davíðsson TF5-252. Á bls. 16 eru nöfn og heimilisföng í aðskildum dálkum; pöruð eftir röð. Ólafur B. Ólafsson er skráður LX3TF/TF3ML í Lúxemborg.
+- 2007-c25-02 p.17 [m] Ársreikningur Í.R.A. 2006/2007: Talnadálkar í textalaginu eru sundurlausir; pörun talna og liða er ekki alls staðar örugg.
+- 2008-c26-02 p.15 [m] Kallmerki og kallsvæði: 
+- 2008-c26-02 p.23 [m] Skilyrðin til NY, NY: Taflan er rugluð í textalaginu og er aðeins tekin saman.
+- 2008-c26-02 p.25 [m] Loftnet og QTH Jóns Ingvars Óskarssonar, TF1JI undir Eyjafjöllum: Aðeins fyrirsögn og ljósmynd, enginn texti.
+- 2008-c26-03 p.31 [m] Kallmerki (úr bæklingi prófnefndar 1999): Síðan er mynd án textalags; skráð eftir myndinni. Prentað síðunúmer bæklingsins er 16.
+- 2008-c26-04 p.4 [m] Aðalfundur 2008: Fundargerð ritaði TF3GL en TF3HR tók við undir liðnum önnur mál. Fundarmenn minntust Konráðs Þórissonar TF3KE með þögn. Í fundargerðinni eru margir nefndir aðeins með viðskeyti (t.d. „Þór TON“, „GB“); GB er ekki skráður þar sem forskeyti vantar. „TF0“ er kallsvæði, ekki kallmerki.
+- 2008-c26-04 p.37 [m] Ársreikningur 2007/2008: Síðurnar eru myndir án textalags; tölur lesnar af mynd og sumar óskýrar.
+- 2009-c27-01 p.6 [m] Fréttir af starfsemi félagsins: Dálkarnir eru í ruglaðri röð í textalaginu. Undirfréttir um útileika, TF3W í CQ WW SSB, LotW-kvöld, loftnetsuppsetningu, NRAU-fund og nýjan vef eru skráðar sér. Síðan virðist afrit af wiki-síðu („Last changed ... by TF3HR Hrafnkell Eiríksson“).
+- 2009-c27-01 p.7 [m] TF3W í CQ WW SSB: Hluti af „Fréttir af starfsemi félagsins“. Stigataflan eftir böndum er brengluð í textalaginu.
+- 2009-c27-01 p.20 [m] DXCC-staða íslenskra amatöra: TF2JB tengdur Jónasi Bjarnasyni út frá grein hans á bls. 33 (breytti kallmerki úr TF3JB í TF2JB).
+- 2009-c27-01 p.35 [m] Árangur TF-stöðva í CQWW DX-keppnunum: Töflur 1–5 á bls. 36–38 eru brenglaðar í textalaginu; tafla 5 staðfest af mynd. Greinin endar á tilvitnun í TF3MA (sk) frá 28.3.2008 um skilyrði á Íslandi. TF3YH tengt Yngva Harðarsyni út frá bls. 34 og 49.
+- 2009-c27-02 p.5 [m] Fréttir af starfsemi félagsins: Fréttirnar um 40 m bandið, bandplanið og fundargerð rabbfundarins um neyðarfjarskipti eru skráðar sér. Röð dálka í textalaginu er rugluð. Undirritaður CQ WPX RTTY-fréttarinnar er ekki nafngreindur.
+- 2009-c27-02 p.17 [m] Samanburður á loftnetum: Ritstjóri bætir við athugasemd um dBi/dBd-tölur Optibeam. Í töflunni er TF3IRA prentað „TF3ÍRA“.
+- 2009-c27-02 p.24 [m] Ársreikningur ÍRA 2008–2009: Tölur í textalaginu eru sundurlausar; samtalstölur kunna að hafa raðast rangt.
+- 2009-c27-02 p.26 [m] Tillögur um lagabreytingar: Dálkaröð í textalaginu er rugluð.
+- 2009-c27-02 p.28 [m] TF QSL-kort frá 1935: Jónas Bjarnason sendi blaðinu myndirnar. Samkvæmt AI-rannsókn 17.12.2026 (óstaðfest af ÍRA) (V-479): kortin eru frá TF5C (Sigurður Finnbogason, síðar TF3SF) og TF3G („OLD 3EA“, Einar Pálsson), bæði stíluð á ON4NC. Samkvæmt AI-rannsókn 19.12.2026 (óstaðfest af ÍRA) (V-545/V-550): TF3G á kortinu frá 1935 er Einar Pálsson (síðar TF3EA); kallmerkinu var úthlutað aftur 2009 til Gísla G. Ófeigssonar.
+- 2009-c27-03 p.12 [m] Ársreikningar ÍRA 2008-2009: Eignalistinn á bls. 14 er illa rakinn í textalaginu (sjá review).
+- 2009-c27-03 p.19 [m] Gamalt og gott (QSL TF5C): Merkt „(Aðsent frá TF2JB)“.
+- 2009-c27-04 p.52 [m] Góður gestur frá Noregi í klúbbstöð ÍRA: Aðeins mynd með texta á baksíðu.
+- 2010-c28-02 p.4 [m] Frá formanni: Dálkurinn er dagbók formanns; efnismeiri atriði (próf, tíðniheimildir, erindi, keppnir, WAZ, loftnetavinna) eru skráð sem sérfærslur. Ritstjóri bætir inn athugasemd um að TF3W hafi fallið niður vegna eldgossins á Fimmvörðuhálsi.
+- 2010-c28-02 p.6 [m] CQ World Wide 160 metra CW keppnin 2010: Hluti af dálkinum „Frá formanni“. Myndatexti á bls. 7 sýnir loftnetsstöng TF3SG.
+- 2010-c28-02 p.18 [m] 500 kHz bandið á Íslandi: Textalagið er í ruglaðri dálkaröð en efnið er skiljanlegt. Í greininni eru töflur yfir heimildir í IARU-svæðum I–III. Sagt er frá því að 500 kHz samband hafi bjargað áhöfn Geysis á Vatnajökli 1950.
+- 2010-c28-02 p.22 [m] 70 MHz bandið á Íslandi: Textalagið er í ruglaðri dálkaröð. Töflur yfir heimildir á Norðurlöndum og í IARU-svæði I og yfir radíóvita á 70 MHz (bls. 26).
+- 2011-c29-01 p.7 [m] Fimmtudagserindi TF3CY: Hvernig hefur maður EME QSO á 50 MHz?: Liður 12 í „Frá formanni“. Fólkið á myndum á bls. 7 (ljósm. TF3G og TF3SNN) er talið með hér.
+- 2011-c29-02 p.4 [m] Úrslit í CQ WW WPX CW keppninni 2010: Liður 5 í „Frá formanni“ með töflu neðst á bls. 4. Nafn TF3SG fyllt út úr heftinu.
+- 2011-c29-02 p.15 [m] Fundargerðir stjórnar Í.R.A.: Textalagið blandar saman dálkum og fundum (einkum bls. 15–16), svo röð liða var endurröðuð við lestur. Fullt nafn ritara úr undirskrift; nöfn annarra stjórnarmanna og TF3KB, TF3CY o.fl. fyllt út úr heftinu. Í fundargerð 10. mars dreifði formaður páskaeggjum og málshættir stjórnarmanna eru skráðir. Leiðrétt úr „TF3JI“ skv. AI-rannsókn 25.12.2026 (V-578).
+- 2011-c29-03 p.31 [m] Ferðadúbletta fyrir öll bönd: Textalag bls. 31 og 33–35 er mjög ruglað; sjá review.
+- 2011-c29-03 p.41 [m] Fundargerðir stjórnar Í.R.A.: Dálkaröð í textalagi er rugluð (liðir fundar 14 og fundar 1 blandast á bls. 41). Nöfn PB2T, SM7TAZ og TF3SB fyllt inn úr öðrum hluta sama blaðs. Á bls. 43 er auk þess myndatexti „Úr félagsstarfinu“: loftnetaprófun í Skeljanesi 16. júní 2011 þar sem TF3CY, TF3WO og TF3TNT prófa samanbrotinn tvípól (ljósm. TF3LMN). Leiðrétt úr „TF3JI“ skv. AI-rannsókn 25.12.2026 (V-608).
+- 2011-c29-04 p.31 [m] Vetraráætlun Í.R.A. október, nóvember og desember 2011: Taflan er á hlið og textalagið ruglað; lesið af mynd af síðunni. Fullum nöfnum (TF3VS, TF8GX, TF3TNT, TF3WO, TF4M) bætt við úr sama hefti. Kallmerki leiðangursins er prentað JX50; rétt er JX5O (V-625).
+- 2012-c30-03 p.37 [m] Fundargerð stjórnar Í.R.A. nr. 12, 2012: Hluti af „Fundargerðir stjórnarfunda“. Prentuð dagsetning, 5. júlí 2012, passar ekki við efnið; sjá ábendingar.
+- 2013-c31-03 p.20 [m] Horfnar gersemar, myndir TF3AM af Rjúpnahæð: Myndasíður án texta; titill og ljósmyndari eru úr efnisyfirliti. Á forsíðu heitir efnið „Horfnar mynjar, myndir af Rjúpnahæð“. Lýsing er byggð á myndunum.
+- 2018-c32-02 p.8 [m] Skeljanes, loftnetatilraunir: Haukur og Davíð eru aðeins nefndir með fornafni; fullt nafn er fengið af lista yfir próftaka á bls. 11.
+- 2018-c32-02 p.21 [m] Engin lognmolla í kringum TF3ML: 
+- 2019-c33-01 p.9 [m] RA1UAW í Skeljanesi: Kallmerki Elísabetar er prentað á tvo vegu. Leiðrétt úr „RA1UAW“ skv. AI-rannsókn 25.12.2026 (V-830).
+- 2019-c33-01 p.27 [m] TF3YOTA og PA3L í Skeljanesi: Orðalagið „145 að þessu sinni“ er túlkað sem fjöldi sambanda 30. desember.
+- 2019-c33-02 p.12 [m] OZ7AM í Skeljanesi: Í texta og myndatexta er kallmerkið ranglega prentað OZ7OM (V-866).
+- 2020-c34-04 p.44 [m] Starfsáætlun stjórnar ÍRA 2020/21: 
+- 2021-c35-04 p.18 [m] Góðir gestir í Skeljanesi: TF1SS, TF2000, TF2R, TF3IRA, TF3JAM, TF3W, TF4RRC og TF7X eru aðeins í kallmerkjalista, þar sem þau virðast vera félags- eða hópstöðvar. TF2JB er fyrra kallmerki TF3JB (sjá bls. 44). Leiðrétt úr „Jóhannes Zoëga“ skv. AI-rannsókn 25.12.2026 (V-1121).
+- 2021-c35-04 p.29 [m] Þegar hlutirnir ganga upp: Kallmerki Benedikts Sveinssonar (TF3T) er fyllt inn eftir „Benedikt, TF3T“ á bls. 22.
+- 2021-c35-04 p.48 [m] Besti árangur TF í CQWW SSB keppninni frá upphafi: Nöfn við kallmerki eru fyllt inn eftir öðrum síðum blaðsins. TF3SG árið 2013 er Guðmundur Sveinsson, handhafi frá 2006 (bls. 42). Leiðrétt úr „TF3RB“ skv. AI-rannsókn 25.12.2026 (V-1131).
+- 2022-c36-04 p.11 [m] IARU HF Championship keppnin 2022: Fréttir á bls. 11, 13 og 17. Fjöldi sambanda TF3HQ er ýmist sagður 162 eða 65, sjá review.
+- 2022-c36-04 p.59 [m] DXCC skráning TF kallmerkja: Nöfn eru fyllt út eftir öðrum stöðum í blaðinu; TF3SV, TF5SV og TF3C eru sama skráning.
+- 2023-c37-01 p.42 [m] TF3AM í CQ WPX SSB keppninni 29.-30. mars 2008: Höfundur er ekki nafngreindur við textann; sjá athugasemd til yfirferðar.
+- 2023-c37-02 p.9 [m] WAE RTTY keppnin 2022, úrslit: Sæti og stig TF3PPN stangast á við hin sætin.
+- 2023-c37-02 p.14 [m] DXCC skráning TF kallmerkja: Kallmerki önnur en TF3MH eru lesin úr smárri og óskýrri mynd af töflunni.
+- 2023-c37-03 p.23 [m] DXCC skráning TF kallmerkja: Kallmerkin eru lesin af mynd af töflunni. Nöfn eru fyllt inn úr sama blaði.
+- 2024-c38-01 p.11 [m] DXCC skráning TF kallmerkja: Kallmerkin í töflunni eru lesin af smárri mynd. Nöfn eru fyllt inn úr sama blaði þar sem þau koma fram.
+- 2024-c38-01 p.31 [m] Uppfærð DXCC staða TF kallmerkja: Kallmerkin í töflunni eru lesin af smárri mynd; „TFVS“ og „TFDT“ í henni eru skráð sem TF3VS og TF3DT. Nöfn eru fyllt inn úr sama blaði.
+- 2024-c38-02 p.15 [m] Uppfærð DXCC staða TF kallmerkja: Kallmerkin í töflunni eru lesin af smárri mynd. Nöfn eru fyllt inn úr sama blaði þar sem þau koma fram.
+- 2024-c38-02 p.33 [m] Áhugaverð TF QSL kort: Lesið af myndum, enginn texti fylgir. Dagsetningin „5/6 '47“ er lesin sem 5. júní. Gunnar Einarsson bar TF3HG 1947; kallmerkið er nú Helga Gunnarssonar (V-1524).
+- 2024-c38-03 p.9 [m] Uppfærð DXCC staða TF kallmerkja: Kallmerkin í töflunni eru lesin af smárri mynd. TF3SV er þar einnig skráður TF5SV/TF3C. Nöfn eru fyllt inn úr sama blaði þar sem þau koma fram.
+- 2024-c38-04 p.12 [m] RSGB IOTA keppnin 2024: Liður í dálkinum „Félagsstarfið í júlí til september“. Tölum um sambönd og margfaldara ber ekki saman.
+- 2024-c38-04 p.39 [m] Helstu DX keppnir í okt.–des. 2024 og jan. 2025: Dagsetningar í janúar virðast vera frá árinu 2024.
+- 2025-c39-03 p.58 [m] Stofnsamningur Péturs mikla: Prentaður titill er „Stofnsamningur Pétur mikla“. Nöfnin eru lesin af handskrifuðum undirskriftum.
+- 2025-c39-04 p.43 [m] QSL kort þriggja SK OM: Aðeins myndir; nöfn og ártöl eru lesin af kortunum. Kallmerki mótstöðvanna eru handskrifuð og ekki skráð. Gunnar Einarsson bar TF3HG 1947; kallmerkið er nú Helga Gunnarssonar (V-1524).
+- 2026-c40-01 p.26 [m] Ný kallmerki eru komin í loftið: Prentað er TF3SH en líklega er átt við TF1SH. TF3JON tók myndina.
+- 2026-c40-02 p.27 [m] Fræðsluerindi 2023–2026 (13. mars): Aðeins efsti hluti töflunnar sést, á óskýrri mynd.
+
+## Most common tags
+
+loftnet (520), keppni (502), Skeljanes (443), CW (390), félagsaðstaða (303), SSB (272), QSL (247), námskeið (237), aðalfundur (227), 80 m (223), endurvarpi (213), DX (203), IARU (198), VHF (194), 2 m (190), CQ TF (187), útileikar (181), smíði (180), TF3IRA (175), DXCC (175), skilyrði (170), stjórnarfundur (167), félagsstöð (161), erindi (159), viðurkenningar (156), 20 m (141), RTTY (140), CQ WW (139), 160 m (137), úrslit (134), ARRL (132), saga (131), kallmerki (128), gervitungl (123), viðtæki (119), UHF (112), neyðarfjarskipti (107), 6 m (105), opið hús (101), QRP (100), stjórn (99), fundargerð (97), HF (95), 40 m (91), próf (89), heimsókn (82), félagsgjöld (82), SDR (79), FT8 (77), reglugerð (75), PFS (71), morse (69), prófnefnd (69), 70 cm (68), forsíðumynd (68), leyfi (67), Fjarskiptastofa (67), félagsstarf (65), NRAU (63), endurvarpar (63), APRS (63), SAC (62), truflanir (62), CQ WPX (61), radíóviti (58), amatörpróf (58), vitahelgi (56), kynning (55), 10 m (53), andlát (52), nýliðar (52), vetrardagskrá (52), sendir (50), magnari (50), mors (50), 4 m (49), refaveiðar (48), Bláfjöll (48), YOTA (48), minning (47)

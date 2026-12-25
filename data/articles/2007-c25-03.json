@@ -1,0 +1,133 @@
+{
+  "issue": "2007-c25-03",
+  "pages": [1, 16],
+  "issue_meta": {
+    "date_text": "3. tölublað, 11. nóvember 2007",
+    "month": 11,
+    "editors": [{"name": "Jón Þóroddur Jónsson", "callsign": "TF3JA"}],
+    "note": "Fyrsta blað nýs ritstjóra, Jóns Þórodds Jónssonar, TF3JA. Á forsíðu er tilkynnt andlát Konráðs Þórissonar, TF3KE, og efnisyfirlit."
+  },
+  "officials": [
+    {"name": "Jón Þóroddur Jónsson", "callsign": "TF3JA", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 2007, "year_end": null, "source": "haus", "page": 1},
+    {"name": "Hrafnkell Eiríksson", "callsign": "TF3HR", "role": "formaður", "role_text": "formaður", "year": 2007, "year_end": null, "source": "aðalfundur", "page": 6},
+    {"name": "Þór Þórisson", "callsign": "TF3GW", "role": "varaformaður", "role_text": "varaformaður", "year": 2007, "year_end": null, "source": "aðalfundur", "page": 6},
+    {"name": "Ársæll Óskarsson", "callsign": "TF3AO", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 2007, "year_end": null, "source": "aðalfundur", "page": 6},
+    {"name": "Georg Magnússon", "callsign": "TF3LL", "role": "ritari", "role_text": "ritari", "year": 2007, "year_end": null, "source": "aðalfundur", "page": 6},
+    {"name": "Sveinn Bragi Sveinsson", "callsign": "TF3SNN", "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 2007, "year_end": null, "source": "aðalfundur", "page": 6},
+    {"name": "Jón Gunnar Harðarson", "callsign": "TF3PPN", "role": "varamaður", "role_text": "varamaður", "year": 2007, "year_end": null, "source": "aðalfundur", "page": 6},
+    {"name": "Þór Magnússon", "callsign": "TF3TON", "role": "varamaður", "role_text": "varamaður", "year": 2007, "year_end": null, "source": "aðalfundur", "page": 6},
+    {"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "formaður", "role_text": "formaður", "year": 1996, "year_end": 2007, "source": "grein", "page": 3},
+    {"name": "Brynjólfur", "callsign": "TF5BW", "role": "ritstjóri", "role_text": "ritstjóri", "year": 2007, "year_end": null, "source": "grein", "page": 3}
+  ],
+  "review": [
+    {"page": 2, "kind": "óvíst", "text": "Í leiðara ritstjóra er þakkað „Billa“ fyrir útgáfu blaðsins undanfarin ár; það er líklega fyrri ritstjóri, Brynjólfur TF5BW, en það kemur ekki fram. Er það rétt?"},
+    {"page": 3, "kind": "óvíst", "text": "Í Spjalli formanns segir að Haraldur Þórðarson TF3HP hafi lokið störfum sem formaður eftir langan tíma; skráð sem formaður 2007 (fráfarandi) þar sem upphafsár kemur ekki fram."}
+  ],
+  "articles": [
+    {
+      "title": "Andlát: Konráð Þórisson, TF3KE",
+      "title_inferred": true,
+      "type": "minning",
+      "summary": "Stutt tilkynning á forsíðu um andlát Konráðs Þórissonar, TF3KE, sem var virkur amatör um árabil og lengi fremstur í flokki radíóskáta. Félagar votta Völu og fjölskyldu samúð.",
+      "authors": [],
+      "mentioned": [{"name": "Konráð Þórisson", "callsign": "TF3KE"}, {"name": "Vala", "callsign": null}],
+      "callsigns": ["TF3KE"],
+      "tags": ["andlát", "radíóskátar"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": 1,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Leiðari ritstjóra",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Nýr ritstjóri, Jón Þóroddur Jónsson TF3JA, kynnir sig og þakkar forvera sínum. Hann setur sér markmið um a.m.k. fjögur blöð á ári (haust-, jóla-, vetrar- og vorblað) og skilafrest efnis í lok mánaðar fyrir útgáfu. Myndir af balúnum eru dreifðar um blaðið.",
+      "authors": [{"name": "Jón Þóroddur Jónsson", "callsign": "TF3JA", "role": "höfundur"}],
+      "mentioned": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW"}, {"name": "Stefán Arndal", "callsign": null}, {"name": "Georg Magnússon", "callsign": "TF3LL"}, {"name": "Hrafnkell Eiríksson", "callsign": "TF3HR"}, {"name": "Guðmundur Löve", "callsign": "TF3GL"}],
+      "callsigns": ["TF3JA", "TF3LL", "TF3HR", "TF3GL", "TF5BW"],
+      "tags": ["CQ TF", "ritstjórn", "útgáfa", "balún"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Spjall formanns",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Nýkjörinn formaður, Hrafnkell TF3HR, fer yfir sumarið: vel heppnaða TF útileika með metþátttöku, vitahelgi við Knarrarósvita (yfir 900 sambönd), námskeið Harðar Mars TF3HM fyrir háskólanema, formannsskipti og nýjan ritstjóra. Einnig um húsnæðismálin í Skeljanesi og vetrardagskrána.",
+      "authors": [{"name": "Hrafnkell Eiríksson", "callsign": "TF3HR", "role": "höfundur"}],
+      "mentioned": [{"name": "Hörður Mar", "callsign": "TF3HM"}, {"name": "Vilhjálmur", "callsign": "TF3DX"}, {"name": "Haraldur Þórðarson", "callsign": "TF3HP"}, {"name": "Jón Þóroddur Jónsson", "callsign": "TF3JA"}, {"name": "Brynjólfur", "callsign": "TF5BW"}, {"name": "Kristinn Andersen", "callsign": "TF3KX"}, {"name": null, "callsign": "TF3HK"}, {"name": null, "callsign": "TF3AM"}, {"name": "Þór Þórisson", "callsign": "TF3GW"}, {"name": "Georg Magnússon", "callsign": "TF3LL"}],
+      "callsigns": ["TF3HR", "TF3HM", "TF3HI", "TF3DX", "TF3HP", "TF3JA", "TF5BW", "TF3KX", "TF3HK", "TF3AM", "TF3GW", "TF3LL"],
+      "tags": ["útileikar", "vitahelgi", "Knarrarósviti", "námskeið", "félagsaðstaða", "Skeljanes"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 4,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Myndatexti „Frá vitahelginni 2007“ og mynd af balún á bls. 4."
+    },
+    {
+      "title": "Úrdráttur úr fundargerðum stjórnarfunda ÍRA",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Úrdrættir úr þremur stjórnarfundum 2007 (29.05., 14.08. og 18.09.): verkaskipting nýrrar stjórnar, leit að nýjum ritstjóra, húsnæðismál í Skeljanesi og svarbréf Hrólfs Jónssonar hjá Reykjavíkurborg, útileikar, vitahelgi, amatörnámskeið og vetrardagskrá 2007–2008.",
+      "authors": [{"name": "Georg Magnússon", "callsign": "TF3LL", "role": "höfundur"}],
+      "mentioned": [{"name": "Hrafnkell Eiríksson", "callsign": "TF3HR"}, {"name": "Hrólfur Jónsson", "callsign": null}, {"name": "Þór Þórisson", "callsign": "TF3GW"}, {"name": "Þorvaldur", "callsign": "TF4M"}, {"name": "Ársæll Óskarsson", "callsign": "TF3AO"}, {"name": "Sveinn Bragi Sveinsson", "callsign": "TF3SNN"}, {"name": "Jón Gunnar Harðarson", "callsign": "TF3PPN"}, {"name": "Þór Magnússon", "callsign": "TF3TON"}, {"name": "Hörður Mar", "callsign": "TF3HM"}, {"name": "Kristinn Andersen", "callsign": "TF3KX"}, {"name": "Vilhjálmur", "callsign": "TF3DX"}, {"name": "Brynjólfur", "callsign": "TF5BW"}],
+      "callsigns": ["TF3LL", "TF3HR", "TF3GW", "TF4M", "TF3AO", "TF3SNN", "TF3PPN", "TF3TON", "TF3HM", "TF3KX", "TF3DX", "TF5BW"],
+      "tags": ["stjórnarfundur", "félagsaðstaða", "Skeljanes", "vetrardagskrá", "vitahelgi", "útileikar"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 6,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Hjámiðjufæddir dípólar (OCFD)",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Guðmundur Löve TF3GL lýsir smíði tveggja hjámiðjufæddra fjölbandadípóla (160 m og 80 m) með leggjahlutföllin 3:5 og 4:1/6:1 balún, hönnun í EZNEC, standbylgjumælingum á öllum böndum, útgeislunarmynstri og reynslu á útileikunum.",
+      "authors": [{"name": "Guðmundur Löve", "callsign": "TF3GL", "role": "höfundur"}],
+      "mentioned": [{"name": "Loren Windom", "callsign": "W8GZ"}, {"name": "Georg Magnússon", "callsign": "TF3LL"}, {"name": "Vilhjálmur", "callsign": "TF3DX"}],
+      "callsigns": ["TF3GL", "W8GZ", "TF3LL", "TF3DX"],
+      "tags": ["loftnet", "dípóll", "OCFD", "balún", "EZNEC", "útileikar"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 11,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Þú ert S9! Og hvað þýðir það?",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Kristinn Andersen TF3KX fjallar um RST-kerfið og S-mæla og segir frá mælingum á S-mæli Icom IC-746: S-einingar voru um 2–5 dB en ekki 6 dB, dB-skalinn ofan S9 var ónákvæmur, 20 dB deyfiliður deyfði um 26 dB. Tölulegur samanburður með S-mæli er því vafasamur.",
+      "authors": [{"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3KX"],
+      "tags": ["S-mælir", "mælingar", "viðtæki", "IC-746", "RST"],
+      "pdf_page_start": 12,
+      "pdf_page_end": 13,
+      "printed_page_start": 12,
+      "confidence": "high",
+      "notes": "Á bls. 13 er mynd af fjarskiptatækjum frá innrásinni í Normandí 1944."
+    },
+    {
+      "title": "Um kaup á nýrri amatörstöð; framhald",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Framhald greinar Jónasar Bjarnasonar TF2JB: 40 gerðir HF-stöðva frá 8 framleiðendum flokkaðar í QRP-stöðvar, bílstöðvar og heimastöðvar eftir verði, með töflu um afl, stærð, þyngd og innkaupsverð. Einnig um nýjar stöðvar á Tokyo Ham Fair 2007, Icom IC-7200 og Yaesu FT-950.",
+      "authors": [{"name": "Jónas Bjarnason", "callsign": "TF2JB", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF2JB"],
+      "tags": ["sendiviðtæki", "HF", "verðkönnun", "Tokyo Ham Fair", "Icom", "Yaesu"],
+      "pdf_page_start": 14,
+      "pdf_page_end": 16,
+      "printed_page_start": 14,
+      "confidence": "high",
+      "notes": "Taflan á bls. 15 er sundurlaus í textalagi; skoða PDF ef þarf."
+    }
+  ]
+}

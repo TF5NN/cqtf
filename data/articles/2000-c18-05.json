@@ -1,0 +1,430 @@
+{
+  "issue": "2000-c18-05",
+  "pages": [1, 17],
+  "issue_meta": {
+    "date_text": "5. tbl. 18. árg. 2000, desember",
+    "month": 12,
+    "editors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW"}],
+    "note": "Forsíðumynd frá heimsókn Ole Garpestad, LA2RR, til TF3IRA; á myndinni eru TF3FK, TF3AS, TF3AO, LA2RR, TF3TXT, TF3HP, TF3BM, TF3TNT, TF3A, G0IAW og TF3VGT. Myndina tók TF3KB. Á bls. 17 eru greiðsluseðlar (VISA/Euro) fyrir félagsgjöld."
+  },
+  "officials": [
+    {"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "formaður", "role_text": "formaður", "year": 2000, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Bjarni Sverrisson", "callsign": "TF3GB", "role": "varaformaður", "role_text": "varaformaður", "year": 2000, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS", "role": "ritari", "role_text": "ritari", "year": 2000, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Guðjón H. Egilsson", "callsign": "TF3WOT", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 2000, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Heimir S. Jónsson", "callsign": "TF3TXT", "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 2000, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Friðrik Kristjánsson", "callsign": "TF3FK", "role": "varamaður", "role_text": "varamaður", "year": 2000, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Halldór Christensen", "callsign": "TF3GC", "role": "varamaður", "role_text": "varamaður", "year": 2000, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 2000, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "annað", "role_text": "formaður undirbúningsnefndar NRAU-formannafundar", "year": 2000, "year_end": null, "source": "grein", "page": 4},
+    {"name": "Ársæll Óskarsson", "callsign": "TF3AO", "role": "annað", "role_text": "í undirbúningsnefnd NRAU-formannafundar", "year": 2000, "year_end": null, "source": "grein", "page": 4},
+    {"name": null, "callsign": "TF3LA", "role": "annað", "role_text": "í undirbúningsnefnd NRAU-formannafundar", "year": 2000, "year_end": null, "source": "grein", "page": 4},
+    {"name": null, "callsign": "TF3LFT", "role": "annað", "role_text": "í undirbúningsnefnd NRAU-formannafundar", "year": 2000, "year_end": null, "source": "grein", "page": 4}
+  ],
+  "review": [
+    {"page": 4, "kind": "óvíst", "text": "Fundargerð 2.11.2000: TF3AO, TF3LA og TF3LFT „hafa verið beðnir um að ganga í“ undirbúningsnefnd NRAU-formannafundar „og er ekki annað vitað en að svo verði“. Skráðir sem nefndarmenn; gengu þeir í nefndina?"},
+    {"page": 1, "kind": "ósamræmi", "text": "Norski gesturinn LA2RR er nefndur „Ole Garpestad“ í þessu blaði en „Ole Garpested“ í 4. tbl. 2000. Hvor ritháttur er réttur?"},
+    {"page": 12, "kind": "óvíst", "text": "Í „JOTA 2000“ eru stjórnendur TF8JAM nefndir „Gulli, GX, Smári, SM og Óli, MLT“; Gulli er TF8GX og Óli talinn TF3MLT, en fullt kallmerki Smára kemur ekki fram. Hvert er kallmerki hans?"}
+  ],
+  "articles": [
+    {
+      "title": "Forsíðumynd: heimsókn Ole Garpestad, LA2RR, til TF3IRA",
+      "title_inferred": true,
+      "type": "annað",
+      "summary": "Hópmynd frá heimsókn Ole Garpestad, LA2RR, til klúbbstöðvarinnar TF3IRA, með ellefu nafngreindum amatörum. Myndina tók Kristján Benediktsson, TF3KB.",
+      "authors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "ljósmyndir"}],
+      "mentioned": [
+        {"name": "Ole Garpestad", "callsign": "LA2RR"},
+        {"name": "Friðrik Kristjánsson", "callsign": "TF3FK"},
+        {"name": null, "callsign": "TF3AS"},
+        {"name": "Ársæll Óskarsson", "callsign": "TF3AO"},
+        {"name": "Heimir S. Jónsson", "callsign": "TF3TXT"},
+        {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
+        {"name": null, "callsign": "TF3BM"},
+        {"name": null, "callsign": "TF3TNT"},
+        {"name": null, "callsign": "TF3A"},
+        {"name": null, "callsign": "G0IAW"},
+        {"name": null, "callsign": "TF3VGT"}
+      ],
+      "callsigns": ["TF3KB", "LA2RR", "TF3IRA", "TF3FK", "TF3AS", "TF3AO", "TF3TXT", "TF3HP", "TF3BM", "TF3TNT", "TF3A", "G0IAW", "TF3VGT"],
+      "tags": ["forsíða", "heimsókn", "NRAU", "TF3IRA"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Frá ritstjóra",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Fréttasíða á vef ÍRA verður lögð niður 2001 ef efni berst ekki; TF3MLT, TF3VS, TF3NJ og TF3AO taka að sér fastar síður í blaðinu. Krossbander var settur upp á Þrándarhlíðarfjalli í Skagafirði, nýtt 9 dB loftnet sett á endurvarpann Tóta á Vaðlaheiði og ráðgert er að setja endurvarpa á Gagnheiði.",
+      "authors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Ólafur B. Ólafsson", "callsign": "TF3MLT"},
+        {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS"},
+        {"name": "Níels J. Kristjánsson", "callsign": "TF3NJ"},
+        {"name": "Ársæll Óskarsson", "callsign": "TF3AO"},
+        {"name": "Sigurður Harðarson", "callsign": "TF3WST"},
+        {"name": "Stefán Þórhallsson", "callsign": "TF3S"},
+        {"name": "Þór", "callsign": "TF3GW"},
+        {"name": "Þórir", "callsign": "TF3EZT"}
+      ],
+      "callsigns": ["TF5BW", "TF3MLT", "TF3VS", "TF3NJ", "VE6NJK", "TF3AO", "TF3WST", "TF3S", "TF3GW", "TF3EZT"],
+      "tags": ["endurvarpi", "krossbander", "Vaðlaheiði", "Gagnheiði", "vefsíða", "2 m"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Frá formanni",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Formaður lítur yfir árið: lítið hefur komið frá P&F um reglugerðartillögur, óánægja er með morsepróf, fáir nýir leyfishafar fara í loftið og þátttaka T-leyfishafa í keppnum er dræm. Nú má nota klúbbstöðvar með B- eða C-leyfishafa sem ábyrgðarmann; Radíóskátar héldu námskeið og Axel TF3AX kenndi mors. Almennur félagsfundur verður í janúar og erindi Ágústs Bjarnasonar, TF3OM, í febrúar.",
+      "authors": [{"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Axel", "callsign": "TF3AX"},
+        {"name": "Ágúst Bjarnason", "callsign": "TF3OM"}
+      ],
+      "callsigns": ["TF3HP", "TF3AX", "TF3OM"],
+      "tags": ["morse", "reglugerð", "námskeið", "klúbbstöð", "félagsfundur"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Textalag ruglað milli dálka; lesið af mynd síðunnar."
+    },
+    {
+      "title": "Borgarskjalasafn",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Borgarskjalasafn Reykjavíkur varðveitir gögn ÍRA, m.a. bréf 1963–1972, félagatal, fundaboð og gömul CQ TF. Félagar sem eiga myndir, fundargerðir, gömul blöð eða reikninga tengda sögu félagsins eru beðnir að koma þeim til safnsins eða stjórnar.",
+      "authors": [{"name": "Rúnar", "callsign": "TF3RJT", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3RJT"],
+      "tags": ["saga ÍRA", "skjalasafn", "Borgarskjalasafn"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Fundargerðir stjórnarfunda",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Stjórnarfundir 7.9. og 2.11.2000: sátt við Þróttheima um húsaleigu eftir vanskil og munnlegur samningur til tveggja ára, stuðningur við námskeið Radíóskáta, styrkumsókn til ÍTR, VISA/Euro-greiðslur félagsgjalda, haustfundur felldur niður og TF3KB falið að stýra undirbúningsnefnd NRAU-formannafundar.",
+      "authors": [{"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GB"},
+        {"name": "Heimir S. Jónsson", "callsign": "TF3TXT"},
+        {"name": "Guðjón H. Egilsson", "callsign": "TF3WOT"},
+        {"name": "Kristján Benediktsson", "callsign": "TF3KB"},
+        {"name": null, "callsign": "TF3LA"},
+        {"name": "Ársæll Óskarsson", "callsign": "TF3AO"},
+        {"name": null, "callsign": "TF3LFT"}
+      ],
+      "callsigns": ["TF3VS", "TF3HP", "TF3GB", "TF3TXT", "TF3WOT", "TF3KB", "TF3LA", "TF3AO", "TF3LFT"],
+      "tags": ["stjórnarfundur", "félagsaðstaða", "NRAU", "félagsgjöld", "styrkir"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "medium",
+      "notes": "Textalag ruglað milli dálka. Andlát tveggja félaga (fundur 2.11.) er skráð sem sérstök færsla."
+    },
+    {
+      "title": "Andlát: TF5BG og TF3FB",
+      "title_inferred": true,
+      "type": "minning",
+      "summary": "Í fundargerð stjórnar 2.11.2000 kemur fram að tveir félagar, TF5BG og TF3FB, séu nýlega fallnir frá. TF3BM ætlaði að koma kveðju félagsins á framfæri í minningargrein um TF3FB og formanni og gjaldkera var falið að senda fjölskyldum samúðarkveðjur.",
+      "authors": [],
+      "mentioned": [
+        {"name": null, "callsign": "TF5BG"},
+        {"name": null, "callsign": "TF3FB"},
+        {"name": null, "callsign": "TF3BM"}
+      ],
+      "callsigns": ["TF5BG", "TF3FB", "TF3BM"],
+      "tags": ["andlát", "silent key"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Liður 3 í fundargerð stjórnarfundar 2.11.2000; nöfn hinna látnu koma ekki fram."
+    },
+    {
+      "title": "Keppni/Contest",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Ársæll Óskarsson, TF3AO, hefur fastan dálk um keppnir: helstu keppnir (CQ WW, CQ WPX, SAC, ARRL 10 m), keppnisflokkar (SOSB, M/S, M/M), metárangur CN8WW frá Marokkó og árangur TF3IRA sem M/S í síðustu keppni (3014 sambönd, um 1,85 milljón stig), auk keppnisforrita eins og TR, CT og NA.",
+      "authors": [{"name": "Ársæll Óskarsson", "callsign": "TF3AO", "role": "höfundur"}],
+      "mentioned": [{"name": null, "callsign": "N6TR"}],
+      "callsigns": ["TF3AO", "CN8WW", "TF3IRA", "N6TR"],
+      "tags": ["keppni", "CQ WW", "CQ WPX", "SAC", "hugbúnaður", "TF3IRA"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Gervitungl UO 14",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Leiðbeiningar fyrir T-leyfishafa um að hafa samband um FM-gervitunglið UO-14 (uppsending 145,975 MHz, niðursending 435,070 MHz): forrit til að fylgja hnettinum, Doppler-hliðrun, loftnet, tvíbandastöðvar og ferðabúnaður höfundar. Næst verður fjallað um AO-10.",
+      "authors": [{"name": "Ólafur B. Ólafsson", "callsign": "TF3MLT", "role": "höfundur"}],
+      "mentioned": [{"name": "Friðrik", "callsign": "TF3FK"}],
+      "callsigns": ["TF3MLT", "TF3FK"],
+      "tags": ["gervitungl", "UO-14", "2 m", "70 cm", "FM", "loftnet"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Frá gjaldkera",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Frá og með árgjaldi 2001 (4.000 kr.) geta félagar greitt félagsgjaldið sjálfvirkt af VISA- eða Euro-korti, í einu lagi eða skipt á tvo eða fjóra mánuði (júní–september), með því að fylla út seðil og senda gjaldkera. Ritstjóri hvetur félaga til að nýta sér þetta.",
+      "authors": [{"name": "Guðjón H. Egilsson", "callsign": "TF3WOT", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3WOT"],
+      "tags": ["félagsgjöld", "greiðslukort", "gjaldkeri"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": "Greiðsluseðlarnir eru birtir á bls. 17."
+    },
+    {
+      "title": "Noregsfréttir",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Sigfús Jónsson, LA0BX, lýsir þremur leyfisflokkum í Noregi (LA, LB, LC); frá 1. mars mega LB-stöðvar nota tal á HF og PT telur að morskröfur falli niður 2003. Í prófum 8. júní fengu níu A-leyfi, átta B og 62 C-leyfi. Klúbbstöðvar í neyðarþjónustu NRRL fá að nota 5410 og 5420 kHz.",
+      "authors": [{"name": "Sigfús Jónsson", "callsign": "LA0BX", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["LA0BX", "TF5SJ"],
+      "tags": ["Noregur", "leyfisflokkar", "morse", "60 m", "NRRL", "neyðarfjarskipti"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": "Skrifað 18. nóvember 2000."
+    },
+    {
+      "title": "Að láta drauminn rætast",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Níels J. Kristjánsson, TF3NJ/VE6NJK, segir frá því hvernig hann reisti 17 m stálmastur í Calgary og setti upp tveggja elementa Gem-Quad fyrir sjö bönd (20–2 m) með segulrofum á endurvörpum, að fyrirmynd G4PLP, til að leysa samverkun á 15 m, og lýsir stillingu og árangri loftnetsins.",
+      "authors": [{"name": "Níels J. Kristjánsson", "callsign": "TF3NJ", "role": "höfundur"}],
+      "mentioned": [
+        {"name": null, "callsign": "VE6DV"},
+        {"name": "Bob Cox", "callsign": "G4PLP"}
+      ],
+      "callsigns": ["TF3NJ", "VE6NJK", "VE6DV", "G4PLP"],
+      "tags": ["loftnet", "quad", "mastur", "smíði", "Kanada"],
+      "pdf_page_start": 8,
+      "pdf_page_end": 14,
+      "printed_page_start": 8,
+      "confidence": "high",
+      "notes": "Framhald á bls. 14."
+    },
+    {
+      "title": "Túnfiskdós",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Níels J. Kristjánsson segir frá smíði QRPp-sendisins Tuna Tin II (300–500 mW á 40 m) frá NJQRP, sem byggir á hönnun Doug DeMaw, W1FB, úr QST 1976, breytingum sínum og fyrsta sambandinu við VE7SL, sem einnig notaði TT II, í um 1400 km fjarlægð.",
+      "authors": [{"name": "Níels J. Kristjánsson", "callsign": "TF3NJ", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Doug DeMaw", "callsign": "W1FB"},
+        {"name": null, "callsign": "VE7SL"}
+      ],
+      "callsigns": ["TF3NJ", "VE6NJK", "W1FB", "VE7SL"],
+      "tags": ["QRP", "sendir", "smíði", "40 m", "CW"],
+      "pdf_page_start": 10,
+      "pdf_page_end": 10,
+      "printed_page_start": 10,
+      "confidence": "high",
+      "notes": "Í efnisyfirliti nefnt „QRP Túnfiskdós“."
+    },
+    {
+      "title": "Hugleiðingar um áhugamálið",
+      "title_inferred": false,
+      "type": "annað",
+      "summary": "Ritstjóri svarar grein Sveinbjörns Jónssonar, TF3VET, úr síðasta blaði: hann hafnar því að félagið ríghaldi í gamlar hugmyndir og bendir á tillögur prófanefndar, en telur að kjarni deilunnar sé morskrafan og spyr hvort gera eigi undantekningar fyrir þá sem ekki geta lært radíófræði. Hann býður félögum til málefnalegrar umræðu.",
+      "authors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "höfundur"}],
+      "mentioned": [{"name": "Sveinbjörn Jónsson", "callsign": "TF3VET"}],
+      "callsigns": ["TF5BW", "TF3VET"],
+      "tags": ["morse", "reglugerð", "skoðun", "prófanefnd"],
+      "pdf_page_start": 11,
+      "pdf_page_end": 11,
+      "printed_page_start": 11,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "JOTA 2000",
+      "title_inferred": false,
+      "type": "námskeið",
+      "summary": "Íslenskir radíóskátar slógu þátttökumet í JOTA í október 2000 með fjórum stöðvum: TF8JAM í Reykjanesbæ, TF5JAM á Akureyri (samband við HB9S í Genf), TF3JAM úr Þróttheimum (samband við Kína, Ástralíu og Japan) og TF1JAM á Úlfljótsvatni, sem náði m.a. sambandi við Les Mitchell, upphafsmann JOTA. Næst er TDOTA í febrúar.",
+      "authors": [{"name": "Vala Dröfn Hauksdóttir", "callsign": "TF3VD", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Gulli", "callsign": "TF8GX"},
+        {"name": "Sigurður Smári Hreinsson", "callsign": "TF8SM"},
+        {"name": "Ólafur B. Ólafsson", "callsign": "TF3MLT"},
+        {"name": "Þórður Ívarsson", "callsign": null},
+        {"name": "Jón E. Bergs", "callsign": "TF5DZ"},
+        {"name": "Ársæll Óskarsson", "callsign": "TF3AO"},
+        {"name": "Les Mitchell", "callsign": null},
+        {"name": "Konráð Þórisson", "callsign": "TF3KET"}
+      ],
+      "callsigns": ["TF3VD", "TF8GX", "TF3MLT", "TF5DZ", "TF3AO", "TF3KET", "TF8JAM", "TF5JAM", "TF3JAM", "TF1JAM", "HB9S", "TF8SM"],
+      "tags": ["JOTA", "skátar", "Radíóskátar", "TDOTA", "æskulýðsstarf"],
+      "pdf_page_start": 12,
+      "pdf_page_end": 12,
+      "printed_page_start": 12,
+      "confidence": "high",
+      "notes": "„Óli, MLT“ túlkaður sem TF3MLT (Ólafur B. Ólafsson) út frá blaðinu."
+    },
+    {
+      "title": "Nokkrar þumalputtareglur um loftnet",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Þrettán þumalputtareglur fyrir byrjendur um loftnet: hvaða loftnet sem er er betra en ekkert, hæð skiptir máli, dípóll er oft betri kostur en vertikall, nota skal choke-balun og góða fæðilínu, utanhússloftnet eru betri en innanhúss og heimasmíðuð loftnet betri en keypt.",
+      "authors": [
+        {"name": "James R. Duffey", "callsign": "KK6MC", "role": "höfundur"},
+        {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS", "role": "þýðandi"}
+      ],
+      "mentioned": [],
+      "callsigns": ["KK6MC", "TF3VS"],
+      "tags": ["loftnet", "dípóll", "byrjendur", "fæðilína", "smíði"],
+      "pdf_page_start": 13,
+      "pdf_page_end": 13,
+      "printed_page_start": 13,
+      "confidence": "high",
+      "notes": "Höfundur undirritar sem „Dr. Megacycle KK6MC/5“."
+    },
+    {
+      "title": "3D2/C – Conway",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "SM6CAS, SM7PKK, SM0DJZ, OH1RY, TF3CW og G4EDG fara í þriggja vikna DX-leiðangur til Conway-rifs (3D2/C) í apríl 2001 með fjórar stöðvar allan sólarhringinn; kostnaður er áætlaður 45.000 USD. Orðrómur er um serbneskan leiðangur þangað í febrúar.",
+      "authors": [{"name": "Sigfús Jónsson", "callsign": "LA0BX", "role": "höfundur"}],
+      "mentioned": [
+        {"name": null, "callsign": "SM6CAS"},
+        {"name": null, "callsign": "SM7PKK"},
+        {"name": null, "callsign": "SM0DJZ"},
+        {"name": null, "callsign": "OH1RY"},
+        {"name": null, "callsign": "TF3CW"},
+        {"name": null, "callsign": "G4EDG"}
+      ],
+      "callsigns": ["LA0BX", "TF5SJ", "SM6CAS", "SM7PKK", "SM0DJZ", "OH1RY", "TF3CW", "G4EDG", "3D2/C"],
+      "tags": ["DXpedition", "Conway", "3D2"],
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
+      "printed_page_start": 14,
+      "confidence": "high",
+      "notes": "Heimild: OZ nóv. 2000."
+    },
+    {
+      "title": "Til sölu",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Smáauglýsingar: 12 V, 20 A spennugjafi frá Rúnari, TF3RJT; og heil amatörstöð (ICOM IC-740, IC-R70, AT-500 loftnetsaðlagari, handstöðvar o.fl.) með upplýsingum hjá TF3GW og TF5BW.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Rúnar", "callsign": "TF3RJT"},
+        {"name": "Þór", "callsign": "TF3GW"},
+        {"name": "Brynjólfur Jónsson", "callsign": "TF5BW"}
+      ],
+      "callsigns": ["TF3RJT", "TF3GW", "TF5BW"],
+      "tags": ["smáauglýsing", "ICOM", "spennugjafi"],
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
+      "printed_page_start": 14,
+      "confidence": "high",
+      "notes": "Tvær aðskildar auglýsingar undir sama heiti."
+    },
+    {
+      "title": "Í þá gömlu góðu daga",
+      "title_inferred": false,
+      "type": "saga",
+      "summary": "Stefán Þórhallsson, TF3S, endursegir grein K8PSV úr QST (feb. 2000) um Joel, ungan starfsmann Collins Radio, sem smíðaði sér sjálfur hinn byltingarkennda Collins 75A-4 viðtæki frá 1956 úr íhlutum keyptum af fyrirtækinu. Hann boðar grein um sendi PA0UN hjá Philips í Eindhoven.",
+      "authors": [{"name": "Stefán Þórhallsson", "callsign": "TF3S", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Joel", "callsign": "K8PSV"},
+        {"name": null, "callsign": "PA0UN"}
+      ],
+      "callsigns": ["TF3S", "K8PSV", "PA0UN"],
+      "tags": ["Collins", "75A-4", "viðtæki", "saga", "QST"],
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
+      "printed_page_start": 14,
+      "confidence": "medium",
+      "notes": "Ekki fullljóst af texta hvort Joel sé sjálfur K8PSV, greinarhöfundur í QST; skráð saman."
+    },
+    {
+      "title": "Úr ýmsum áttum",
+      "title_inferred": false,
+      "type": "annað",
+      "summary": "Smáfréttir: konunglega myntsláttan í Englandi gefur út 2 punda pening í tilefni aldarafmælis Atlantshafssambands Marconis 1901; spennustillir fyrir GSM-síma í bíl; amatörradíó um borð í Alþjóðageimstöðinni (NA1SS, NN1SS, RZ3DZR, DL0ISS); fyrsti 10 m endurvarpinn í Englandi, GB3CJ; mynd af WAZ-viðurkenningu nr. 1 sem Ben, W2BXA, fékk 1947.",
+      "authors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "samantekt"}],
+      "mentioned": [
+        {"name": "Ben", "callsign": "W2BXA"},
+        {"name": null, "callsign": "LA5BQ"}
+      ],
+      "callsigns": ["TF5BW", "W2BXA", "LA5BQ", "NA1SS", "NN1SS", "RZ3DZR", "DL0ISS", "GB3CJ"],
+      "tags": ["Marconi", "ISS", "endurvarpi", "10 m", "GSM"],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "printed_page_start": 15,
+      "confidence": "high",
+      "notes": "Heimildir: RadCom, WorldRadio, LA5BQ/Amatør Radio."
+    },
+    {
+      "title": "Fyrir 200 árum...",
+      "title_inferred": false,
+      "type": "saga",
+      "summary": "Söguleg tímamót í raffræði: voltasúla Alessandros Volta fyrir 200 árum, fyrsta símritunarstöðin í London og sæstrengur milli Dover og Calais fyrir 150 árum, tilraunir Reginalds Fessenden með þráðlausan síma fyrir 100 árum og hásláttarviðtæki Edwins Howard Armstrong fyrir 80 árum.",
+      "authors": [{"name": "Sigfús Jónsson", "callsign": "LA0BX", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Alessandro Volta", "callsign": null},
+        {"name": "Reginald Fessenden", "callsign": null},
+        {"name": "Edwin Howard Armstrong", "callsign": null}
+      ],
+      "callsigns": ["LA0BX", "TF5SJ"],
+      "tags": ["saga", "raffræði", "viðtæki"],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "printed_page_start": 15,
+      "confidence": "high",
+      "notes": "Hluti af „Úr ýmsum áttum“, undirritað LA0BX."
+    },
+    {
+      "title": "Myndir frá heimsókn Ole Garpestad og nýju loftneti á Vaðlaheiði",
+      "title_inferred": true,
+      "type": "félagsstarf",
+      "summary": "Myndasíða frá heimsókn Ole Garpestad, LA2RR, formanns NRAU og tengiliðar NRRL við IARU/NRAU, til ÍRA, og af nýju loftneti endurvarpans Tóta á Vaðlaheiði sem Sigurður Harðarson, TF3WST, setti upp en TF3S, TF3GW og TF5BW lögðu nýjan kapal að.",
+      "authors": [
+        {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "ljósmyndir"},
+        {"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "ljósmyndir"}
+      ],
+      "mentioned": [
+        {"name": "Ole Garpestad", "callsign": "LA2RR"},
+        {"name": "Sigurður Harðarson", "callsign": "TF3WST"},
+        {"name": "Stefán Þórhallsson", "callsign": "TF3S"},
+        {"name": "Þór", "callsign": "TF3GW"}
+      ],
+      "callsigns": ["TF3KB", "TF5BW", "LA2RR", "TF3WST", "TF3S", "TF3GW"],
+      "tags": ["heimsókn", "NRAU", "endurvarpi", "Vaðlaheiði", "myndir"],
+      "pdf_page_start": 16,
+      "pdf_page_end": 16,
+      "printed_page_start": 16,
+      "confidence": "high",
+      "notes": "Einnig tilkynnt að næsta CQ TF komi út í byrjun febrúar 2001."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "issue": "1979-c1-06",
+  "pages": [1, 4],
+  "issue_meta": {
+    "date_text": "1. árg. 6. tbl. 1979, ágúst",
+    "month": 8,
+    "editors": [{"name": "Kristinn Andersen", "callsign": "TF3KX"}],
+    "note": ""
+  },
+  "officials": [
+    {"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður",
+     "year": 1979, "year_end": null, "source": "haus", "page": 4}
+  ],
+  "review": [
+    {
+      "page": null,
+      "kind": "ólæsilegt",
+      "text": "DX-kallmerkið „UK90AA/UI8“ var of brenglað og var sleppt. „15m,CW“ kemur tvisvar fyrir, svo annað bandið er líklega rangt."
+    }
+  ],
+  "articles": [
+    {
+      "title": "RTTY á skjánum",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Höfundur lýsir því hvernig hann skipti hávaðasamri Teletype-vél út fyrir skjá-RTTY með SCT-100 „single card video terminal“, sem breytir RTTY-merkjum frá afmótara í skjámerki og ASCII frá lyklaborði í Baudot. Fjallað um straumlykkju, ljóstengi, tengingu við sjónvarp og hraðastillingar (45,45 og 74,2 baud).",
+      "authors": [{"name": null, "callsign": "TF3UA", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3UA"],
+      "tags": ["RTTY", "skjá-RTTY", "Baudot", "ASCII", "afmótari", "smíði"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 2,
+      "printed_page_start": 1,
+      "confidence": "high",
+      "notes": "Mynd 1 (kassamynd) á bls. 2 fylgir ekki textalaginu. Framhald boðað í næsta blaði."
+    },
+    {
+      "title": "TF-útileikarnir",
+      "title_inferred": true,
+      "type": "keppnir",
+      "summary": "TF-útileikarnir um verslunarmannahelgina hafa vakið áhuga og gætu orðið árlegir. Stjórnin hefur sótt um undanþágu hjá P&S svo nýliðar geti tekið þátt með færanlegar stöðvar; fleiri en einn mega stjórna sömu stöð (multi-operator) og viðurkenning fæst fyrir eitt ER-samband.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["útileikar", "keppni", "nýliðar", "Póst- og símamálastofnun", "viðurkenningar"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "QTC-QTC-QTC",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Tveir ónafngreindir amatörar tilkynna að þeir verði QRV í TF-útileikunum á 3640 kHz klukkutíma eftir upphaf hvers tímabils, á 3525 kHz stundarfjórðungi síðar og svo á öðrum böndum.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["útileikar", "80 m", "tíðnir"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "medium",
+      "notes": "Undirritað „TF3?? og TF3??“ – höfundar ónafngreindir."
+    },
+    {
+      "title": "DX-fréttir",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Ritstjóri sér um DX-dálkinn meðan TF3YH er á Ítalíu. Haukur, TF3HN, leggur til lista yfir DX-sambönd á 15 m CW úr dagbók sinni síðasta mánuð, bæði á 5 W og 50 W.",
+      "authors": [{"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "höfundur"}],
+      "mentioned": [{"name": null, "callsign": "TF3YH"}, {"name": "Haukur", "callsign": "TF3HN"}],
+      "callsigns": ["TF3KX", "TF3YH", "TF3HN", "PY2GRT", "7X4AN", "ZS6ANL", "UM8MAQ", "DL1GK", "EA8TY", "UL7PBY", "PS7TA", "ZD8KM", "AA6AC", "UK9OAA"],
+      "tags": ["DX", "15 m", "CW", "QRP"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "medium",
+      "notes": "Kallmerkið „UK90AA/UI8“ óljóst í textalagi og sleppt. Bandið „15m,CW“ kemur tvisvar fyrir; annað kann að vera rangt. Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-042): „UK90AA/UI8“ er UK9OAA/UI8."
+    }
+  ]
+}

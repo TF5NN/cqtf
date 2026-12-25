@@ -1,0 +1,230 @@
+{
+  "issue": "1992-c10-02",
+  "pages": [1, 12],
+  "issue_meta": {
+    "date_text": "júlí 1992",
+    "month": 7,
+    "editors": [{"name": "Þórður Ívarsson", "callsign": "TF3PXT"}],
+    "note": "Forsíða: „Fréttabréf júlí 1992“, engin forsíðumynd. Hausinn á bls. 2 er óbreyttur frá síðasta blaði („7. maí 1992, 10. árgangur“). Ritstjórinn, TF3PXT, hefur óskað lausnar og staðan er auglýst. Í blaðinu eru TF-hluti kallbókarinnar 1992 (bls. 5, ólæsileg skönnun), kort af kallsvæðum og QTH-reitum (bls. 9), reglur útileikanna 1992 (bls. 10) og eyðublöð (bls. 11–12). Bls. 8 er auglýsing (Microtölvan)."
+  },
+  "officials": [
+    {"name": "Þórður Ívarsson", "callsign": "TF3PXT", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 1992, "year_end": null, "source": "haus", "page": 2},
+    {"name": null, "callsign": "TF3UA", "role": "formaður", "role_text": "formaður", "year": 1992, "year_end": null, "source": "grein", "page": 2},
+    {"name": "Bjarni", "callsign": "TF3GBN", "role": "ritari", "role_text": "ritari", "year": 1992, "year_end": null, "source": "grein", "page": 6},
+    {"name": null, "callsign": "TF3BJT", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 1992, "year_end": null, "source": "grein", "page": 7}
+  ],
+  "review": [
+    {
+      "page": 5,
+      "kind": "ólæsilegt",
+      "text": "Bls. 5 er TF-hluti kallbókarinnar 1992 (um 150 færslur), en skönnunin er of óskýr til að lesa nöfn og kallmerki. Listinn er ekki í skránni. Betra eintak eða handvirk skráning myndi bæta úr."
+    },
+    {
+      "page": 10,
+      "kind": "ólæsilegt",
+      "text": "Reglur útileikanna 1992 eru prentaðar á hlið í grófri skönnun; aðeins aðalatriðin eru tekin saman."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Kæri félagsmaður!",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Bréf formanns: hvatt til þátttöku í útileikunum um verslunarmannahelgina (lítill búnaður nægir), sagt frá fimmtudagskvöldum í félagsheimilinu þar sem Jim Bray, K4HPB, ræðir gervitunglafjarskipti 6. ágúst og Andrés Þórarinsson, TF3AM, neyðarfjarskipti 3. september, og A-prófstakar hvattir til að hefja undirbúning.",
+      "authors": [{"name": null, "callsign": "TF3UA", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Jim Bray", "callsign": "K4HPB"},
+        {"name": "Andrés Þórarinsson", "callsign": "TF3AM"}
+      ],
+      "callsigns": ["TF3UA", "K4HPB", "TF3AM", "TF3IRA"],
+      "tags": ["útileikar", "félagsaðstaða", "gervitungl", "neyðarfjarskipti", "A-próf"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 2,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað „73 de TF3UA“ (formaður); nafn ekki gefið í þessu blaði. Kaflarnir „Starfsemin“ og „Laus staða“ eru sérfærslur. Jim Bray notar TF8/K4HPB."
+    },
+    {
+      "title": "Starfsemin",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Starfsáætlun ársins hefur staðist: ferð í móttökustöðina á Mýrum (lítil þátttaka) og á Garðskaga tókust vel, og í refaveiðum í Heiðmörk með sjö þátttakendum sigraði TF3LJ eftir aðeins 20 mínútna leit.",
+      "authors": [{"name": null, "callsign": "TF3UA", "role": "höfundur"}],
+      "mentioned": [{"name": null, "callsign": "TF3LJ"}],
+      "callsigns": ["TF3UA", "TF3LJ"],
+      "tags": ["refaveiðar", "skoðunarferð", "Garðskagi"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirkafli í bréfi formanns."
+    },
+    {
+      "title": "Laus staða",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Ritstjóri CQ TF, Þórður Ívarsson, TF3PXT, hefur óskað lausnar vegna annarra starfa, m.a. stjórnarsetu, og er ritstjórastaðan auglýst laus; áhugasamir hafi samband við formann, TF3UA.",
+      "authors": [{"name": null, "callsign": "TF3UA", "role": "höfundur"}],
+      "mentioned": [{"name": "Þórður Ívarsson", "callsign": "TF3PXT"}],
+      "callsigns": ["TF3UA", "TF3PXT"],
+      "tags": ["ritstjóri", "CQ TF"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirkafli í bréfi formanns; nafn ritstjóra úr haus."
+    },
+    {
+      "title": "Frá QSL-stjóra",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Margir eiga QSL-kort sem legið hafa í hólfum þeirra árum saman og eru beðnir að sækja þau á fimmtudagskvöldum. Til eru drög að QSL-korti sem TF3ATN hannaði og geta félagsmenn tekið þátt í sameiginlegri prentun.",
+      "authors": [],
+      "mentioned": [{"name": null, "callsign": "TF3ATN"}],
+      "callsigns": ["TF3ATN"],
+      "tags": ["QSL", "QSL-stofa"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "QSL-stjóri ekki nafngreindur."
+    },
+    {
+      "title": "Forskeytakort til sölu",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Félagið selur forskeytakort (prefix-kort), 98 x 67 cm, á 1800 kr. og rennur ágóðinn í hússjóð ÍRA.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["forskeytakort", "hússjóður", "sala"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Neðst á síðunni er heimilisfangsreitur (bakhlið svarmiðans vegna kallbókar)."
+    },
+    {
+      "title": "Kallbók",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Birtur er listi yfir TF-kallmerki úr kallbókinni 1992 og leyfishafar beðnir að senda leiðréttingar á meðfylgjandi svarmiða; mælt með varanlegu heimilisfangi, t.d. pósthólfi 1058.",
+      "authors": [{"name": null, "callsign": "TF3BJT", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3BJT"],
+      "tags": ["kallbók", "kallmerki", "félagatal"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 5,
+      "printed_page_start": null,
+      "confidence": "low",
+      "notes": "Bls. 5 er ljósrit af TF-hluta kallbókarinnar 1992 (um 150 kallmerki með nöfnum og heimilisföngum) en skönnunin er svo gróf að hvorki nöfn né kallmerki verða lesin með vissu; listinn er því ekki skráður. Þarfnast handvirkrar yfirferðar eða betra eintaks."
+    },
+    {
+      "title": "Starfsáætlun ÍRA 1992",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Það sem eftir er af starfsáætlun ársins: útileikar 1.–3. ágúst, skoðunarferð í Gufunes 19. september, A-próf 24. október, N-próf 31. október, félagsfundir 12. nóvember og 24. janúar og aðalfundur 14. febrúar 1993.",
+      "authors": [],
+      "mentioned": [{"name": "Bjarni", "callsign": "TF3GBN"}],
+      "callsigns": ["TF3GBN"],
+      "tags": ["dagskrá", "útileikar", "próf", "aðalfundur"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Endurbirt úr síðasta blaði."
+    },
+    {
+      "title": "Fimmtudagar í félagsheimilinu",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Umræðuefni fyrstu fimmtudaga mánaðarins út árið 1992: undirbúningur útileika, VHF/UHF-mál, neyðarfjarskipti, keppnir, refaveiðar og „loop“ sendiloftnet.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["dagskrá", "félagsaðstaða", "fimmtudagskvöld"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Endurbirt úr síðasta blaði."
+    },
+    {
+      "title": "Erlendir amatörar með leyfi á Íslandi 1992",
+      "title_inferred": true,
+      "type": "tilkynning",
+      "summary": "Endurbirtur listi yfir tólf erlenda radíóamatöra, flesta þýska, sem fengið hafa leyfi til að vera í loftinu á Íslandi árið 1992.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Thomas Baumann", "callsign": "DL6NCX"},
+        {"name": "Uwe Frahmhein", "callsign": "DC2EU"},
+        {"name": "Heinrich Rustige", "callsign": "DL1EKK"},
+        {"name": "Charly Hansen", "callsign": "OZ9RA"},
+        {"name": "J.L.S. van Hese", "callsign": "PA0JLS"},
+        {"name": "Bärbel Bockwoldt", "callsign": "DL4LAI"},
+        {"name": "Hans-Jörn Bockwoldt", "callsign": "DL5LQ"},
+        {"name": "Geert Lehmann", "callsign": "DL4HAL"},
+        {"name": "Joachim Rudolph", "callsign": "DL7LD"},
+        {"name": "Eveline Rudolph", "callsign": "DL7XV"},
+        {"name": "Ingo Weighardt", "callsign": "DL1MDH"},
+        {"name": "Roland Fückiger", "callsign": "HB9FMD"}
+      ],
+      "callsigns": ["DL6NCX", "DC2EU", "DL1EKK", "OZ9RA", "PA0JLS", "DL4LAI", "DL5LQ", "DL4HAL", "DL7LD", "DL7XV", "DL1MDH", "HB9FMD"],
+      "tags": ["gestaleyfi", "erlendir amatörar", "leyfi"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": null,
+      "confidence": "medium",
+      "notes": "Undir fyrirsögninni QRM....QTC, sami listi og í 1. tbl. 1992. Leiðrétt: „Hans-Jom“ → Hans-Jörn, „DLIEKK“ → DL1EKK, „PAOJLS“ → PA0JLS."
+    },
+    {
+      "title": "QRM....QTC",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Smáfréttir: útlendinganet á 14.330 kHz um helgar, SSB á 144.300 MHz, innanlandstíðnin 3633 kHz, leyfi fyrir split-band endurvarpa TF3AJT milli Reykjavíkur og Vestmannaeyja samþykkt, mikil umferð á TF3BBS, staða radíóvita (TF3LJ útvegaði lampa í TF8VHF), söfnun fyrir samkeyrslusíum og hússjóður 209.500 kr.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Ari", "callsign": "TF3AJT"},
+        {"name": null, "callsign": "TF3LJ"},
+        {"name": null, "callsign": "TF3BJT"}
+      ],
+      "callsigns": ["TF3RPA", "TF3AJT", "TF3BBS", "TF3LJ", "TF8VHF", "TF1VVV", "TF3SIX", "TF3BJT"],
+      "tags": ["endurvarpi", "radíóviti", "packet", "2 m", "80 m", "hússjóður"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Textalag blandar saman dálkum; listi erlendra leyfishafa er sérfærsla."
+    },
+    {
+      "title": "Hvaða reit ert þú??",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Kort ÍRA af kallsvæðum Íslands (TF1–TF9) og QTH-reitum (locator) með leiðbeiningum í fjórum skrefum um hvernig finna má sinn reit út frá lengdar- og breiddargráðu.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["QTH-locator", "kallsvæði", "kort", "útileikar"],
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
+      "printed_page_start": null,
+      "confidence": "medium",
+      "notes": "Myndsíða án textalags, lesin af mynd."
+    },
+    {
+      "title": "TF útileikarnir 1992",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Reglur fjórtándu TF-útileikanna um verslunarmannahelgina 1992: aðalþátttökutímabil 1.–3. ágúst, skilaboð (QTC), fullgild sambönd, bönd, punktar og margfaldarar, flokkar (hlustarar, nýliðar, HF/MF og VHF/UHF), útreikningur lokaárangurs og skil á dagbókum til ÍRA.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["útileikar", "keppnisreglur", "80 m", "160 m", "VHF"],
+      "pdf_page_start": 10,
+      "pdf_page_end": 10,
+      "printed_page_start": null,
+      "confidence": "medium",
+      "notes": "Myndsíða á hlið, gróf skönnun; aðeins aðalatriði lesin. Eyðublöð fylgja á bls. 11 (samantektarblað) og bls. 12 (radíódagbók)."
+    }
+  ]
+}

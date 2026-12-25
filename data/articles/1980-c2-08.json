@@ -1,0 +1,121 @@
+{
+  "issue": "1980-c2-08",
+  "pages": [1, 8],
+  "issue_meta": {
+    "date_text": "2. árg. 8. tbl. 1980, ágúst",
+    "month": 8,
+    "editors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB"}],
+    "note": "Á forsíðu er teikning (spurningarmerki og fígúrur) með textanum „Taka TANGO FOX radíóamatörar höndum saman?“ sem vísar á áskorun um þátttöku í SAC. Bls. 8 er auglýsing (Yaesu frá Hljóðtækni)."
+  },
+  "officials": [
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 1980, "year_end": null, "source": "haus", "page": 2}
+  ],
+  "review": [],
+  "articles": [
+    {
+      "title": "Áskorun til íslenskra radíóamatöra",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Íslendingar keppa í fyrsta sinn við hlið hinna Norðurlandanna í SAC (CW þriðju og SSB fjórðu heilu helgi í september 1980). Finnski keppnisstjórinn Anssi Pekkanen, OH2QV, og stjórn ÍRA skora á TF-stöðvar að komast upp fyrir Norðmenn og Dani í norrænu bikarkeppninni; 20–30 virkar stöðvar í „all band“ flokki gætu dugað.",
+      "authors": [],
+      "mentioned": [{"name": "Anssi Pekkanen", "callsign": "OH2QV"}],
+      "callsigns": ["OH2QV"],
+      "tags": ["SAC", "keppni", "Norðurlönd", "CW", "SSB"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 3,
+      "printed_page_start": 1,
+      "confidence": "high",
+      "notes": "Forsíðan vísar á áskorunina; úrslit bikarkeppninnar 1979 (Finnland, Svíþjóð, Danmörk, Noregur) eru rugluð í textalaginu."
+    },
+    {
+      "title": "Sked við LX2RF og N1TF",
+      "title_inferred": true,
+      "type": "dx",
+      "summary": "TF3LG hefur sked við LX2RF flesta virka daga á 14100 kHz kl. 18:30 GMT og eru TF3SV og LA0BX stundum með; aðrar TF-stöðvar velkomnar. N1TF er QRV um helgar kl. 1400 GMT á 21001 kHz CW og færir sig á SSB, og stundum á virkum dögum kl. 2330 á 14 MHz.",
+      "authors": [],
+      "mentioned": [{"name": null, "callsign": "TF3LG"}, {"name": null, "callsign": "LX2RF"}, {"name": null, "callsign": "TF3SV"}, {"name": null, "callsign": "LA0BX"}, {"name": null, "callsign": "N1TF"}],
+      "callsigns": ["TF3LG", "LX2RF", "TF3SV", "LA0BX", "N1TF"],
+      "tags": ["sked", "20 m", "15 m", "CW", "SSB"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Nánar um Ariane-óhappið",
+      "title_inferred": true,
+      "type": "tækni",
+      "summary": "Nánari fréttir af misheppnuðu Ariane-skotinu 23. maí: þrýstingsfall varð í einum fjögurra hreyfla fyrsta þreps og flaugin féll í Atlantshafið. Dr. Karl Meinzer, DJ4ZC, upphafsmaður Phase III, segir áætlunina hafa orðið fyrir miklum afturkipp en henni sé ekki lokið; aðalvandinn sé að finna nýtt uppskot.",
+      "authors": [],
+      "mentioned": [{"name": "Karl Meinzer", "callsign": "DJ4ZC"}],
+      "callsigns": ["DJ4ZC"],
+      "tags": ["gervitungl", "AMSAT", "Phase III", "ARIANE"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Nýliðapróf",
+      "title_inferred": true,
+      "type": "námskeið",
+      "summary": "ÍRA hyggst sækja um heimild Póst- og símamálastofnunar til að halda nýliðapróf ef næg þátttaka fæst, og kannar áhuga á öðrum prófum. Listar liggja frammi í félagsheimilinu að Dugguvogi 1b; félagsmenn utan Reykjavíkur hafi samband við stjórn.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["próf", "nýliðapróf", "Póst- og símamálastofnun"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "C.R.C. og pósthólf 88",
+      "title_inferred": false,
+      "type": "frásögn",
+      "summary": "Lýsing á Central Radio Club of the U.S.S.R. (CRC) í Moskvu: 24 starfsmenn, 1800 m² hús með tæknibókasafni, fyrirlestrasal og QSL-stofunni í pósthólfi 88, sem afgreiddi um fjórar milljónir korta 1977. Einnig um leyfisflokka, þátttöku Sovétmanna í keppnum, skort á íhlutum og klúbbstöðvar.",
+      "authors": [{"name": null, "callsign": "TF3JB", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3JB"],
+      "tags": ["Sovétríkin", "CRC", "QSL", "QSL-stofa", "landsfélög"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Undirritað „CU FRM UK / TF3JB“."
+    },
+    {
+      "title": "RTTY-mál",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Af mörgum RTTY-vélum sem dreift var til amatöra er aðeins ein í notkun; vandinn er skortur á afmótara, sem nú má smíða með virkum síum (prentplötur frá PÍRA). Sagt er frá RTTY-„póstkössum“ Pauls HB9AVK og Franz DL1WX og nýja Amtor-kerfinu sem G3PLX hefur kynnt; smíðaaðstaða í félagsheimilinu er tilbúin.",
+      "authors": [{"name": null, "callsign": "TF3UA", "role": "höfundur"}],
+      "mentioned": [{"name": "Paul", "callsign": "HB9AVK"}, {"name": "Franz", "callsign": "DL1WX"}, {"name": "Peter", "callsign": "G3PLX"}],
+      "callsigns": ["TF3UA", "HB9AVK", "DL1WX", "G3PLX"],
+      "tags": ["RTTY", "Amtor", "tölvur", "afmótari", "PÍRA"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 7,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": "Undirritað „73 TF3UA“."
+    },
+    {
+      "title": "Til sölu",
+      "title_inferred": true,
+      "type": "tilkynning",
+      "summary": "TF3JB auglýsir til sölu Lafayette HA-800B móttakara, Drake 2C-línu (móttakara, 2NT sendi, Eico 722 VFO, 2CQ hátalarabox), Weston HF-2500 handstöðvar, Electra Bearcat 8 VHF-skanna og straumbreyti.",
+      "authors": [{"name": null, "callsign": "TF3JB", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3JB"],
+      "tags": ["smáauglýsingar", "Drake", "viðtæki", "sendir"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

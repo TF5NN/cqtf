@@ -1,0 +1,238 @@
+{
+ "issue": "1947-u10-09",
+ "pages": [
+  200,
+  201
+ ],
+ "issue_meta": {
+  "date_text": "10. árg., 9. tbl., 19. maí 1947",
+  "month": 5,
+  "editors": [],
+  "note": ""
+ },
+ "officials": [],
+ "review": [
+  {
+   "page": 200,
+   "kind": "leiðrétt",
+   "text": "Fyrirsögnin er prentuð „Fyrstu radióamatörinn tekinn til starfa“; skráð sem „Fyrsti radíóamatörinn tekinn til starfa“."
+  }
+ ],
+ "terms": [
+  {
+   "term": "ECO",
+   "variants": [],
+   "en": [
+    "electron-coupled oscillator"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Rafeindatengdur sveifluvaki, fyrsta stig í sendi.",
+   "quote": "Stöðin, sem Einar er með núna, er ECO + isolation + driver/doubler",
+   "page": 200,
+   "check": false
+  },
+  {
+   "term": "isolation",
+   "variants": [],
+   "en": [
+    "buffer stage"
+   ],
+   "kind": "tökuorð",
+   "meaning": "Einangrunarstig (buffer) milli sveifluvaka og magnara.",
+   "quote": "ECO + isolation + driver/doubler; 30 W input",
+   "page": 200,
+   "check": true
+  },
+  {
+   "term": "driver/doubler",
+   "variants": [],
+   "en": [
+    "driver/doubler stage"
+   ],
+   "kind": "tökuorð",
+   "meaning": "Drifstig sem jafnframt tvöfaldar tíðnina.",
+   "quote": "ECO + isolation + driver/doubler; 30 W input",
+   "page": 200,
+   "check": false
+  },
+  {
+   "term": "input",
+   "variants": [],
+   "en": [
+    "input power"
+   ],
+   "kind": "tökuorð",
+   "meaning": "Inngangsafl lokastigs sendis.",
+   "quote": "driver/doubler; 30 W input, loftnets tuner og vanalegt móttökuloftnet",
+   "page": 200,
+   "check": false
+  },
+  {
+   "term": "loftnets tuner",
+   "variants": [],
+   "en": [
+    "antenna tuner"
+   ],
+   "kind": "tökuorð",
+   "meaning": "Búnaður sem aðlagar loftnet að sendi (loftnetsaðlögun).",
+   "quote": "30 W input, loftnets tuner og vanalegt móttökuloftnet",
+   "page": 200,
+   "check": false
+  },
+  {
+   "term": "logg-bók",
+   "variants": [],
+   "en": [
+    "logbook"
+   ],
+   "kind": "tökuorð",
+   "meaning": "Dagbók stöðvar þar sem öll sambönd eru skráð.",
+   "quote": "eins og lög mæla fyrir, eru öll viðskipti skráð í logg-bók",
+   "page": 200,
+   "check": false
+  },
+  {
+   "term": "CQ",
+   "variants": [],
+   "en": [
+    "CQ (general call)"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Almennt kall til allra stöðva.",
+   "quote": "Áður kallaði maður út CQ og hlustaði svo um allt sviðið eftir svari.",
+   "page": 201,
+   "check": false
+  },
+  {
+   "term": "VFO",
+   "variants": [],
+   "en": [
+    "variable-frequency oscillator"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Stillanlegur sveifluvaki, sem leyfir að svara á sömu tíðni og kallað var.",
+   "quote": "90% af öllum amatörstöðvum hafa VFO nú orðið",
+   "page": 201,
+   "check": false
+  },
+  {
+   "term": "öldulengd",
+   "variants": [],
+   "en": [
+    "wavelength",
+    "frequency"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Bylgjulengd; hér í merkingunni tíðni sem sent er á.",
+   "quote": "Nú hlustar maður á sömu öldulengd og maður kallaði.",
+   "page": 201,
+   "check": false
+  },
+  {
+   "term": "frequensband",
+   "variants": [],
+   "en": [
+    "frequency band"
+   ],
+   "kind": "tökuorð",
+   "meaning": "Tíðnisvið sem eitt samband tekur.",
+   "quote": "hvert samband tekur aðeins eitt frequensband í stað tveggja",
+   "page": 201,
+   "check": false
+  },
+  {
+   "term": "land",
+   "variants": [
+    "nýtt land"
+   ],
+   "en": [
+    "country (DXCC entity)"
+   ],
+   "kind": "annað",
+   "meaning": "Í DX: land eða landsvæði sem telst sérstakt í samböndum; „nýtt land“ = land sem maður hefur ekki áður haft samband við.",
+   "quote": "hann væri að ná í nýtt land",
+   "page": 200,
+   "check": false
+  },
+  {
+   "term": "viðskiptatækni",
+   "variants": [],
+   "en": [
+    "operating technique"
+   ],
+   "kind": "annað",
+   "meaning": "Aðferð við að ná og halda samböndum.",
+   "quote": "hafi ný viðskiptatækni verið tekin upp á 20 metrum",
+   "page": 201,
+   "check": false
+  }
+ ],
+ "articles": [
+  {
+   "title": "Fyrsti radíóamatörinn tekinn til starfa: viðtal við Einar Pálsson",
+   "title_inferred": false,
+   "type": "viðtal",
+   "summary": "Einar Pálsson, fyrsti íslenski amatörinn með sendileyfi, hefur starfað í hálfan mánuð og náð 180 stöðvum í um 30 löndum, m.a. Baffinslandi, Finnlandi, San Juan og Kúbu. Stöðin er ECO, isolation og driver/doubler, 30 W, viðtækið HRO; sagt frá VFO og nýrri viðskiptatækni á 20 m.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": "Einar Pálsson",
+     "callsign": "TF3EA"
+    }
+   ],
+   "callsigns": [
+    "TF3EA"
+   ],
+   "tags": [
+    "TF3EA",
+    "viðtal",
+    "DX",
+    "20 m",
+    "VFO",
+    "stöð"
+   ],
+   "pdf_page_start": 200,
+   "pdf_page_end": 201,
+   "printed_page_start": 200,
+   "confidence": "high",
+   "notes": "Fyrirsögnin er prentuð „Fyrstu radióamatörinn tekinn til starfa“."
+  },
+  {
+   "title": "Námskeiðið",
+   "title_inferred": false,
+   "type": "námskeið",
+   "summary": "Námskeiði í radíótækni sem átti að hefjast 7. maí 1947 var frestað til föstudagsins 9. maí vegna fjarveru eins kennarans.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "námskeið",
+    "ÍRA"
+   ],
+   "pdf_page_start": 201,
+   "pdf_page_end": 201,
+   "printed_page_start": 201,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "Smíði tækis",
+   "title_inferred": false,
+   "type": "tækni",
+   "summary": "Smíðalýsingu á viðtæki sem átti að birtast er frestað, þar sem svo fáir félagar hafa enn fengið smíðaleyfi.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "smíði",
+    "viðtæki",
+    "smíðaleyfi"
+   ],
+   "pdf_page_start": 201,
+   "pdf_page_end": 201,
+   "printed_page_start": 201,
+   "confidence": "high",
+   "notes": ""
+  }
+ ]
+}

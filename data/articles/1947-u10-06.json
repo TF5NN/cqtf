@@ -1,0 +1,382 @@
+{
+ "issue": "1947-u10-06",
+ "pages": [
+  139,
+  141
+ ],
+ "issue_meta": {
+  "date_text": "10. árg., 6. tbl., 7. apríl 1947",
+  "month": 4,
+  "editors": [],
+  "note": ""
+ },
+ "officials": [
+  {
+   "name": "Einar Pálsson",
+   "callsign": "TF3EA",
+   "role": "formaður",
+   "role_text": "formaður",
+   "year": 1947,
+   "year_end": null,
+   "source": "grein",
+   "page": 139
+  }
+ ],
+ "review": [
+  {
+   "page": 139,
+   "kind": "ósamræmi",
+   "text": "Í CQ TF 1999 (1999-c17-03) segir að fyrsta reglugerðin hafi komið 1946, en hér birtast reglurnar 7. apríl 1947 og 3. febrúar 1947 biðu þær enn staðfestingar ráðherra (10. árg., 2. tbl.). Hvenær voru þær staðfestar eða birtar í Lögbirtingablaðinu?"
+  }
+ ],
+ "terms": [
+  {
+   "term": "radíó-leyfi",
+   "variants": [
+    "radíóleyfi"
+   ],
+   "en": [
+    "radio licence"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Leyfi póst- og símamálastjórnar til að reka radíóstöð áhugamanns.",
+   "quote": "Reglur um radíó-leyfi áhugamanna",
+   "page": 139,
+   "check": false
+  },
+  {
+   "term": "hlustunarleyfi",
+   "variants": [],
+   "en": [
+    "listener's licence"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Leyfi til að hlusta á radíóviðskipti áhugamanna; ekkert próf þurfti.",
+   "quote": "Hlustunarleyfi, þ. e. leyfi til að hlusta á radíó-viðskipti áhugamanna",
+   "page": 139,
+   "check": false
+  },
+  {
+   "term": "morse-leyfi",
+   "variants": [
+    "morseleyfi"
+   ],
+   "en": [
+    "CW licence"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Leyfi til morseviðskipta við aðra áhugamenn (1947).",
+   "quote": "morse-leyfi, þ. e. leyfi til þess að hafa morse-viðskipti við aðra áhugamenn",
+   "page": 139,
+   "check": false
+  },
+  {
+   "term": "tal-leyfi",
+   "variants": [
+    "talleyfi"
+   ],
+   "en": [
+    "phone licence"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Leyfi til talviðskipta við aðra áhugamenn (1947).",
+   "quote": "tal-leyfi, þ. e. leyfi til þess að hafa talviðskipti við aðra áhugamenn",
+   "page": 139,
+   "check": false
+  },
+  {
+   "term": "smíðaleyfi",
+   "variants": [
+    "smíða-leyfi"
+   ],
+   "en": [
+    "construction licence"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Leyfi til að setja saman og setja upp viðtæki, senditæki og loftnet til eigin nota (1947).",
+   "quote": "smíðaleyfi, þ. e. leyfi til þess að setja saman og setja upp til eigin afnota radíóviðtæki og senditæki",
+   "page": 139,
+   "check": false
+  },
+  {
+   "term": "kallmerki",
+   "variants": [],
+   "en": [
+    "callsign"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Auðkenni stöðvar, á Íslandi byrjar það á TF.",
+   "quote": "hefur t. d. formaður I. R. A., Einar Pálsson, fengið leyfi og kallmerkið T F 3 E A",
+   "page": 139,
+   "check": false
+  },
+  {
+   "term": "Félag íslenzkra radíóamatöra",
+   "variants": [],
+   "en": [
+    "ÍRA"
+   ],
+   "kind": "stofnun",
+   "meaning": "Heiti félagsins í reglunum 1947; aðild var skilyrði fyrir leyfi.",
+   "quote": "vera félagi í Félagi íslenzkra radíóamatöra",
+   "page": 139,
+   "check": false
+  },
+  {
+   "term": "útvarpsnotandi",
+   "variants": [],
+   "en": [
+    "licensed radio listener"
+   ],
+   "kind": "annað",
+   "meaning": "Sá sem greiðir afnotagjald af útvarpi; skilyrði fyrir leyfi 1947.",
+   "quote": "vera skráður útvarpsnotandi",
+   "page": 139,
+   "check": true
+  },
+  {
+   "term": "útvarpsvirki",
+   "variants": [
+    "útvarpsvirkjar"
+   ],
+   "en": [
+    "radio technician"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Iðnaðarmaður sem smíðar og gerir við útvarpstæki.",
+   "quote": "Loftskeytamenn og útvarpsvirkjar þurfa ekki að taka próf í því",
+   "page": 139,
+   "check": false
+  },
+  {
+   "term": "símafræðingur",
+   "variants": [],
+   "en": [
+    "telegraph engineer"
+   ],
+   "kind": "annað",
+   "meaning": "Menntaður starfsmaður símans (símatæknifræðingur).",
+   "quote": "Rafmagnsverkfræðingum og símafræðingum er hægt að veita tal- og smíðaleyfi án prófs",
+   "page": 139,
+   "check": true
+  },
+  {
+   "term": "raforkuvirki",
+   "variants": [],
+   "en": [
+    "electrical installation"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Rafbúnaður og lagnir; um þær giltu sérstakar reglur.",
+   "quote": "enn fremur í gildandi reglum um raforkuvirki",
+   "page": 139,
+   "check": false
+  },
+  {
+   "term": "öldutíðni",
+   "variants": [
+    "öldutíðnir"
+   ],
+   "en": [
+    "frequency"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Tíðni radíóbylgju.",
+   "quote": "Sendirinn skal vera eins stöðugur á öldutíðninni og eins laus við aukasveiflur og alþjóðareglur mæla fyrir um.",
+   "page": 140,
+   "check": false
+  },
+  {
+   "term": "aukasveifla",
+   "variants": [
+    "aukasveiflur"
+   ],
+   "en": [
+    "spurious emission"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Óæskileg sveifla eða útgeislun utan þeirrar tíðni sem sent er á.",
+   "quote": "eins laus við aukasveiflur og alþjóðareglur mæla fyrir um",
+   "page": 140,
+   "check": false
+  },
+  {
+   "term": "rakstraumur",
+   "variants": [],
+   "en": [
+    "direct current"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Jafnstraumur (DC), andstætt riðstraumi.",
+   "quote": "má eingöngu nota plötuorku úr rakstraum með sem allra minnstum gárum",
+   "page": 140,
+   "check": false
+  },
+  {
+   "term": "gári",
+   "variants": [
+    "gárar"
+   ],
+   "en": [
+    "ripple"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Riðstraumsleifar í afriðuðum straumi.",
+   "quote": "plötuorku úr rakstraum með sem allra minnstum gárum",
+   "page": 140,
+   "check": true
+  },
+  {
+   "term": "tónmótun",
+   "variants": [],
+   "en": [
+    "tone modulation"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Mótun morsesendingar með hljóðtóni (útsendingarflokkur A2).",
+   "quote": "notkun A2 (tónmótun) er bönnuð",
+   "page": 140,
+   "check": false
+  },
+  {
+   "term": "mögnunarstig",
+   "variants": [],
+   "en": [
+    "amplifier stage"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Stig í magnara eða sendi; síðasta mögnunarstig = lokastig.",
+   "quote": "Rakstraumsorkan á plötuna í síðasta mögnunarstigi má ekki vera meiri en 50 wött.",
+   "page": 140,
+   "check": false
+  },
+  {
+   "term": "öldutíðnimælir",
+   "variants": [],
+   "en": [
+    "frequency meter"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Nákvæmur mælir á tíðni sendis.",
+   "quote": "Á stöðinni verður að vera til nákvæmur öldutíðnimælir",
+   "page": 140,
+   "check": false
+  },
+  {
+   "term": "megaríð/sek.",
+   "variants": [
+    "megaríð",
+    "kílóríð/sek."
+   ],
+   "en": [
+    "megacycles per second",
+    "MHz"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Eining tíðni, milljón rið á sekúndu (MHz); kílóríð = kHz.",
+   "quote": "28—29,7 megaríð/sek. — A1 eða A3.",
+   "page": 140,
+   "check": false
+  },
+  {
+   "term": "dagbók",
+   "variants": [],
+   "en": [
+    "logbook"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Skrá yfir sendingar og sambönd stöðvar, skylda samkvæmt reglunum.",
+   "quote": "Við stöðina skal halda dagbók, þar sem skrifað er, hvenær sending byrjar og hvenær hún hættir",
+   "page": 140,
+   "check": false
+  },
+  {
+   "term": "leyfisgjald",
+   "variants": [],
+   "en": [
+    "licence fee"
+   ],
+   "kind": "annað",
+   "meaning": "Árgjald fyrir radíóleyfi; 100 kr. fyrir fyrsta leyfið 1947.",
+   "quote": "skal greiða kr. 100.00 í leyfisgjald fyrir fyrsta leyfið",
+   "page": 141,
+   "check": false
+  },
+  {
+   "term": "símamálastjórnin",
+   "variants": [
+    "póst- og símamálastjórnin"
+   ],
+   "en": [
+    "Telecommunications Administration"
+   ],
+   "kind": "stofnun",
+   "meaning": "Stjórn síma- og fjarskiptamála sem veitti leyfin og hafði eftirlit með stöðvunum.",
+   "quote": "Þegar símamálastjórnin telur það nauðsynlegt, getur hún lokað stöðinni alveg",
+   "page": 141,
+   "check": false
+  },
+  {
+   "term": "rafmagnseftirlit ríkisins",
+   "variants": [],
+   "en": [
+    "State Electrical Inspectorate"
+   ],
+   "kind": "stofnun",
+   "meaning": "Ríkisstofnun sem skoðaði raforkuvirki og tæki.",
+   "quote": "skulu þau skoðuð af eftirlitsmönnum frá póst- og símamálastjórninni og frá rafmagnseftirliti ríkisins",
+   "page": 140,
+   "check": false
+  }
+ ],
+ "articles": [
+  {
+   "title": "Reglugerðin komin: fyrsta kallmerkið TF3EA",
+   "title_inferred": true,
+   "type": "reglur",
+   "summary": "Reglugerðin er loks komin. Einar Pálsson, formaður Í.R.A., hefur fengið leyfi og kallmerkið TF3EA, og félagið hefur fengið pósthólf 1080 í Reykjavík.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": "Einar Pálsson",
+     "callsign": "TF3EA"
+    }
+   ],
+   "callsigns": [
+    "TF3EA"
+   ],
+   "tags": [
+    "reglugerð",
+    "kallmerki",
+    "leyfismál",
+    "TF3EA"
+   ],
+   "pdf_page_start": 139,
+   "pdf_page_end": 139,
+   "printed_page_start": 139,
+   "confidence": "high",
+   "notes": "Undir fyrirsögninni „Félag radíóamatöra“; titillinn saminn fyrir skrána."
+  },
+  {
+   "title": "Reglur um radíó-leyfi áhugamanna",
+   "title_inferred": false,
+   "type": "reglur",
+   "summary": "Fullur texti fyrstu reglna um radíóleyfi áhugamanna (1.–16. gr.): skilyrði (íslenskur ríkisborgari, 16 ára, félagi í Félagi íslenzkra radíóamatöra), hlustunar-, morse-, tal- og smíðaleyfi, prófkröfur, 50 W, tíðnisvið, dagbók og leyfisgjald 100 kr.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "reglugerð",
+    "leyfismál",
+    "próf",
+    "tíðnisvið",
+    "leyfisgjald"
+   ],
+   "pdf_page_start": 139,
+   "pdf_page_end": 141,
+   "printed_page_start": 139,
+   "confidence": "high",
+   "notes": "Settar samkvæmt 4. gr. reglugerðar frá 9. maí 1942; dagsetning reglnanna sjálfra kemur ekki fram."
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "issue": "1990-c8-01",
+  "pages": [1, 2],
+  "issue_meta": {
+    "date_text": "30. júlí 1990",
+    "month": 7,
+    "editors": [],
+    "note": "Ekki hefðbundið fréttabréf heldur tveggja síðna bréf til félagsmanna á bréfsefni ÍRA, dagsett 30. júlí 1990 og undirritað af Kristjáni Benediktssyni, TF3KB, formanni, og Bjarna Sverrissyni, TF3GBN, ritara. Engin forsíða eða haus. Reglur útileikanna sem sagt er að fylgi með eru ekki í skjalinu."
+  },
+  "officials": [
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "formaður", "role_text": "formaður ÍRA", "year": 1990, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Bjarni Sverrisson", "callsign": "TF3GBN", "role": "ritari", "role_text": "ritari ÍRA", "year": 1990, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": null, "callsign": "TF3FTN", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 1990, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": null, "callsign": "TF3SA", "role": "varaformaður", "role_text": "varaformaður", "year": 1990, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": null, "callsign": "TF3ANT", "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 1990, "year_end": null, "source": "aðalfundur", "page": 2}
+  ],
+  "review": [],
+  "articles": [
+    {
+      "title": "Bréf til félagsmanna um pírata í félaginu",
+      "title_inferred": true,
+      "type": "félagsstarf",
+      "summary": "Formaður og ritari skýra frá því að rúmlega 40 manna „B-klúbbur“ hafi sent ólöglega á ýmsum tíðnum; 17 þeirra tengjast ÍRA, þar af sex leyfishafar. Áform um að smala B-klúbbsmönnum inn á aðalfund voru stöðvuð, stjórnarmennirnir TF3FTN og TF3SA eru bendlaðir við málið og aðalfundi var frestað. Einnig óskað eftir aðstoð við nýtt snúanlegt mastur.",
+      "authors": [
+        {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "höfundur"},
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GBN", "role": "höfundur"}
+      ],
+      "mentioned": [
+        {"name": null, "callsign": "TF1EIN"},
+        {"name": null, "callsign": "TF3FKN"},
+        {"name": null, "callsign": "TF3FTN"},
+        {"name": null, "callsign": "TF3TEN"},
+        {"name": null, "callsign": "TF3AJT"},
+        {"name": null, "callsign": "TF1JIT"},
+        {"name": "Vilhjálmur", "callsign": "TF3DX"},
+        {"name": null, "callsign": "TF3SA"},
+        {"name": null, "callsign": "TF3ANT"}
+      ],
+      "callsigns": ["TF3KB", "TF3GBN", "TF1EIN", "TF3FKN", "TF3FTN", "TF3TEN", "TF3AJT", "TF1JIT", "TF3DX", "TF3SA", "TF3ANT"],
+      "tags": ["píratar", "CB", "aðalfundur", "Póstur og sími", "stjórn", "mastur"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 2,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Bréf undirritað af formanni og ritara (undirskriftir á bls. 2). Ásakanir á nafngreinda leyfishafa eftir kallmerkjum; engin nöfn gefin í skjalinu."
+    },
+    {
+      "title": "Ný innanlandstíðni 3633 kHz og tólftu útileikarnir",
+      "title_inferred": true,
+      "type": "reglur",
+      "summary": "Póstur og sími samþykkti að nýliðar mættu nota 3633 kHz, sem verður ný sameiginleg innanlandstíðni í stað 3710 kHz; lagt er til að félagsmenn hittist þar á sunnudögum kl. 18. Minnt á tólftu útileika félagsins um verslunarmannahelgina 1990.",
+      "authors": [
+        {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "höfundur"},
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GBN", "role": "höfundur"}
+      ],
+      "mentioned": [],
+      "callsigns": ["TF3KB", "TF3GBN"],
+      "tags": ["80 m", "nýliðar", "tíðnir", "útileikar"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Hluti af sama bréfi; reglur útileikanna fylgja ekki skjalinu."
+    }
+  ]
+}

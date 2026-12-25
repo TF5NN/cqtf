@@ -1,0 +1,181 @@
+{
+  "issue": "1997-c15-01",
+  "pages": [1, 4],
+  "issue_meta": {
+    "date_text": "1. tbl. 15. árg.",
+    "month": null,
+    "editors": [],
+    "note": "Forsíðumynd: „Tveir góðir saman, við uppsetningu á víraloftneti við félagsheimilið Þróttheima. F.v. TF3HP, TF3GC.“ Engin dagsetning er prentuð; blaðið kom út fyrir aðalfund ÍRA laugardaginn 15. mars 1997, sem boðaður er í því. Ritstjóri er ekki nefndur; TF3AOT óskar eftir efni í blaðið. Á bls. 4 er einnig mynd: „Þór, TF3GW, stillir tækin í húsbíl Halldórs, TF3GC.“"
+  },
+  "officials": [
+    {"name": null, "callsign": "TF3AOT", "role": "ritari", "role_text": "ritari", "year": 1997, "year_end": null, "source": "grein", "page": 3}
+  ],
+  "review": [],
+  "articles": [
+    {
+      "title": "Forsíðumynd: Uppsetning víraloftnets við Þróttheima",
+      "title_inferred": true,
+      "type": "annað",
+      "summary": "Forsíðumynd af tveimur félögum, TF3HP og Halldóri TF3GC, við uppsetningu víraloftnets við félagsheimili ÍRA í Þróttheimum.",
+      "authors": [],
+      "mentioned": [
+        {"name": null, "callsign": "TF3HP"},
+        {"name": "Halldór", "callsign": "TF3GC"}
+      ],
+      "callsigns": ["TF3HP", "TF3GC"],
+      "tags": ["forsíðumynd", "loftnet", "Þróttheimar", "félagsaðstaða"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Lesið af síðumynd. Nafn TF3GC úr myndatexta á bls. 4."
+    },
+    {
+      "title": "Af hverju QRP?",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Níels Jensen Kristjánsson, TF3NJ/VE6NJK, í Calgary útskýrir QRP (að hámarki 5 W á CW og 10 W PEP á SSB) og kosti þess: sparneytni, heimasmíði, léttar ferðastöðvar og engar truflanir hjá nágrönnum. Hann segir frá SSB-sambandi á 5 W til Vancouver og CW-sambandi til Texas á 300 mW úr tjaldi í Markerville, mælir með bókum W1FB og leggur áherslu á góð loftnet.",
+      "authors": [{"name": "Níels Jensen Kristjánsson", "callsign": "TF3NJ", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Doug DeMaw", "callsign": "W1FB"},
+        {"name": "Stephan G. Stephansson", "callsign": null}
+      ],
+      "callsigns": ["TF3NJ", "VE6NJK", "W1FB"],
+      "tags": ["QRP", "CW", "SSB", "smíði", "loftnet", "Kanada"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað „73's de VE6NJK/TF3NJ Níels Jensen Kristjánsson“. Höfundur er flugrafeindavirki hjá Canadian Regional Airlines, fæddur og uppalinn í Hveragerði; notar Ten Tec Argonaut 509 á 40 og 80 m."
+    },
+    {
+      "title": "Áttu myndband",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Til stendur að halda myndakvöld í félagsheimilinu, þar sem komið er nýtt 29\" sjónvarp og myndbandstæki; félagar sem eiga myndbönd tengd áhugamálinu eru beðnir að hafa samband við stjórnarmann.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["myndakvöld", "félagsaðstaða", "myndbönd"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Vantar þig „coax“?",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Félagið á um 80 m af RG8-kóaxkapli afgangs eftir uppsetningu HF-loftnetsins við Þróttheima og selur hann á 200 kr. metrann; hafa skal samband við ritara, TF3AOT.",
+      "authors": [],
+      "mentioned": [{"name": null, "callsign": "TF3AOT"}],
+      "callsigns": ["TF3AOT"],
+      "tags": ["kóaxkapall", "til sölu", "loftnet"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Efni í blaðið",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Óskað er eftir efni í CQ TF, á hvaða formi sem er: tæknigreinum, DX-fréttum, skemmtilegum uppákomum eða öðru sem radíóamatörar hafa gaman af.",
+      "authors": [{"name": null, "callsign": "TF3AOT", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3AOT"],
+      "tags": ["CQ TF", "efnisöflun"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað „de TF3AOT“."
+    },
+    {
+      "title": "Vantar þig tölvu?",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Í félagsheimili radíóskáta eru XT-, 286- og 386-tölvur sem félögum ÍRA bjóðast fyrir lítið sem ekkert, t.d. fyrir dagbók eða packet; áhugasamir hafi samband við Konna TF3KET eða Völu TF3VDT.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Konni", "callsign": "TF3KET"},
+        {"name": "Vala", "callsign": "TF3VDT"}
+      ],
+      "callsigns": ["TF3KET", "TF3VDT"],
+      "tags": ["tölvur", "radíóskátar", "packet"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "CEPT í Bretlandi",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Samkvæmt Ham Radio Today eiga erlendar stöðvar sem fara í loftið í Bretlandi að nota forskeytið M0 eða M1 á undan kallmerki sínu í stað G, t.d. M0/TF3IRA.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": ["TF3IRA"],
+      "tags": ["CEPT", "Bretland", "kallmerki", "forskeyti"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Kallmerki sem bílnúmer",
+      "title_inferred": false,
+      "type": "annað",
+      "summary": "Nú er hægt að fá kallmerki sitt sem einkanúmer á bílinn; spurt er hver verði fyrstur til þess.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["kallmerki", "bílnúmer"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Mynd: Þór, TF3GW, í húsbíl Halldórs, TF3GC",
+      "title_inferred": true,
+      "type": "annað",
+      "summary": "Ljósmynd: Þór, TF3GW, stillir tækin í húsbíl Halldórs, TF3GC.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Þór", "callsign": "TF3GW"},
+        {"name": "Halldór", "callsign": "TF3GC"}
+      ],
+      "callsigns": ["TF3GW", "TF3GC"],
+      "tags": ["ljósmynd", "húsbíll", "ferðastöð"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Stök mynd með myndatexta, án greinar."
+    },
+    {
+      "title": "Aðalfundur ÍRA",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Aðalfundarboð: aðalfundur ÍRA verður haldinn laugardaginn 15. mars 1997 kl. 14 í Þróttheimum, dagskrá samkvæmt félagslögum. Í tengslum við fundinn verður sýning á gömlum radíótækjum frá kl. 12 og þeir sem eiga muni til sýningar hafi samband við TF3GC eða TF3HP.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Halldór", "callsign": "TF3GC"},
+        {"name": null, "callsign": "TF3HP"}
+      ],
+      "callsigns": ["TF3GC", "TF3HP"],
+      "tags": ["aðalfundur", "fundarboð", "sýning", "gömul tæki"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Árið 1997 er ekki prentað í boðinu en leiðir af árgangi blaðsins (15. mars 1997 var laugardagur)."
+    }
+  ]
+}

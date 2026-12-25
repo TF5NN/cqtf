@@ -1,0 +1,598 @@
+{
+ "issue": "2005-c23-01",
+ "pages": [
+  1,
+  16
+ ],
+ "issue_meta": {
+  "date_text": "feb. 2005",
+  "month": 2,
+  "editors": [
+   {
+    "name": "Brynjólfur Jónsson",
+    "callsign": "TF5BW"
+   }
+  ],
+  "note": "1. tbl., 23. árg."
+ },
+ "articles": [
+  {
+   "title": "Frá ritstjóra",
+   "title_inferred": false,
+   "type": "leiðari",
+   "summary": "Ritstjóri kvartar yfir litlum viðbrögðum við tillögu um breytingu á útgáfu kallmerkja og óskar eftir fólki til að skrifa fasta dálka; Kristinn Andersen hefur boðið sig fram. Segir frá loftnetsáformum TF4M og gjöf ÍRA á útvarpstæki til munaðarlauss drengs í Úganda.",
+   "authors": [
+    {
+     "name": "Brynjólfur Jónsson",
+     "callsign": "TF5BW",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [
+    {
+     "name": "Kristinn Andersen",
+     "callsign": "TF3KX"
+    },
+    {
+     "name": "Þorvaldur",
+     "callsign": "TF4M"
+    },
+    {
+     "name": "Eggert Steinsen",
+     "callsign": "TF3AS"
+    },
+    {
+     "name": "Sveinn Guðmundsson",
+     "callsign": "TF3T"
+    },
+    {
+     "name": "Stefán Arndal",
+     "callsign": "TF3SA"
+    }
+   ],
+   "callsigns": [
+    "TF5BW",
+    "TF3KX",
+    "TF4M",
+    "TF3AS",
+    "TF3T",
+    "TF3SA"
+   ],
+   "tags": [
+    "ritstjóri",
+    "kallmerki",
+    "loftnet",
+    "80 m",
+    "160 m",
+    "Úganda"
+   ],
+   "pdf_page_start": 2,
+   "pdf_page_end": 2,
+   "printed_page_start": 2,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "Frá formanni",
+   "title_inferred": false,
+   "type": "leiðari",
+   "summary": "Formaður segir frá amatörprófi í desember og skorti á íslensku kennsluefni, ræðir hvernig fá megi nýja leyfishafa í loftið og hvetur til samstarfs við Rauða krossinn um neyðarfjarskipti eftir hamfarirnar í Indlandshafi.",
+   "authors": [
+    {
+     "name": "Haraldur Þórðarson",
+     "callsign": "TF3HP",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [
+    {
+     "name": null,
+     "callsign": "TF3SWN"
+    },
+    {
+     "name": null,
+     "callsign": "TF2IC"
+    }
+   ],
+   "callsigns": [
+    "TF3HP",
+    "TF3SWN",
+    "TF2IC"
+   ],
+   "tags": [
+    "námskeið",
+    "kennsluefni",
+    "neyðarfjarskipti",
+    "Rauði krossinn",
+    "almannavarnir",
+    "amatörpróf"
+   ],
+   "pdf_page_start": 3,
+   "pdf_page_end": 3,
+   "printed_page_start": 3,
+   "confidence": "high",
+   "notes": "TF3SWN og TF2IC eru aðeins nefndir með kallmerki."
+  },
+  {
+   "title": "Fundargerðir stjórnarfunda",
+   "title_inferred": false,
+   "type": "félagsstarf",
+   "summary": "Fundargerðir stjórnarfunda ÍRA 2. desember 2004 og 4. janúar 2005: IARU- og NRAU-fundir, skipti á ritara, amatörpróf og hraðnámskeið, útnefning heiðursfélaga og silfurmerkis, endurvarpar, IARU-atkvæðagreiðsla og neyðarfjarskipti.",
+   "authors": [
+    {
+     "name": "Ársæll Óskarsson",
+     "callsign": "TF3AO",
+     "role": "höfundur"
+    },
+    {
+     "name": "Bjarni Sverrisson",
+     "callsign": "TF3GB",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [
+    {
+     "name": "Haraldur Þórðarson",
+     "callsign": "TF3HP"
+    },
+    {
+     "name": "Þór Þórisson",
+     "callsign": "TF3GW"
+    },
+    {
+     "name": "Bjarni Sverrisson",
+     "callsign": "TF3GB"
+    },
+    {
+     "name": "Sveinn B. Sveinsson",
+     "callsign": "TF3SNN"
+    },
+    {
+     "name": "Valtýr Einarsson",
+     "callsign": "TF3VG"
+    },
+    {
+     "name": "Ársæll Óskarsson",
+     "callsign": "TF3AO"
+    },
+    {
+     "name": "Benedikt Guðnason",
+     "callsign": "TF3TNT"
+    },
+    {
+     "name": null,
+     "callsign": "LA2RR"
+    },
+    {
+     "name": "Kristján Benediktsson",
+     "callsign": "TF3KB"
+    },
+    {
+     "name": "Bragi Reynisson",
+     "callsign": "TF3ETN"
+    },
+    {
+     "name": "Jón Þóroddur",
+     "callsign": "TF3JA"
+    },
+    {
+     "name": "Eggert Steinsen",
+     "callsign": "TF3AS"
+    },
+    {
+     "name": "Stefán Arndal",
+     "callsign": "TF3SA"
+    },
+    {
+     "name": "Sveinn Guðmundsson",
+     "callsign": "TF3T"
+    },
+    {
+     "name": "Larry E. Price",
+     "callsign": null
+    },
+    {
+     "name": "Timothy S. Ellam",
+     "callsign": null
+    }
+   ],
+   "callsigns": [
+    "TF3HP",
+    "TF3GW",
+    "TF3GB",
+    "TF3SNN",
+    "TF1VG",
+    "TF3VG",
+    "TF3AO",
+    "TF3TNT",
+    "LA2RR",
+    "TF3KB",
+    "TF3ETN",
+    "TF3JA",
+    "TF3AS",
+    "TF3SA",
+    "TF3T"
+   ],
+   "tags": [
+    "stjórnarfundur",
+    "IARU",
+    "NRAU",
+    "heiðursfélagi",
+    "amatörpróf",
+    "endurvarpar",
+    "neyðarfjarskipti",
+    "HAREC"
+   ],
+   "pdf_page_start": 4,
+   "pdf_page_end": 15,
+   "printed_page_start": 4,
+   "confidence": "medium",
+   "notes": "Framhald á bls. 15. TF1VG í texta er líklega TF3VG (Valtýr Einarsson). TF3AO ritaði fyrri fundargerðina, TF3GB þá seinni."
+  },
+  {
+   "title": "Ferðaloftnet",
+   "title_inferred": false,
+   "type": "tækni",
+   "summary": "Níels lýsir reynslu af Buddipole ferðaloftnetinu frá W3FF, léttum dípól fyrir 40 m til 2 m, sem hann prófaði og taldi hentugt fyrir Ísland. Verð um 250 dollarar.",
+   "authors": [
+    {
+     "name": "Níels Kristjánsson",
+     "callsign": "TF3NJ",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [
+    {
+     "name": "W3FF",
+     "callsign": "W3FF"
+    }
+   ],
+   "callsigns": [
+    "TF3NJ",
+    "W3FF"
+   ],
+   "tags": [
+    "loftnet",
+    "Buddipole",
+    "dípóll",
+    "ferðaloftnet",
+    "QRP",
+    "40 m",
+    "20 m"
+   ],
+   "pdf_page_start": 5,
+   "pdf_page_end": 6,
+   "printed_page_start": 5,
+   "confidence": "high",
+   "notes": "Höfundur skrifar undir TF3NJ/VA6NJ. W3FF er framleiðandi loftnetsins."
+  },
+  {
+   "title": "Eggert Steinsen TF3AS nýr heiðursfélagi Í.R.A.",
+   "title_inferred": false,
+   "type": "félagsstarf",
+   "summary": "Tilkynning um útnefningu Eggerts Steinsen sem heiðursfélaga ÍRA, ásamt ágripi af ferli hans, silfurmerki til Stefáns Arndal og gullmerki til Sveins Guðmundssonar.",
+   "authors": [
+    {
+     "name": "Haraldur Þórðarson",
+     "callsign": "TF3HP",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [
+    {
+     "name": "Eggert Steinsen",
+     "callsign": "TF3AS"
+    },
+    {
+     "name": "Stefán Arndal",
+     "callsign": "TF3SA"
+    },
+    {
+     "name": "Sveinn Guðmundsson",
+     "callsign": "TF3T"
+    }
+   ],
+   "callsigns": [
+    "TF3HP",
+    "TF3AS",
+    "TF5AS",
+    "TF3SA",
+    "TF3T"
+   ],
+   "tags": [
+    "heiðursfélagi",
+    "silfurmerki",
+    "gullmerki",
+    "viðurkenningar",
+    "félagsfundur"
+   ],
+   "pdf_page_start": 7,
+   "pdf_page_end": 7,
+   "printed_page_start": 7,
+   "confidence": "high",
+   "notes": "Á forsíðu er myndatexti um félagsfundinn 15. janúar 2005 þar sem viðurkenningarnar voru afhentar; ljósmynd tók Kristján Benediktsson TF3KB."
+  },
+  {
+   "title": "Muwango er ekta amatör",
+   "title_inferred": false,
+   "type": "frásögn",
+   "summary": "Formaður segir frá munaðarlausum bræðrum í Úganda, þar sem sá eldri bjó til loftnet fyrir gamalt útvarpstæki, og hvernig ÍRA gaf þeim nýtt viðtæki og rafhlöður gegnum Hjálparstofnun kirkjunnar.",
+   "authors": [
+    {
+     "name": "Haraldur Þórðarson",
+     "callsign": "TF3HP",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [
+    {
+     "name": "Jónas Þórisson",
+     "callsign": null
+    }
+   ],
+   "callsigns": [
+    "TF3HP"
+   ],
+   "tags": [
+    "Úganda",
+    "Hjálparstofnun kirkjunnar",
+    "viðtæki",
+    "loftnet",
+    "góðgerðamál"
+   ],
+   "pdf_page_start": 8,
+   "pdf_page_end": 8,
+   "printed_page_start": 8,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "„LANGIR“ VÍRAR „stutt“ svar!",
+   "title_inferred": false,
+   "type": "tækni",
+   "summary": "Svar Vilhjálms við fyrirspurn um endafædd vírloftnet: lengd, fæðing, mótvægi, RF-jörð, straumkæfing og afhleðsla stöðurafmagns, með athugasemdum frá Jakobi, Yngva og Kalla. Tilvitnaðar spurningar og svör þeirra fylgja.",
+   "authors": [
+    {
+     "name": "Vilhjálmur Kjartansson",
+     "callsign": "TF3DX",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [
+    {
+     "name": "Jakob",
+     "callsign": "TF3SWN"
+    },
+    {
+     "name": "Yngvi",
+     "callsign": "TF3YH"
+    },
+    {
+     "name": "Kalli",
+     "callsign": "TF3KJ"
+    }
+   ],
+   "callsigns": [
+    "TF3DX",
+    "TF3SWN",
+    "TF3YH",
+    "TF3KJ"
+   ],
+   "tags": [
+    "loftnet",
+    "vírloftnet",
+    "RF-jörð",
+    "mótvægi",
+    "tjúner",
+    "balun",
+    "80 m"
+   ],
+   "pdf_page_start": 9,
+   "pdf_page_end": 13,
+   "printed_page_start": 9,
+   "confidence": "high",
+   "notes": "Bls. 10 er snúin skönnuð skýringarmynd með greininni. Yngvi og Kalli eru tengdir kallmerkjunum TF3YH og TF3KJ af svörunum; eftirnöfn koma ekki fram."
+  },
+  {
+   "title": "JOTA 2004",
+   "title_inferred": false,
+   "type": "frásögn",
+   "summary": "Frásögn af JOTA 2004 í Vestmannaeyjum í samvinnu við Smiðjuhópinn og JOTI (Smiðjudagar): loftnet, sambönd við yfir 50 erlendar stöðvar og met í hamborgaragrilli og pottaferð.",
+   "authors": [
+    {
+     "name": "Guðmundur Sigurðsson",
+     "callsign": "TF3GS",
+     "role": "höfundur"
+    },
+    {
+     "name": "Konráð Þórisson",
+     "callsign": "TF3KE",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [
+    {
+     "name": null,
+     "callsign": "TF3VG"
+    },
+    {
+     "name": null,
+     "callsign": "TF3RJ"
+    }
+   ],
+   "callsigns": [
+    "TF3GS",
+    "TF3KE",
+    "TF3VG",
+    "TF3RJ"
+   ],
+   "tags": [
+    "JOTA",
+    "JOTI",
+    "skátar",
+    "Vestmannaeyjar",
+    "Smiðjudagar"
+   ],
+   "pdf_page_start": 14,
+   "pdf_page_end": 14,
+   "printed_page_start": 14,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "TF kallmerki á DX-Summit",
+   "title_inferred": true,
+   "type": "dx",
+   "summary": "Yfirlit yfir hvaða TF-kallmerki voru oftast nefnd á DX-Summit árið 2004. Þorvaldur (TF3M/TF4MM/TF4M) var í fyrsta sæti, TF8GX í öðru og TF3CW í þriðja.",
+   "authors": [
+    {
+     "name": null,
+     "callsign": "TF5SJ",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [
+    {
+     "name": "Þorvaldur",
+     "callsign": "TF4M"
+    }
+   ],
+   "callsigns": [
+    "TF5SJ",
+    "LA0BX",
+    "TF8GX",
+    "TF3CW",
+    "TF3GC",
+    "TF3M",
+    "TF4MM",
+    "TF4M"
+   ],
+   "tags": [
+    "DX-Summit",
+    "DX",
+    "kallmerki",
+    "tölfræði"
+   ],
+   "pdf_page_start": 14,
+   "pdf_page_end": 14,
+   "printed_page_start": 14,
+   "confidence": "medium",
+   "notes": "Enginn titill í blaðinu (millifyrirsögn 'TF Kallmerki á DX-Summit'); undirritað TF5SJ/LA0BX, nafn ekki gefið."
+  },
+  {
+   "title": "SYLRA þing 12.–15. júní 2005",
+   "title_inferred": false,
+   "type": "tilkynning",
+   "summary": "Tilkynning um þing norrænu kvenradíóamatörasamtakanna SYLRA á Íslandi 12.–15. júní 2005 og hvatning til íslenskra YL til þátttöku; tilkynna skal þátttöku fyrir 15. febrúar.",
+   "authors": [
+    {
+     "name": "Vala Dröfn",
+     "callsign": "TF3VD",
+     "role": "höfundur"
+    },
+    {
+     "name": "Anna Henriks",
+     "callsign": "TF3VB",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [],
+   "callsigns": [
+    "TF3VD",
+    "TF3VB"
+   ],
+   "tags": [
+    "SYLRA",
+    "YL",
+    "kvenradíóamatörar",
+    "þing",
+    "Norðurlönd"
+   ],
+   "pdf_page_start": 15,
+   "pdf_page_end": 15,
+   "printed_page_start": 15,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "Radíóskátar",
+   "title_inferred": false,
+   "type": "félagsstarf",
+   "summary": "Fréttir af starfi Radíóskáta: nýtt húsnæði í Hraunbæ, TDOTA í febrúar, norrænt þing í maí í Hafnarfirði og landsmót skáta á Úlfljótsvatni í júlí.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": "Konráð",
+     "callsign": null
+    }
+   ],
+   "callsigns": [],
+   "tags": [
+    "Radíóskátar",
+    "skátar",
+    "TDOTA",
+    "landsmót",
+    "Hraunbær"
+   ],
+   "pdf_page_start": 15,
+   "pdf_page_end": 15,
+   "printed_page_start": 15,
+   "confidence": "medium",
+   "notes": "Enginn höfundur nefndur; Konráð er líklega Konráð Þórisson TF3KE."
+  },
+  {
+   "title": "Kryddum upp innanlandsfjarskiptin",
+   "title_inferred": false,
+   "type": "keppnir",
+   "summary": "Kristinn kynnir TF-TF viðurkenningarnar fyrir innanlandssambönd, fyrstu niðurstöður (Þór TF3GW með 12.312 stig) og hvetur til þátttöku á nýju ári.",
+   "authors": [
+    {
+     "name": "Kristinn Andersen",
+     "callsign": "TF3KX",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [
+    {
+     "name": "Bjarni",
+     "callsign": "TF3BM"
+    },
+    {
+     "name": "Gulli",
+     "callsign": "TF8GX"
+    },
+    {
+     "name": "Þór Þórisson",
+     "callsign": "TF3GW"
+    },
+    {
+     "name": "Kristinn Andersen",
+     "callsign": "TF3KX"
+    }
+   ],
+   "callsigns": [
+    "TF3KX",
+    "TF3BM",
+    "TF8GX",
+    "TF3GW",
+    "TF1GW",
+    "TF3TF",
+    "TF1GC",
+    "TF3FK",
+    "TF5BW"
+   ],
+   "tags": [
+    "TF-TF viðurkenningar",
+    "innanlandssambönd",
+    "stigakeppni",
+    "3633 kHz",
+    "útileikar"
+   ],
+   "pdf_page_start": 16,
+   "pdf_page_end": 16,
+   "printed_page_start": 16,
+   "confidence": "high",
+   "notes": "Inniheldur töflu með niðurstöðum (stig)."
+  }
+ ]
+}

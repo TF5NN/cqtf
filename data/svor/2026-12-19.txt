@@ -1,0 +1,132 @@
+Svör við vafaatriðum í efnisyfirliti CQ TF (listi frá 19.12.2026 — ný atriði V-490–V-552 + 3 eldri atriði V-163, V-173, V-198)
+(Svörin eru úr AI-rannsókn sem notandinn lét gera, ekki frá ÍRA. Þau eru óstaðfest af félaginu.)
+
+V-163 (1998-c16-01, bls. 15): Maðurinn sem stendur annar frá vinstri á hópmyndinni frá TF3ØIRA í Þjórsárdal (29. ágúst 1976) er Sveinn D.K. Lyngmó, TF4DLN. Sama mynd var birt aftur með fullri nafnalýsingu í CQ TF 37. árg. 3. tbl. 2023, bls. 49 („Frá 30 ára afmæli ÍRA árið 1976“ eftir Jónas Bjarnason, TF3JB; ljósmynd: Kristján Magnússon, TF3KM; sjónrænt staðfest að myndirnar eru eins).
+
+V-173 (1998-c16-04, bls. 4): Hreinn lestur af PDF-síðu (4. tbl. 1998, bls. 4) sýnir að síðan skiptist skýrt með rauðri láréttri skilalínu: vinstri dálkur og efri hluti hægri dálks eru fundargerð stjórnarfundar 5. ágúst 1998 (liðir 1–4 vinstra megin: 1. Þróttheimar/ÍTR og æskulýðsstarf með TF3HKT, 2. pöntun á lampa í magnara, 3. námskeiðsmál, 4. skilti á Þróttheima [frh. efst hægra megin], og 5. bréf TF3AO um tíðnir fyrir sísenda og pakkald á 2 m / 144.850; lýkur á „Fundi var slitið um kl. 23:00 / Fundargerð ritaði TF3VST“). Neðan rauðu línunnar í hægri dálki er „Frá formanni frh.“ (Knarrarósviti/Vitaleikar, Reglugerðin í samráði við Villa TF3DX, Námskeið; undirritað „73 de TF3HP“).
+
+V-198 (1999-c17-02, bls. 4): Hreinn lestur af PDF-síðum 4–6 og 22 (2. tbl. 1999, aðalfundur 28.2.1999, ritari TF3AO) staðfestir rétta röð mála: (1) bls. 4–5: fundarsetning, fundarstjóri TF3KB, fundarritari TF3AO, umboð TF3KET→TF3VDT, skýrslur stjórnar/embættismanna (TF3HP, TF5BW, TF3KB, ársreikningar TF3WOT samþykktir, TF3TXT um endurvarpa); (2) bls. 6, lagabreytingar: fyrst 15. gr. (tillaga TF5BW um fundartíma, breytingartillaga TF3JKT felld 6–8, tillaga TF5BW samþykkt 12–3), næst 17. gr. (tillaga TF5BW um dagsetningu aðalfundar, breytt að tillögu TF8GX í 15. maí og samþykkt mótatkvæðalaust), síðast 20. gr. (TF5BW dró tillögu til baka svo fjárhagsár óbreytt); (3) kaffihlé; (4) stjórnarkjör (TF3HP formaður, TF3WOT og TF3VS endurkjörnir í stjórn, TF3FK og TF3GC varamenn); (5) heiti „endurskoðandi“ breytt í „félagslegir skoðunarmenn reikninga“ (TF3DC og TF3FB); (6) árgjald (bls. 6 og 22): tillögur um 3.000, 3.500, 4.000, 4.500 og 5.000 kr. dregnar til baka nema 3.000 kr. (óbreytt), samþykkt; (7) önnur mál (bls. 22) og fundarslit kl. 16:50.
+
+V-490 (2009-c27-03): Bæði árgangsnúmerin byggja á ólíkum talningarkerfum (sbr. V-461 og V-471): 27. árgangur (á ira.is) er samfelld talning útgefinna árganga frá endurræsingu CQ TF 1979 (1. árg. 1979 ... 27. árg. 2009, að frátöldum hléárum 1981–1982, 1984 og 1987), en 45. árgangur á forsíðum 2009 var ný almanaksárstalning frá upphafsári CQ TF 1964 (2009 − 1964 = 45) sem tekin var upp í 1. tbl. 2009 og hélst á forsíðum 2009–2019 (45.–51. árg.).
+
+V-492 (2009-c27-03, bls. 2): Jón Ingvar Óskarsson er rétt fullt nafn TF1JI (staðfest á forsíðu og í aðalfundargerð sama blaðs, í félagatölum og stjórnarlistum CQ TF 1983–2026, og lagfært í „Jón Ingvar Óskarsson“ í næstu blöðum, 2009-c27-04 bls. 2 og 2010-c28-01 bls. 2). „Ingvar Óskarsson“ á bls. 2 sleppir einfaldlega fyrra eiginnafninu.
+
+V-493 (2009-c27-03, bls. 14): Sjónræn skoðun á PDF bls. 14 staðfestir að „Collins tæki safngripir frá Þorsteini Gíslas“ er skorið af dálkabreidd og á við Þorstein Gíslason (TF6GI, sbr. 1998-c16-01 bls. 14 og V-161). Einnig sést nákvæm röðun athugasemda og verðmæta í töflunni (Eignalisti ÍRA 31.3.2009):
+
+• Athugasemdir (3. dálkur): Yaesu FT101ZD MKIII TX/RX, Hljóðnemi f. Yaesu FT101ZD og VFO FV101 f. Yaesu FT101ZD = „selt HP 28/4/04“; Kenwood TS520 TX/RX, VFO External f. TS520, Hátalari f. TS520 og Handhljóðnemi f TS520 = „ónýtt“; Kenwood TS820 og Handhljóðnemi f. TS820 = „seldur“; ICOM IC-22A TX/RX TF3NOS og Hljóðnemi f. ICOM IC-22A = „Glötuð“; Tölva 486 (TF3NOS), Tölva Tulip 286, Tölva frá TF3LA og Tölva 286 var notuð f. QTC send. = „ónýtt“; Balun 1:12 = „hjá TF3DX“; Force 12 C-3 stefnuvirkt loftnet = „ónýtt 2007“; 3elem. 3ja banda stefnuv. loftnet = „hjá TF3GB ?“; 19" tækjaskápur gjöf frá TF3WST = „seldur“; Heil headset f. FT1000MP (20.04.2002) = „glataðist í pósti þegar þau voru send til viðgerðar í USA“; Keppnis-hugbúnaður RCKLog/RCKRtty = „ekki endurnýjuð áskrift“; Vertical HF loftnet (gjöf frá N6HR) = „ónýtt“.
+• Verðmæti (4. dálkur, kr.): Slimmar loftnet 3stk, keypt af Radíóskátu[m] (29-júl-2002) 17000; Spennugjafi 23A (20-feb-2003) 16800; Móttökumagnari við TF3RPA (7-mar-2003) 9767; Tölva 1700 Mhz Gigabyte (20-mar-2003) 40808; Skjár 15" flatur (20-mar-2003) 24000; TX/RX Kenwood TS2000 m. Heil mic. (24-júl-2003) 173794; Coax RG8 (30.07.2003) 14940; Coax RG58 (19.08.2003) 3810; Filterar f. FT1000MP (17.12.2003) 6066; Skjár 17" (6-jan-2004) 4000; Lóðstöð (25-mar-2004) 2623; Filter TF3RPA (1-apr-2004) 0; Hustler 6BTV Vertikal loftnet (19-apr-2004) 0; Filterar í FT1000MP 2.0 Khz SSB (11-nóv-2004) 0; Heil headset f. FT1000MP (13-des-2004) 0; Comet GP9 loftnet f. Endurv. Pétur (18-apr-2005) 25777; M2 loftnet f. 2m/70cm (29-ágú-2005) 54840; Formagnara f. M2 loftnet (3-okt-2005) 62851; Roofing filter f. FT1000MP (30-des-2005) 14100; Spennugjafi f. TF3RPC (27-mar-2006) 18995.
+
+V-494 (2009-c27-03, bls. 15): Georg Magnússon, TF2LL, hlaut verðlaunin (þ.e. „veitti TF2LL verðlaun“, aðeins öfug orðaröð). TF2LL var sigurvegari TF-útileikanna 2008 með 1.267.200 stig (sbr. úrslitatöflu í 2009-c27-01 bls. 14 / V-464 og myndatexta í 2009-c27-04 bls. 11: „sigurvegari útileikanna 2008, Georg Magnússon, TF2LL“).
+
+V-495 (2009-c27-03, bls. 17): Guðmundur Sigurðsson, TF3GS, var að taka við umsjón endurvarpamála af fráfarandi umsjónarmanni Þór Þórissyni, TF3GW (sem stendur því í sviga og aðstoðaði áfram). Þetta staðfestist í 2008-c26-02 bls. 7 og 2008-c26-04 bls. 7 („TF3GS mun taka við endurvarpamálum af TF3GW ásamt Sigga Harðar [TF3WS] og fleirum“), en TF3GW aðstoðaði áfram við TF3RPA í júlí 2009 (2009-c27-04 bls. 49) og TF3RPC í janúar 2010 (2010-c28-02 bls. 4). Í embættismannatöflu 1. júní 2010 (2010-c28-03 bls. 4) eru Guðmundur Sigurðsson (TF3GS) og Sigurður Harðarson (TF3WS) skráðir umsjónarmenn endurvarpa.
+
+V-498 (2009-c27-03, bls. 22): Óuppfærð eldri orðmynd í 8. lið. Í reglum TF-útileikanna 1983–1998 stóð „40/20/15/10 metrar“ í öllum þremur liðunum (1., 4. og 8. lið; sbr. t.d. 1985-c4-03, 1991-c9-01, 1997-c15-03 og 1998-c16-03). Þegar WARC-böndunum (30/17/12 m) var bætt inn frá og með 1999-c17-03 (bls. 7–8) voru 1. og síðar 4. liður uppfærðir í „40/30/20/17/15/12/10 metrar“, en 8. liður („Lokaárangur“) gleymdist og hélst óbreyttur sem „40/20/15/10“ áfram í gegnum 2010–2012 (sbr. 2010-c28-03 bls. 15–16 og 2012-c30-03 bls. 30–32).
+
+V-499 (2009-c27-03, bls. 24): Lögin á bls. 24–26 eru prentuð í eldri mynd (FYRIR breytingarnar 23. maí 2009), þrátt fyrir fyrirsögnina. Beinn samanburður við aðalfundargerð á bls. 8 staðfestir að hvorug samþykkta breytingin er inni í textanum: í 9. gr. (bls. 24) vantar viðbótarsetninguna „Starfsáætlun nýrrar stjórnar skal birt á vettvangi félagsins sem fyrst eftir aðalfund“, og í 15. gr. (bls. 25) stendur enn eldri textinn („Félagsfundur getur ályktað um mál en ákvörðun er á valdi stjórnar eða aðalfundar“) í stað samþykkta textans („...og skal ákvörðun hans vera leiðbeinandi fyrir stjórn en lögð fyrir aðalfund til staðfestingar“). (Sami óuppfærði texti endurtók sig reyndar einnig í 2010-c28-03 bls. 13–14.)
+
+V-500 (2009-c27-03, bls. 27): Já, fullt nafn TF3ZA er Jón Ágúst Erlingsson (staðfest m.a. í félagatali 2006-c24-02 bls. 8, í 2010-c28-01 bls. 51, í 2025-c39-02 bls. 41 og á ira.is).
+
+V-501 (2009-c27-04, bls. 1): Ekki prentvilla heldur önnur talning — sama skýring og við V-461, V-471 og V-490 (27. árg. á ira.is telur útgefna árganga frá endurræsingu 1979; 45. árg. á forsíðum 2009 telur almanaksár frá upphafsári 1964, tekið upp í 1. tbl. 2009).
+
+V-502 (2009-c27-04, bls. 10): Hvort tveggja er rétt — Ársæll Óskarsson hafði bæði kallmerkið TF3AO (í Reykjavík) og TF2AO (í Borgarfirði / Skorradal, kallsvæði 2). Stjórn ÍRA mælti með umsókn hans um TF2AO þegar í 2001-c19-01 bls. 4 („þegar hann dvelur á landareign fjölskyldu sinnar í Borgarfirði“), og hann starfrækti TF2AO reglulega í TF-útileikunum (sbr. 2008-c26-01 bls. 22, 2009-c27-04 bls. 11 [Kallsv. 2], 2013-c31-03 bls. 7 „Ársæll Óskarsson, TF3AO, sem starfrækti TF2AO“ og 2023-c37-04 bls. 34 „TF2AO (Skorradal)“).
+
+V-503 (2009-c27-04, bls. 14): LA1BP er rétt kallmerki (Lennart Berger, LA1BP, varaformaður og síðar formaður NRRL; staðfest í texta á bls. 14, tvívegis á bls. 52, í 2010-c28-01 bls. 8, 2010-c28-02 bls. 21, 2011-c29-03 bls. 20 og á ira.is). „LA1PB“ í upptalningu á myndinni á bls. 14 er víxlprentvilla (BP → PB).
+
+V-504 (2009-c27-04, bls. 26): Guðjón Einarsson, TF3AC, var skipaður fyrsti viðurkenningaforstjóri / Award Manager ÍRA árið 1980 (1980-c2-06 bls. 10: „‚Diplóm Manarer‘ (Viðurkenninga forstjóri): TF3AC; nýtt embætti“). Hann gegndi embættinu a.m.k. samfellt 1980–1989 (staðfest 1981-d16-02 bls. 14, 1983-d18-01 bls. 2, 1988-c6-01 bls. 6 og 1989-c7-01 bls. 3) uns Brynjólfur Jónsson, TF5BW, tók við 1994 (sbr. V-505).
+
+V-505 (2009-c27-04, bls. 26): Árið 1994 er rétt (ekki 1984/1985). Samtímaheimildir staðfesta að Guðjón Einarsson (TF3AC) var enn viðurkenningastjóri (Awards Manager) árin 1988 og 1989 (1988-c6-01 bls. 6 og 1989-c7-01 bls. 3), og Brynjólfur Jónsson (TF5BW) birtist fyrst sem „heiðursskjalastjóri félagsins“ í CQ TF 1994-c12-02 (bls. 3 og 7–11, með gjaldskrá miðað við apríl 1994), sem fellur nákvæmlega saman við QST-úrklippuna frá júlí 1994 á bls. 28 („I've been appointed awards manager for the Icelandic Radio Amateurs (IRA)“). „1984 eða 1985, ef ég man rétt“ á bls. 26 er 10 ára misminni (ruglað saman við árið 1984 þegar hann hóf að safna viðurkenningaskjölum).
+
+V-506 (2009-c27-04, bls. 28): Já, TF5BW var eldra kallmerki Brynjólfs Jónssonar. Hann hafði fyrst nýliðakallmerkið TF5BWN (1978-d14-01 bls. 4), síðan almenna kallmerkið TF5BW (a.m.k. 1985–2008) og fékk einsstafskallmerkið TF5B árið 2008 (sbr. umsókn í 2008-c26-03 bls. 32, fyrstu notkun TF5B í 2008-c26-04 bls. 3 og 2010-c28-02 bls. 33 „Brynjólfur Jónsson, TF5BWN (nú TF5B)“).
+
+V-507 (2009-c27-04, bls. 46): Bæði staðfest: „Gulli“ Jónsson, TF8GX, er Guðlaugur K. Jónsson, TF8GX; og „Billi“ (nefndur við hlið „Yngva“, þ.e. Yngva Harðarsonar sem skipti úr TF3YH í TF3Y) er Brynjólfur Jónsson, sem skipti úr TF5BW í nýja einsstafskallmerkið TF5B (birtist í DXCC-töflunni beint fyrir neðan á bls. 46 sem TF5B með 233 einingar; sbr. V-506).
+
+V-508 (2009-c27-04, bls. 49): Bæði leiðrétt rétt — augljósar prentvillur á bls. 49 („kallverkið TF4X“ → kallmerkið TF4X; „fráfarandi ritstjórna, TF3GL“ → fráfarandi ritstjóra, TF3GL).
+
+V-509 (2009-c27-04, bls. 52): LA1BP er rétt (Lennart Berger, LA1BP); „LA1PB“ á bls. 14 er víxlprentvilla (sbr. V-503).
+
+V-510 (2009-c27-04, bls. 52): Já, staðfest sjónrænt á PDF bls. 52: aðeins tveir menn standa á myndinni (Jónas Bjarnason, TF2JB til vinstri og Haraldur Þórðarson, TF3HP til hægri) og tveir sitja (Guðmundur Sveinsson, TF3SG og Lennart Berger, LA1BP). Orðið „og“ í „Haraldur Þórðarson og TF3HP, fyrrv. formaður ÍRA“ er augljós prentvilla — átt er við einn mann, Harald Þórðarson, TF3HP.
+
+V-511 (2010-c28-01, bls. 1): Sama skýring og við V-461, V-490 og V-501: 28. árgangur (á ira.is) telur útgefna árganga frá endurræsingu CQ TF 1979 (27. árg. 2009 → 28. árg. 2010), en 46. árgangur á forsíðum 2010 heldur áfram almanaksárstalningu frá upphafsári 1964 (2010 − 1964 = 46).
+
+V-512 (2010-c28-01, bls. 5): Já, „Skólastjóri námskeiða“ telst opinbert embætti á vegum ÍRA — staðfest í opinberri embættismannatöflu stjórnar 1. júní 2010 í 2010-c28-03 bls. 4 („AÐRIR EMBÆTTISMENN: Skólastjóri námskeiða | Hrafnkell Eiríksson, TF3HR | 249“; sbr. einnig stjórnarfundargerð í 2011-c29-03 bls. 43 þar sem Kjartan H. Bjarnason TF3BJ tók við af TF3HR sem „Umsjónarmaður námskeiða til amatörprófs“).
+
+V-513 (2010-c28-01, bls. 6): Hjálmarsson er rétt — fullt nafn hans er Gunnar Svanur Hjálmarsson (síðar TF3FIN og TF3AB; staðfest í félagatali á ira.is, í 2009-c27-04 bls. 30, 2010-c28-02 bls. 4, 2011-c29-01 bls. 6, 2011-c29-02 bls. 5, 2012-c30-02 bls. 26 og samfellt í CQ TF 2019–2026). „G. Svanur Hilmarsson“ á bls. 36 er prentvilla.
+
+V-514 (2010-c28-01, bls. 8): Rétt nafnaröð er Lennart Berger (eiginnafn Lennart, ættarnafn Berger; sbr. 2009-c27-04 bls. 14 „Lennart, LA1BP“, bls. 52 „Lennart Berger, LA1BP“, 2011-c29-03 bls. 20 „Lennart Berger, LA1BP“ og NRRL/ira.is). „Berger Lennart“ á bls. 8 (og 2010-c28-02 bls. 21) er öfug nafnaröð.
+
+V-515 (2010-c28-01, bls. 15): Leiðrétting þörf í skrá! OH4NRC (í skýringu við töflu 2) er rétt kallmerki — Erkki J. Korhonen, OH4NRC, starfrækti TF3WW í CQ WW CW 1988 (staðfest í opinberum úrslitum CQ WW 1988 á cqww.com og einnig sérstaklega í CQ TF 32. árg. 2. tbl. 2018, bls. 31–33: „Erkki J. Korhonen, OH4NRC ... Hann keppti þá sem TF3WW“). „OH8NRC“ í meginmáli á bls. 15 er prentvilla (4 → 8) og ætti að breyta skráningunni úr OH8NRC í OH4NRC.
+
+V-516: Eðlileg skipti á aðalfundi 23. maí 2009 — Hrafnkell Eiríksson (TF3HR) var formaður 2008–2009 og gaf ekki kost á sér til endurkjörs, og Jónas Bjarnason (þá með kallmerkið TF2JB, áður TF3JB) var kjörinn formaður 2009–2010 (2009-c27-03 bls. 1, 2, 15–16).
+
+V-517: Eðlileg skipti á aðalfundi 23. maí 2009 (og verkaskiptingu stjórnar 2. júní 2009) — Ársæll Óskarsson (TF3AO) var gjaldkeri 2008–2009 og gaf ekki kost á sér til endurkjörs, og Erling Guðnason (TF3EE) tók við sem gjaldkeri 2009–2010 (2009-c27-03 bls. 2, 15–17).
+
+V-518: Ekki prentvilla — sama kona (Claudia Fava) bar mörg kallmerki í ólíkum löndum: bandaríska kallmerkið K2LEO, hollenska kallmerkið PA3LEO og ítalska kallmerkið IZ1GLO (staðfest í 2009-c27-04 bls. 14 og 20: „Claudia Fava – K2LEO/IZ1GLO, sem reyndar hefur notað ýmis önnur kallmerki“ og „Claudiu, K2LEO/IZ1GLO/PA3LEO“, svo og á ik1pmr.com).
+
+V-519: Prentvilla í myndatexta 2009-c27-04 bls. 30 („Páll B. Jónsson, TF8PB; Dagur Bragason, TF3PB“ — áhrif frá TF8PB rétt á undan, D → P). Rétt kallmerki Dags Bragasonar hefur alla tíð verið TF3DB (staðfest í félagatali 2007-c25-02 bls. 14, 2008-c26-01 bls. 22, 2009-c27-01 bls. 16 og 18, 2009-c27-02 bls. 7, 2010-c28-02 bls. 30 og á ira.is).
+
+V-520 (2010-c28-01, bls. 36): Já, „TF3BG“ (bæði á bls. 6 og 36) er víxlprentvilla (GB → BG) fyrir TF3GB — rétt skráð sem Bjarni Sverrisson, TF3GB. Bjarni Sverrisson (leyfisbréf nr. 180, d. sept. 2020) bar kallmerkið TF3GB samfellt frá 1993 til dauðadags (396 dæmi í CQ TF 1993–2026 og staðfest í minningargrein á ira.is); kallmerkið TF3BG tilheyrði fyrrum Bjarna Gíslasyni (1923–1981, formaður ÍRA 1962, sbr. 2021-c35-03 bls. 29). (Ath.: eldri aukaathugasemd í svari V-259 um að Bjarni Sverrisson hafi skipt yfir í TF3BG 2009–2010 var því byggð á endurteknum prentvillum í CQ TF 2010–2012.)
+
+V-521 (2010-c28-01, bls. 42): Floyd Gerald er rétt (Richard Floyd Gerald, N5FG, 1944–2017, viðurkenningarstjóri CQ WAZ 2004–2014; rétt prentað á bls. 39 og staðfest af ARRL/CQ). „Playd Gerald“ á bls. 42 er prentvilla.
+
+V-522 (2010-c28-01, bls. 48): Já, rétt skráð sem Jón Ingvar Óskarsson, TF1JI. Í stjórn 2009–2010 voru varamenn TF1JI og TF3BJ (2009-c27-03 bls. 2, 2010-c28-01 bls. 2), og TF1JI er rétt skráður í næstu fundargerð (nr. 05/2009) á bls. 49; „TF3JI“ er prentvilla (1 → 3, sbr. V-544).
+
+V-523 (2010-c28-01, bls. 48): Já, átt er við formanninn Jónas Bjarnason, TF2JB (áður TF3JB). Einungis fjórir sátu fund nr. 04/2009 (TF2JB, TF3SG, TF3SNN og TF3BJ) og eldra kallmerki Jónasar (TF3JB) slæddist inn af vana (sbr. V-478 og V-537).
+
+V-524 (2010-c28-01, bls. 49): Leiðrétting staðfest (TGF3SG → TF3SG): augljós prentvilla fyrir varaformanninn Guðmund Sveinsson, TF3SG, sem ritaði fundargerðina í forföllum ritara (TF3GL).
+
+V-525 (2010-c28-01, bls. 49): Dagsetningin 29. október 2009 (sem var fimmtudagur) er rétt, en „sunnudaginn“ er rangt afritað úr haus næsta fundar á undan (nr. 04/2009, „Haldinn sunnudaginn 27. september 2009“). Þetta staðfestist fjórþætt í fundargerðunum sjálfum: (1) í lið 4 miðast sjóðsstaða og greidd árgjöld við „pr. 29/10 2009“ og „m.v. 29. október“; (2) í lið 5 kom endanleg útgáfa 4. tbl. 2009 út 27. október (svo fundurinn gat ekki verið sunnudaginn 25. október); (3) í lið 7 hófst morsnámskeið að nýju „29. október“ (fimmtudag); og (4) á næsta fundi (nr. 06/2009, liður 2, sama síða) er samþykkt fundargerð „fundar nr. 5/2009 (frá 29. október)“. (Fundartíminn kl. 18:00 fellur einnig að fimmtudagsfundi eins og 26. nóv., ólíkt sunnudagsfundi kl. 11:00.)
+
+V-526 (2010-c28-01, bls. 52): Staðfest — 1. tbl. 2010 kom út í febrúar 2010. Í stjórnarfundargerð 8. janúar 2010 (2010-c28-02 bls. 45, liður 12) skýrði formaður frá því að 1. tbl. myndi seinka um mánuð fram í miðjan febrúar vegna amatörprófsins 23. janúar, og í „Frá formanni“ í 2010-c28-02 bls. 8 stendur orðrétt: „Janúarhefti CQ TF (1. tbl. 2010) kom út 16. febrúar í forútgáfu“.
+
+V-527 (2010-c28-02, bls. 1): Sama skýring og við V-461 og V-511: 28. árgangur (á ira.is) telur útgefna árganga frá endurræsingu 1979, en 46. árgangur á forsíðum 2010 er almanaksárstalning frá upphafsári 1964 (2010 − 1964 = 46).
+
+V-528 (2010-c28-02, bls. 6): Já, rétt tengt — um er að ræða Þorvald Stefánsson, TF4M, í Otradal. Þetta er staðfest orðrétt í næsta blaði á undan (2010-c28-01 bls. 18, í umfjöllun um TF4X í Otradal): „Þorvaldur tók upp alla keppnina á Perseus SDR viðtæki og býður hann upptökuna til afritunar...“ (um sömu 120 GB upptöku af CQ WW 160 m CW 29.–31. janúar 2010).
+
+V-529 (2010-c28-02, bls. 19): VX9MRC var stöðin sem Finbar O'Connor (EI0CF) hafði samband við yfir Atlantshafið á 500 kHz í október 2009 (fyrsta tvíhliða 500 kHz CW-sambandið milli Írlands og Kanada, staðfest af IRTS/ARRL/500kc.com), og hún var starfrækt af Joe Craig, VO1NA, fyrir Marconi Radio Club of Newfoundland (VO1MRC) eins og rétt stendur á bls. 20. „(VE1ZZ)“ í sviga á bls. 19 er ruglingur á nöfnum/kallmerkjum stjórnenda (Jack Leahy, VE1ZZ, starfrækti VX9ZZZ/VX9PSO í Nova Scotia, rétt rakið á bls. 20).
+
+V-530 (2010-c28-02, bls. 21): Rétt nafn LA1BP er Lennart Berger (varaformaður og síðar formaður NRRL; staðfest í 2009-c27-04 bls. 14 og 52, 2011-c29-03 bls. 20 og NRRL/ira.is). „Berger Lennart“ á bls. 21 og 2010-c28-01 bls. 8 er öfug nafnaröð (sbr. V-514).
+
+V-531 (2010-c28-02, bls. 22): Leiðrétting staðfest (BB3WSX → GB3WSX): GB3WSX er breskur 70 MHz radíóviti á 70,007 MHz við Yeovil í Somerset (15 W; GB3 er breskt vitaforskeyti, „BB3WSX“ á bls. 26 er prentvilla G → B).
+
+V-532 (2010-c28-02, bls. 33): Leiðrétting þörf í skrá! Réttur ritháttur er Mathías Hagvaag (með einu t-i og h; TF3-035, síðar TF3MH), eins og stendur á bls. 33 — ekki „Matthías Hagvaag“ (prentvilla á bls. 6). Staðfest 359 sinnum í CQ TF 1979–2026, í 306 færslum á ira.is og í kallmerkjaskrá fyrir TF3MH (sbr. V-277, V-286, V-306 og V-330).
+
+V-533 (2010-c28-02, bls. 37): Leiðrétting staðfest (TFBWN → TF5BWN): Brynjólfur „Billi“ Jónsson bar nýliðakallmerkið TF5BWN í Flateyjarleiðangrinum TF4F 1977 (staðfest á bls. 33 í sömu grein og í 1978-d14-01 bls. 4–5 og 23; tölustafurinn 5 féll niður).
+
+V-534 (2010-c28-02, bls. 45): Já, átt er við sama fund (föstudaginn 8. janúar 2010). Stjórnin númeraði fundi samfellt á starfsárinu 2009–2010 (01/2009–06/2009 árið 2009, síðan 07/2009 þann 8. jan. 2010 og 08/2009 þann 16. feb. 2010), en skipti svo yfir í ártalið 2010 í haus fundar nr. 9/2010 (30. mars 2010) og 10/2010 (8. maí 2010) í 2010-c28-03 bls. 21 (þar sem fundur 08/2009 er jafnframt kallaður „nr. 8/2010 (frá 16. febrúar 2010)“).
+
+V-535 (2010-c28-02, bls. 45): Báðar eru staðfestar prentvillur: (1) „3.2.1010“ (fundur 08/2009 þann 16.2.2010, liður 5.4) á að vera 3.2.2010 (kemur beint á eftir erindum dagsettum 13.1.2010, 10.2.2010 og 31.1.2010); (2) „8.1.2009“ (fundur 07/2009 þann 8.1.2010, liður 13) er áramótaprentvilla fyrir 8.1.2010 (sama dag og fundurinn fór fram; Jónas Bjarnason TF2JB tók ekki við formennsku fyrr en 23. maí 2009 svo erindi formanns til DL9DAN gat ekki verið frá 8.1.2009).
+
+V-536 (2010-c28-03, bls. 1): Sama skýring og við V-461, V-511 og V-527: 28. árgangur (á ira.is) telur útgefna árganga frá endurræsingu 1979, en 46. árgangur á forsíðum 2010 er almanaksárstalning frá upphafsári 1964 (2010 − 1964 = 46).
+
+V-537 (2010-c28-03, bls. 4): Eldra kallmerki sem slæddist inn af vana (sbr. V-478 og V-523). Jónas Bjarnason (leyfisbréf nr. 80) bar áður TF3JB í Reykjavík, notaði TF2JB árin 2007–2012 meðan hann bjó á Hvanneyri (kallsvæði 2, sbr. 2010-c28-02 bls. 33 „TF3JB (nú TF2JB)“) og tók aftur upp TF3JB síðla árs 2012. Virkt kallmerki hans í júlí 2010 var TF2JB.
+
+V-539 (2010-c28-03, bls. 9): Leiðrétting þörf í embættaskrá! Eggert Steinsen, TF3AS, var kjörinn heiðursfélagi ÍRA í janúar 2005 (einróma stjórnarsamþykkt í janúar 2005 og formlega sæmdur gullmerki félagsins vorið 2005; staðfest í 2005-c23-01 bls. 4 og 7, 2005-c23-02 bls. 3 og 2005-c23-03 bls. 4), ekki árið 2009. Hann lést í janúar 2010 (2010-c28-01 bls. 1).
+
+V-540 (2010-c28-03, bls. 9): Leiðrétting staðfest (TFTF3VS → TF3VS): augljós tvítekning forskeytis fyrir Vilhjálm Í. Sigurjónsson, TF3VS.
+
+V-541 (2010-c28-03, bls. 21): Leiðrétting staðfest (TF3STF3SNN → TF3SNN): augljós prentvilla fyrir meðstjórnandann Svein Braga Sveinsson, TF3SNN (rétt ritað TF3SNN annars staðar í sömu fundargerð).
+
+V-542 (2010-c28-03, bls. 21): Já, „HRH“ er Hörður R. Harðarson hjá Póst- og fjarskiptastofnun (PFS/P&F). Staðfest beint í 2010-c28-02 bls. 22 (þar sem netfang hans hjá PFS er gefið upp sem hrh@pfs.is), í stjórnarfundargerð nr. 07/2009 á bls. 45 sama blaðs („óformlegum fundi sem hann átti með Herði R. Harðarsyni hjá Póst- og fjarskiptastofnun“) og í 2010-c28-03 bls. 23 („Hörður R. Harðarson hjá P&F“).
+
+V-543 (2010-c28-03, bls. 21): Já, „TF3RPB“ er eldra kallmerki/misritun fyrir TF1RPB („Páll“ í Bláfjöllum, sbr. rétta kallmerkið „TF1RPB“ í sviga í sömu setningu, á bls. 7 sama blaðs, í 2002-c20-01 bls. 15, 2009-c27-01 bls. 51, 2010-c28-04 bls. 8 og 2025-c39-04 bls. 35). Endurvarpinn hét áður TF3RPB þegar hann var í Kópavogi (1996-c14-01 bls. 2) en TF1RPB í Bláfjöllum (kallsvæði 1).
+
+V-544 (2010-c28-03, bls. 22): Leiðrétting staðfest (TF3JI → TF1JI): varamaður í stjórn 2010–2011 var Jón Ingvar Óskarsson, TF1JI (staðfest á bls. 1, 2, 4 og 12 sama blaðs; sama 1 → 3 prentvilla og í V-522).
+
+V-545: Tvöfalt atriði — bæði eðlileg skipti á aðalfundi 22. maí 2010 OG samrunavilla í aliases.json! (1) Erling Guðnason (TF3EE) var gjaldkeri 2009–2010 (varð varaformaður 2010–2011), og Gísli G. Ófeigsson (TF3G, áður TF3US) tók við sem gjaldkeri 2010–2011 (2010-c28-03 bls. 2, 4 og 22). (2) Að Einar Pálsson (TF3EA, látinn 1995) birtist sem gjaldkeri 2010 stafar af villu í aliases.json þar sem „TF3G“ (frá QSL-korti Einars árið 1935, V-479) var tengt við Einar Pálsson og sló því kallmerki Gísla G. Ófeigssonar (TF3G, úthlutað 2009, sbr. V-550) ranglega saman við TF3EA!
+
+V-546: Eðlileg skipti á aðalfundi 22. maí 2010 (og verkaskiptingu stjórnar 1. júní 2010) — Guðmundur Löve (TF3GL) var ritari 2009–2010 og Sæmundur E. Þorsteinsson (TF3UA) tók við sem ritari 2010–2011 (2010-c28-03 bls. 2, 4, 8 og 22).
+
+V-547: Eðlileg skipti á aðalfundi 22. maí 2010 (og verkaskiptingu stjórnar 1. júní 2010) — Guðmundur Sveinsson (TF3SG) var varaformaður 2009–2010 og Erling Guðnason (TF3EE, áður gjaldkeri 2009–2010) tók við sem varaformaður 2010–2011 (2010-c28-03 bls. 2, 4, 8 og 22).
+
+V-548: Ekki prentvilla — sami maður (Benedikt Sveinsson), kallmerkjaskipti: bar tæknileyfiskallmerkið TF3BNT (1993–2009), skipti yfir í TF3CY haustið 2009 (staðfest orðrétt í stjórnarfundargerð 29.10.2009 í 2010-c28-01 bls. 49: „Benedikt Sveinsson, TF3CY (áður TF3BNT)“) og fékk síðar einsstafskallmerkið TF3T (sbr. 2026-c40-03 bls. 26).
+
+V-549: Ekki prentvilla — sami maður (Georg Kulp), leyfisuppfærsla og kallmerkjaskipti: bar nýliðakallmerkið TF3MSN (2006–2009) og fékk TF3GZ eftir að hafa staðist G-próf 23. janúar 2010 (staðfest orðrétt í 2010-c28-02 bls. 4: „Georg Kúlp (áður TF3MSN); nú TF3GZ“). (Ath. að í 1977-d13-01 tilheyrði TF3MSN áður öðrum manni, Guðmundi H. Ágústssyni/Ákasyni.)
+
+V-550: Ekki prentvilla — sami maður (Gísli G. Ófeigsson), úthlutun einsstafskallmerkis: bar TF3US frá 1978 (1978-d14-01 bls. 4) til 2009 þegar hann fékk einsstafskallmerkið TF3G (meðmæli stjórnar í 2009-c27-01 bls. 42; staðfest orðrétt í 2009-c27-04 bls. 46 „Gísli, TF3G (áður TF3US)“ og 2010-c28-02 bls. 33 „Gísli Ófeigsson, TF3US (nú TF3G)“). (Ath. varðandi aliases.json: TF3G má ekki tengja almennt við Einar Pálsson TF3EA heldur einungis við 1935-kortið, sbr. V-545.)
+
+V-551: Staðfest — sami maður (Guðmundur Ingi Hjálmtýsson), leyfisuppfærsla: bar N-kallmerkið TF3IGN (2006–2009) og uppfærði í G-kallmerkið TF3IG eftir að hafa staðist G-próf 23. janúar 2010 (staðfest orðrétt í 2010-c28-02 bls. 4: „Guðmundur I. Hjálmtýsson (áður TF3IGN); nú TF3IG“).
+
+V-552: Ekki prentvilla — sama kona (Sigrún Gísladóttir, leyfisbréf nr. 62, fyrsta konan á Íslandi til að ljúka amatörprófi 1971, d. apríl 2010), kallsvæðisbreyting: bar TF3YL um áratugaskeið og síðar TF1YL (staðfest orðrétt í 2010-c28-03 bls. 9: „Sigrún Gísladóttir, TF1YL (áður TF3YL)“ og í minningargrein á ira.is).
+
+Ósvarað af nýjum atriðum (4), viljandi skilin eftir: V-491, V-496, V-497, V-538.
+Ósvarað af eldri atriðum (26), áfram skilin eftir: V-059, V-074, V-144, V-158, V-166, V-171, V-172, V-176, V-184, V-209, V-213, V-237, V-243, V-249, V-255, V-288, V-325, V-327, V-347, V-384, V-416, V-424, V-427, V-470, V-476, V-485.

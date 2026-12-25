@@ -1,0 +1,149 @@
+{
+  "issue": "1985-c4-02",
+  "pages": [1, 8],
+  "issue_meta": {
+    "date_text": "2. tbl. 1985, feb.–apríl",
+    "month": null,
+    "editors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB"}],
+    "note": "4. árgangur CQ TF fréttabréfs; tölublaðið nær yfir febrúar–apríl 1985. Forsíðumynd er teikning með yfirskriftinni „Amatörradíóþjónustan – Heillandi heimur“. Blaðið fjallar að mestu um aðalfund ÍRA 9. febrúar 1985."
+  },
+  "officials": [
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður CQ TF fréttabréfs", "year": 1985, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX", "role": "prófnefnd", "role_text": "formaður prófnefndar", "year": 1985, "year_end": null, "source": "aðalfundur", "page": 4},
+    {"name": "Mathías Hagvaag", "callsign": null, "role": "QSL-stjóri", "role_text": "rekur QSL-þjónustuna", "year": 1985, "year_end": null, "source": "aðalfundur", "page": 4}
+  ],
+  "review": [
+    {
+      "page": 4,
+      "kind": "óvíst",
+      "text": "Skýrsla formanns á aðalfundi er birt, en formaðurinn er hvergi nafngreindur í blaðinu. Hver var formaður ÍRA 1985?"
+    },
+    {
+      "page": null,
+      "kind": "óvíst",
+      "text": "Ritstjórnargreinin er óundirrituð (líklega eftir TF3KB, ritstjórann); höfundur ekki skráður."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Amatörradíóþjónustan",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Bæklingur IARU „A Case for Amateur Radio“ hefur verið þýddur á íslensku undir nafninu Amatörradíóþjónustan. Lögð er áhersla á menntunargildi amatörradíós sem þjóðarauðlindar og vitnað í fréttatilkynningu ÍRA á alþjóðadegi radíóamatöra 13. apríl 1985; stefna félagsins eigi að vera í takt við þessi viðhorf.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["IARU", "menntun", "kynning", "alþjóðadagur radíóamatöra"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 2,
+      "printed_page_start": 1,
+      "confidence": "medium",
+      "notes": "Óundirritað; líklega eftir ritstjórann (TF3KB), en það er ekki tekið fram."
+    },
+    {
+      "title": "Hljóðnað merki: Ívar Þór Þórarinsson, TF3BV",
+      "title_inferred": false,
+      "type": "minning",
+      "summary": "Minningarorð um Ívar Þór Þórarinsson, TF3BV (f. 28. nóv. 1916, d. 10. feb. 1985), fiðluleikara, hljóðfærasmið og dagskrárgerðarmann hjá Ríkisútvarpinu og snjallan skákmann. Hann gekk í ÍRA um 1967, var um skeið QSL-forstjóri og endurskoðandi félagsins og var hrókur alls fagnaðar á 3710 kHz.",
+      "authors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "höfundur"}],
+      "mentioned": [{"name": "Ívar Þór Þórarinsson", "callsign": "TF3BV"}, {"name": "Þórarinn Guðmundsson", "callsign": null}, {"name": "Oscar Peterson", "callsign": null}, {"name": "Storm P.", "callsign": null}],
+      "callsigns": ["TF3KB", "TF3BV"],
+      "tags": ["minning", "andlát", "tónlist", "3710 kHz"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 4,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Undirritað TF3KB. Ívar var QSL-forstjóri og endurskoðandi „um skeið“, án ártala."
+    },
+    {
+      "title": "Frá aðalfundi ÍRA 1985",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Úr skýrslu formanns á aðalfundi 9. febrúar 1985 á Hótel Esju: 180 á félagaskrá, 14 nýir félagar, leyfismál, nýliðaleyfi, félagsheimili og húsnæðismál (tillaga um fimm manna nefnd), fréttabréfið, skortur á sjálfboðaliðum, JOTA á Akureyri, ný stjórnarskrá IARU, NRAU-fundur í Stokkhólmi og IARU-ráðstefnan í Cefalú þar sem 17. júní var gerður að alþjóðlegum QRP-degi.",
+      "authors": [],
+      "mentioned": [{"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX"}, {"name": "Mathías Hagvaag", "callsign": null}, {"name": null, "callsign": "TF3KX"}, {"name": null, "callsign": "TF3UA"}, {"name": null, "callsign": "TF8KD"}, {"name": "Brynjólfur Jónsson", "callsign": "TF5BW"}, {"name": "Þór Þórisson", "callsign": "TF5GW"}, {"name": null, "callsign": "OY7ML"}, {"name": null, "callsign": "OY2H"}, {"name": "Lou Nadort", "callsign": "PA0LOU"}],
+      "callsigns": ["TF3DX", "TF3-035", "TF3KX", "TF3UA", "TF8KD", "TF5BW", "TF5GW", "OY7ML", "OY2H", "PA0LOU"],
+      "tags": ["aðalfundur", "félagsaðstaða", "húsnæðismál", "IARU", "NRAU", "QRP"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 7,
+      "printed_page_start": 4,
+      "confidence": "medium",
+      "notes": "Skýrsla formanns; formaðurinn er ekki nafngreindur í blaðinu. Útileikarnir, EME-viðtaka og útvarpslagafrumvarpið eru sér færslur. Matthías Hagvaag er nefndur með hlustendanúmerið TF3-035."
+    },
+    {
+      "title": "Sjöttu TF-útileikarnir",
+      "title_inferred": true,
+      "type": "keppnir",
+      "summary": "Sjöttu TF-útileikarnir fóru fram um verslunarmannahelgina 1984; ÍRA fékk undanþágu fyrir nýliða til að starfrækja stöðvar á tímabundnum stað. Sigurvegari í flokki HF-stöðva var Brynjólfur Jónsson, TF5BW (406.560 punktar), og í flokki nýliða Þorvaldur Stefánsson, TF1PSN (61.600 punktar).",
+      "authors": [],
+      "mentioned": [{"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX"}, {"name": null, "callsign": "TF3XUU"}, {"name": "Þorvaldur Stefánsson", "callsign": "TF1PSN"}, {"name": "Brynjólfur Jónsson", "callsign": "TF5BW"}, {"name": null, "callsign": "TF3KM"}, {"name": null, "callsign": "TF3FG"}, {"name": null, "callsign": "TF3OF"}, {"name": "Bjarki Brynjarsson", "callsign": "TF3TTN"}, {"name": "Kristján Benediktsson", "callsign": "TF3KB"}, {"name": "Þór Þórisson", "callsign": "TF5GW"}, {"name": null, "callsign": "TF5EP"}, {"name": null, "callsign": "TF3OM"}, {"name": null, "callsign": "TF3GG"}],
+      "callsigns": ["TF3DX", "TF3XUU", "TF1PSN", "TF5BW", "TF3KM", "TF3FG", "TF3OF", "TF3TTN", "TF3KB", "TF5GW", "TF5EP", "TF3OM", "TF3GG"],
+      "tags": ["útileikar", "keppni", "úrslit", "nýliðar"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Hluti af skýrslu formanns á aðalfundi. „TF30F“ lesið sem TF3OF."
+    },
+    {
+      "title": "Fyrsta EME-viðtaka og sambönd um OSCAR 10",
+      "title_inferred": true,
+      "type": "dx",
+      "summary": "Yngvi Harðarson, TF3YH, heyrði fyrstur Íslendinga merki endurkastað frá tunglinu, frá kanadískri stöð; óstaðfest er að hann hafi heyrst í Kaliforníu. TF3T náði samböndum um gervitunglið OSCAR 10.",
+      "authors": [],
+      "mentioned": [{"name": "Yngvi Harðarson", "callsign": "TF3YH"}, {"name": null, "callsign": "TF3T"}],
+      "callsigns": ["TF3YH", "TF3T"],
+      "tags": ["EME", "gervitungl", "OSCAR 10"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Hluti af skýrslu formanns á aðalfundi."
+    },
+    {
+      "title": "Útvarpslagafrumvarpið",
+      "title_inferred": true,
+      "type": "reglur",
+      "summary": "TF3DX og TF3KB voru kallaðir sem verkfræðingar á fund menntamálanefndar neðri deildar um útvarpslagafrumvarpið; ÍRA sendi nefndinni athugasemdir um þrjú atriði og þingflokkur Alþýðuflokksins tók nokkurt tillit til sjónarmiða félagsins í breytingartillögum.",
+      "authors": [],
+      "mentioned": [{"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX"}, {"name": "Kristján Benediktsson", "callsign": "TF3KB"}],
+      "callsigns": ["TF3DX", "TF3KB"],
+      "tags": ["útvarpslög", "Alþingi", "reglugerð"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Hluti af skýrslu formanns á aðalfundi."
+    },
+    {
+      "title": "Skýrsla prófnefndar til aðalfundar 1985",
+      "title_inferred": false,
+      "type": "námskeið",
+      "summary": "Nýliðapróf var haldið vorið 1984; sex reyndu og þrír luku. Tölfræði um nýliðaleyfi frá upphafi (51 nýliðaleyfi, um 60% héldu áfram), lesefni til A-prófs tekið saman með Pósti og síma og umsögn um tveggja ára regluna.",
+      "authors": [{"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX", "role": "höfundur"}],
+      "mentioned": [{"name": "Bjarki Brynjarsson", "callsign": "TF3TTN"}, {"name": "Haraldur Helgi Þráinsson", "callsign": null}, {"name": "Þorvaldur Stefánsson", "callsign": "TF1PSN"}],
+      "callsigns": ["TF3DX", "TF3TTN", "TF3TTT", "TF3TRT", "TF1PSN"],
+      "tags": ["próf", "nýliðapróf", "nýliðaleyfi", "prófnefnd", "aðalfundur"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 8,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": "Undirritað „f.h. prófnefndar, TF3DX“. Bjarki Brynjarsson með kallmerkin TF3TTN og TF3TTT; Haraldur Helgi Þráinsson „væntanlegur TF3TRT“."
+    },
+    {
+      "title": "Samþykkt um nýliðamál á aðalfundi ÍRA 1985",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Samþykkt aðalfundar 1985 um tilgang nýliðaleyfis: að auðvelda undirbúning fyrir A- eða T-leyfi, veita byrjendum útrás með litlum sendum undir handarjaðri reyndari amatöra, hvetja til tækjasmíða og ná til unglinga. N-leyfið sé undanþága fremur en lægsta leyfisstig.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["nýliðaleyfi", "aðalfundur", "reglugerð", "leyfi"],
+      "pdf_page_start": 8,
+      "pdf_page_end": 8,
+      "printed_page_start": 8,
+      "confidence": "high",
+      "notes": "Á eftir fylgir stutt tilkynning um að CQ TF vanti umsjónarmenn fastra dálka og þakkir til S. Helgasonar hf."
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+ "issue": "1979-c1-03",
+ "pages": [
+  1,
+  8
+ ],
+ "issue_meta": {
+  "date_text": "3. tbl. 1979, maí",
+  "month": 5,
+  "editors": [
+   {
+    "name": "Kristinn Andersen",
+    "callsign": "TF3KX"
+   }
+  ],
+  "note": "Blaðið heitir „Fréttabréf ÍRA“ í haus. Á forsíðu er teiknimynd af hlustunarstöð TF4-002. Bls. 8 er heilsíðuauglýsing frá Landsbankanum."
+ },
+ "officials": [
+  {"name": "Guðjón", "callsign": "TF3AC", "role": "QSL-stjóri", "role_text": "QSL-manager", "year": 1979, "year_end": null, "source": "grein", "page": 6},
+  {"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður Fréttabréfs Í.R.A.", "year": 1979, "year_end": null, "source": "haus", "page": 7}
+ ],
+ "review": [],
+ "articles": [
+  {
+   "title": "Bréf frá hlustaranum Jóhanni Zoega, TF4-002",
+   "title_inferred": true,
+   "type": "dx",
+   "summary": "Endursögn bréfs frá Jóhanni Zoega, TF4-002, sem starfar við Mjólkárvirkjun. Á rúmu ári hefur hann heyrt um 56 lönd og fengið 20 staðfest með QSL-kortum. Hann notar Yaesu FRG-7 og fleiri viðtæki, Windom-loftnet og lóðréttan tvípól, og óskar eftir stuðningi félagsins við prófundirbúning í dreifbýli.",
+   "authors": [
+    {
+     "name": "Jóhann Zoega",
+     "callsign": null,
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [],
+   "callsigns": [
+    "TF4-002"
+   ],
+   "tags": [
+    "hlustun",
+    "hlustari",
+    "QSL",
+    "Mjólkárvirkjun",
+    "viðtæki",
+    "dreifbýli"
+   ],
+   "pdf_page_start": 1,
+   "pdf_page_end": 2,
+   "printed_page_start": 1,
+   "confidence": "high",
+   "notes": "Teiknimynd af hlustunarstöð TF4-002 fylgir. Bréfið er endursagt í blaðinu; bréfritari skráður höfundur."
+  },
+  {
+   "title": "Umræðukvöld um kallsvæðamálið",
+   "title_inferred": true,
+   "type": "reglur",
+   "summary": "Á umræðukvöldi var rætt um tillögur að nýrri kallsvæðaskiptingu. Engar meiriháttar breytingar voru samþykktar en bent á að 3-svæðið þyrfti að ná yfir framtíðarsvæði Reykjavíkur, rætt um að stytta strandlengju 6-svæðisins og að virkjanir mættu ekki lenda innan „rafmagnslausa“ 0-svæðisins.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "kallsvæði",
+    "kallmerki",
+    "umræðukvöld"
+   ],
+   "pdf_page_start": 2,
+   "pdf_page_end": 2,
+   "printed_page_start": 2,
+   "confidence": "high",
+   "notes": "Á sömu síðu er gamansöm vísa um árgjaldið (ekki skráð sérstaklega)."
+  },
+  {
+   "title": "Amatöraprófin",
+   "title_inferred": true,
+   "type": "námskeið",
+   "summary": "Amatörapróf verða haldin um mánaðamótin maí/júní; endanleg dagsetning var ekki komin og prófin verða auglýst í félagsheimilinu.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "próf",
+    "amatörapróf",
+    "félagsheimili"
+   ],
+   "pdf_page_start": 2,
+   "pdf_page_end": 2,
+   "printed_page_start": 2,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "Til sölu",
+   "title_inferred": false,
+   "type": "tilkynning",
+   "summary": "Smáauglýsingar félaga: m.a. Kenwood TS-820 sendiviðtæki, Ten Tec KR40 sjálfvirkur morslykill, Bearcat 210 skanni, Yaesu FR-50B viðtæki, Heathkit SB 620 tíðnisjá, VHF-viðtæki, spennugjafi, morslykill og coax-skiptari. Einnig gamansöm „óskast keypt“-auglýsing.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": "Jónas Bjarnason",
+     "callsign": "TF3JB"
+    },
+    {
+     "name": "Jón Gústafsson",
+     "callsign": "TF3JGN"
+    },
+    {
+     "name": "Kristinn Andersen",
+     "callsign": "TF3KX"
+    }
+   ],
+   "callsigns": [
+    "TF3JB",
+    "TF3JGN",
+    "TF3KX"
+   ],
+   "tags": [
+    "smáauglýsingar",
+    "sendiviðtæki",
+    "Kenwood",
+    "Yaesu",
+    "morslykill"
+   ],
+   "pdf_page_start": 3,
+   "pdf_page_end": 3,
+   "printed_page_start": 3,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "Pöntunarfélag Í.R.A., PÍRA",
+   "title_inferred": false,
+   "type": "tilkynning",
+   "summary": "PÍRA (box 1058) hefur til sölu Amidon hringkjarna og ferrítperlur, tvöfaldan loftnetsvír (jöklavír) á 70 kr. metrann, kristalla og kristallahöldur og hverfiþétta 2x250 pF.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "pöntunarfélag",
+    "PÍRA",
+    "íhlutir",
+    "Amidon"
+   ],
+   "pdf_page_start": 3,
+   "pdf_page_end": 3,
+   "printed_page_start": 3,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "Sjálfvirkur T/R-skiptari",
+   "title_inferred": true,
+   "type": "tækni",
+   "summary": "Lýsing á sjálfvirkum sendi-/móttökuskiptara sem skiptir loftneti yfir á sendinn um leið og RF-afl berst, með transistorum, dvergrás 741 og rafliða. Teikning úr ARRL-bókinni „Solid State Design“, smíðaleiðbeiningar (vafningar á FT-50-43 kjarna, stillingar R1 og R6) og ábendingar um hvar efnið fæst; hentar nýliðum.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "smíði",
+    "T/R-skiptari",
+    "loftnet",
+    "ARRL",
+    "nýliðar"
+   ],
+   "pdf_page_start": 4,
+   "pdf_page_end": 5,
+   "printed_page_start": 4,
+   "confidence": "high",
+   "notes": "Rásateikning fylgir (úr Solid State Design, birt með leyfi ARRL). Höfundur ekki tilgreindur."
+  },
+  {
+   "title": "Kontestar á næstunni",
+   "title_inferred": false,
+   "type": "keppnir",
+   "summary": "Keppnir á næstunni: ITU-keppnin, tal 12. maí og CW 19. maí (24 klst.), og CQ WPX CW 26.–27. maí (48 klst.).",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "keppni",
+    "ITU",
+    "CQ WPX",
+    "CW",
+    "SSB"
+   ],
+   "pdf_page_start": 5,
+   "pdf_page_end": 5,
+   "printed_page_start": 5,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "Árangur í CQ WPX SSB-keppninni",
+   "title_inferred": true,
+   "type": "keppnir",
+   "summary": "Jónas, TF3JB, og Siggi urðu fyrir tækjabilunum í CQ WPX-keppninni en náðu um 2600 samböndum, nýju íslensku keppnismeti, um 92% á 15 og 10 m. Þeir fengu um 460 forskeyti og um 1,9 milljónir stiga, sem gæti dugað í hóp tíu efstu í Evrópu.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": "Jónas Bjarnason",
+     "callsign": "TF3JB"
+    },
+    {
+     "name": "Siggi",
+     "callsign": null
+    }
+   ],
+   "callsigns": [
+    "TF3JB"
+   ],
+   "tags": [
+    "CQ WPX",
+    "SSB",
+    "keppni",
+    "15 m",
+    "10 m",
+    "met"
+   ],
+   "pdf_page_start": 5,
+   "pdf_page_end": 5,
+   "printed_page_start": 5,
+   "confidence": "high",
+   "notes": "Kallmerki Sigga ekki gefið í þessu blaði (í 2. tbl. kemur fram að þeir kepptu undir TF3CW). Fullt nafn TF3JB úr smáauglýsingum sama blaðs."
+  },
+  {
+   "title": "Heimsókn til TF3ALU í Straumsvík",
+   "title_inferred": true,
+   "type": "tilkynning",
+   "summary": "Amatörar hjá ÍSAL bjóða félögum Í.R.A. að skoða starfsemina kringum klúbbstöðina TF3ALU laugardaginn 11. maí; tími og fyrirkomulag (hópferð?) verða kynnt í félagsheimilinu.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [
+    "TF3ALU"
+   ],
+   "tags": [
+    "heimsókn",
+    "klúbbstöð",
+    "Straumsvík",
+    "ÍSAL"
+   ],
+   "pdf_page_start": 5,
+   "pdf_page_end": 5,
+   "printed_page_start": 5,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "Joe Reisert, W1JR, heimsækir félagsheimilið",
+   "title_inferred": true,
+   "type": "félagsstarf",
+   "summary": "Joe Reisert, W1JR, kunnur fyrir tækniskrif í QST og Ham Radio og virkur frá 160 m upp á örbylgjur, m.a. í EME-samböndum, kom í heimsókn í félagsheimilið.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": "Joe Reisert",
+     "callsign": "W1JR"
+    }
+   ],
+   "callsigns": [
+    "W1JR"
+   ],
+   "tags": [
+    "heimsókn",
+    "félagsheimili",
+    "EME",
+    "örbylgjur"
+   ],
+   "pdf_page_start": 5,
+   "pdf_page_end": 5,
+   "printed_page_start": 5,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "QSL-QSL-QSL",
+   "title_inferred": false,
+   "type": "dx",
+   "summary": "Margir skulda QSL-stjóranum Guðjóni, TF3AC, gjöld fyrir QSL-sendingar; gjaldið er 6 kr. á kort og mælt með fyrirframgreiðslu. Kort frá skuldurum verða ekki tekin. Kort skal raða eftir löndum og stafrófi, telja og skila mánaðarlega; þau eru send út 1. hvers mánaðar.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": "Guðjón",
+     "callsign": "TF3AC"
+    }
+   ],
+   "callsigns": [
+    "TF3AC"
+   ],
+   "tags": [
+    "QSL",
+    "QSL-stofa",
+    "gjöld"
+   ],
+   "pdf_page_start": 6,
+   "pdf_page_end": 6,
+   "printed_page_start": 6,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "QTC-sendingarnar",
+   "title_inferred": false,
+   "type": "tilkynning",
+   "summary": "QTC-sendingar frá TF3IRA eru hvert föstudagskvöld á 3.525 kHz á morsi og nýtast einnig sem morsæfingar.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [
+    "TF3IRA"
+   ],
+   "tags": [
+    "QTC",
+    "CW",
+    "80 m",
+    "morsæfingar",
+    "TF3IRA"
+   ],
+   "pdf_page_start": 6,
+   "pdf_page_end": 6,
+   "printed_page_start": 6,
+   "confidence": "medium",
+   "notes": "Tími prentaður „kl. 20:50 til 21:00“ en í 2. tbl. „20:30 til 21:00“; gæti verið prentvilla."
+  },
+  {
+   "title": "Umræðukvöld í maímánuði",
+   "title_inferred": false,
+   "type": "félagsstarf",
+   "summary": "Dagskrá umræðukvölda í maí: 10. maí talar TF3DX um fæðilínur; efni annarra kvölda (17., 21., 28. og 31. maí) óákveðið.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": null,
+     "callsign": "TF3DX"
+    }
+   ],
+   "callsigns": [
+    "TF3DX"
+   ],
+   "tags": [
+    "umræðukvöld",
+    "fæðilínur",
+    "dagskrá"
+   ],
+   "pdf_page_start": 6,
+   "pdf_page_end": 6,
+   "printed_page_start": 6,
+   "confidence": "high",
+   "notes": "Á síðum 6–8 eru annars þakkir til fjölritunarstofu, auglýsingar og haus blaðsins; ekki skráð."
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+  "issue": "1982-d17-01",
+  "pages": [1, 8],
+  "issue_meta": {
+    "date_text": "17. árgangur, 1. tölubl. 1982, júní",
+    "month": 6,
+    "editors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB"}],
+    "note": "Blaðið er að verulegu leyti helgað 160 m bandinu sem amatörar fengu haustið 1981. Engin forsíðumynd. Bls. 7–8 eru auglýsingar (Microtölvan, Hljóðtækni/Yaesu)."
+  },
+  "officials": [
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 1982, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "formaður", "role_text": "formaður", "year": 1982, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": null, "callsign": "TF3AC", "role": "varaformaður", "role_text": "varaformaður", "year": 1982, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": null, "callsign": "TF3JB", "role": "ritari", "role_text": "ritari", "year": 1982, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": null, "callsign": "TF3DC", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 1982, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": null, "callsign": "TF3LJ", "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 1982, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": null, "callsign": "TF3MXN", "role": "varamaður", "role_text": "varamaður, varagjaldkeri", "year": 1982, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": null, "callsign": "TF3YH", "role": "varamaður", "role_text": "varamaður, meðstjórnandi", "year": 1982, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": null, "callsign": "TF3CW", "role": "annað", "role_text": "keppnisstjóri ÍRA", "year": 1982, "year_end": null, "source": "grein", "page": 5}
+  ],
+  "review": [
+    {
+      "page": 2,
+      "kind": "óvíst",
+      "text": "Í „Í minningu Dísu“ er „Tóti“ líklega TF5TP, en það kemur ekki fram; skráðir sem tveir."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Ert þú QRV á 160 metrum?",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Hvatning til félagsmanna að fara í loftið á 160 m fyrir fjórðu TF útileikana. Samgönguráðherra hafði veitt amatörum 1830–1850 kHz með reglum í Stjórnartíðindum, birt er tafla um leyfi, útgeislun og afl, og rætt um tæki, breytingar á sendum og langvíraloftnet fyrir bandið.",
+      "authors": [],
+      "mentioned": [{"name": null, "callsign": "TF3DX"}],
+      "callsigns": ["TF3DX"],
+      "tags": ["160 m", "leyfi", "Stjórnartíðindi", "útileikar", "loftnet"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Óundirrituð forsíðugrein, líklega frá ritstjóra; ekki tilgreint."
+    },
+    {
+      "title": "Í minningu Dísu",
+      "title_inferred": false,
+      "type": "minning",
+      "summary": "Minningarorð um Hjördísi Stefánsdóttur (Dísu) á Akureyri, sem fylgdist með ungum amatörum á 80 m, skilaði kveðjum um TF5TP og var rómuð fyrir gestrisni. Heimilið var lagt undir amatörtæki; TF5TP og TF3ST hafa misst mikið.",
+      "authors": [{"name": null, "callsign": "TF3DX", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Hjördís Stefánsdóttir", "callsign": null},
+        {"name": "Þórhallur Pálsson", "callsign": "TF5TP"},
+        {"name": null, "callsign": "TF3ST"}
+      ],
+      "callsigns": ["TF3DX", "TF5TP", "TF3ST", "TFU"],
+      "tags": ["minning", "Akureyri", "80 m"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "„Tóti“ er líklega eiginmaður Dísu og sami maður og TF5TP, en það er ekki sagt berum orðum. TFU er strandstöð (209 kHz), ekki amatörkallmerki. Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-057): „Tóti“ er Þórhallur Pálsson, TF5TP, eiginmaður Dísu."
+    },
+    {
+      "title": "Félagsfréttir: barmmerki og stjórn Í.R.A.",
+      "title_inferred": true,
+      "type": "félagsstarf",
+      "summary": "Blaðið er að mestu helgað 160 m og efni varð að bíða vegna plássleysis. Silfurbarmmerki félagsins er tilbúið og bílrúðumerki fáanlegt. Stjórn kjörin á síðasta aðalfundi: TF3KB formaður, TF3AC varaformaður, TF3JB ritari, TF3DC gjaldkeri, TF3LJ meðstjórnandi; varamenn TF3MXN og TF3YH.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Kristján Benediktsson", "callsign": "TF3KB"},
+        {"name": null, "callsign": "TF3AC"},
+        {"name": null, "callsign": "TF3JB"},
+        {"name": null, "callsign": "TF3DC"},
+        {"name": null, "callsign": "TF3LJ"},
+        {"name": null, "callsign": "TF3MXN"},
+        {"name": null, "callsign": "TF3YH"}
+      ],
+      "callsigns": ["TF3KB", "TF3AC", "TF3JB", "TF3DC", "TF3LJ", "TF3MXN", "TF3YH"],
+      "tags": ["stjórn", "barmmerki", "aðalfundur"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Textinn segir „150 metrunum“, á greinilega við 160 m."
+    },
+    {
+      "title": "160 metrarnir prófaðir með tilbrigðum í dúrr og mod",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Höfundur lýsir því hvernig hann komst í loftið á 160 m með gömlum ferðasendi, VFO og eldhúsviðtæki; fyrsta QSO við Yngva 24. nóv. 1981 og samband við GI3OQR á N-Írlandi 28. nóv., hugsanlega fyrsta 160 m DX frá Íslandi. Einnig hugmynd um að nota Zeppelin-loftnet með bárujárnsþaki sem mótvægi á 160 m.",
+      "authors": [{"name": null, "callsign": "TF3DX", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Yngvi", "callsign": "TF3YH"},
+        {"name": null, "callsign": "TF3OF"},
+        {"name": null, "callsign": "TF3JB"},
+        {"name": null, "callsign": "TF5GW"},
+        {"name": null, "callsign": "GI3OQR"}
+      ],
+      "callsigns": ["TF3DX", "TF3YH", "TF3OF", "TF3JB", "TF5GW", "GI3OQR"],
+      "tags": ["160 m", "loftnet", "Zeppelin-loftnet", "sendir", "DX", "CW"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 6,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Framhald á bls. 6. Yngvi og TF3YH sameinuð af samhengi (samband TF3YH og TF5GW, „nú er Yngvi búinn að hafa Brasilíu“)."
+    },
+    {
+      "title": "Fjórðu TF útileikarnir 1982",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Reglur fjórðu TF útileikanna um verslunarmannahelgina 31. júlí–1. ágúst 1982, nú með 160 m bandinu: þátttökutímabil, skilaboð, fullgild sambönd, punktar, margfaldarar, sex flokkar og skil dagbóka til keppnisstjóra TF3CW fyrir 15. september.",
+      "authors": [],
+      "mentioned": [{"name": null, "callsign": "TF3CW"}],
+      "callsigns": ["TF3CW"],
+      "tags": ["útileikar", "keppnisreglur", "160 m", "verslunarmannahelgi"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 5,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Inngangur í nafni stjórnar ÍRA. Á bls. 6 eru einnig áminning um félagsgjöld 1982 og listi styrktaraðila (ekki skráð)."
+    }
+  ]
+}

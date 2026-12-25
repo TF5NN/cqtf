@@ -1,0 +1,89 @@
+{
+  "issue": "1970-d7-01",
+  "pages": [1, 3],
+  "issue_meta": {
+    "date_text": "7. árg. 1. tbl. 1970, feb.",
+    "month": 2,
+    "editors": [{"name": "Birgir Baldursson", "callsign": "TF3BB"}],
+    "note": "Útgefandi Íslenskir radíóamatörar, Vesturgötu 68, Reykjavík. Ritstjóri og ábyrgðarmaður Birgir Baldursson, TF3BB."
+  },
+  "officials": [
+    {"name": "Garðar Gíslason", "callsign": "TF2IC", "role": "formaður", "role_text": "formaður", "year": 1970, "year_end": null, "source": "aðalfundur", "page": 1},
+    {"name": "Jóhannes Johannessen", "callsign": "TF3JJ", "role": "ritari", "role_text": "ritari", "year": 1970, "year_end": null, "source": "aðalfundur", "page": 1},
+    {"name": "Birgir Baldursson", "callsign": "TF3BB", "role": "varaformaður", "role_text": "varaformaður", "year": 1970, "year_end": null, "source": "aðalfundur", "page": 1},
+    {"name": "Marteinn Sverrisson", "callsign": "TF3MA", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 1970, "year_end": null, "source": "aðalfundur", "page": 1},
+    {"name": "Hallgrímur Steinarsson", "callsign": "TF3HS", "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 1970, "year_end": null, "source": "aðalfundur", "page": 1},
+    {"name": "Guðjón Einarsson", "callsign": null, "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 1970, "year_end": null, "source": "aðalfundur", "page": 1},
+    {"name": "Haraldur Þórðarson", "callsign": null, "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 1970, "year_end": null, "source": "aðalfundur", "page": 1},
+    {"name": "Sveinn Guðmundsson", "callsign": "TF3SG", "role": "endurskoðandi", "role_text": "endurskoðandi", "year": 1970, "year_end": null, "source": "aðalfundur", "page": 1},
+    {"name": "Þorgeir Björnsson", "callsign": null, "role": "endurskoðandi", "role_text": "endurskoðandi", "year": 1970, "year_end": null, "source": "aðalfundur", "page": 1},
+    {"name": "Sigrún Gísladóttir", "callsign": "TF3YL", "role": "endurskoðandi", "role_text": "endurskoðandi til vara", "year": 1970, "year_end": null, "source": "aðalfundur", "page": 1},
+    {"name": "Birgir Baldursson", "callsign": "TF3BB", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður CQ TF", "year": 1970, "year_end": null, "source": "haus", "page": 1}
+  ],
+  "review": [],
+  "articles": [
+    {
+      "title": "Aðalfundur ÍRA 8. febrúar 1970",
+      "title_inferred": true,
+      "type": "félagsstarf",
+      "summary": "Formaður segir frá aðalfundi ÍRA 8. feb. 1970 í Snorrabúð á Hótel Loftleiðum sem 31 félagsmaður sótti. Kynnt er ný stjórn, deilt var um reikninga og ársgjaldið hækkað í 500 kr. Einar Pálsson gaf 1000 kr. í „tækjasjóð yngri mannanna“ og félagar eru hvattir til að mæta í félagsheimilið á fimmtudagskvöldum.",
+      "authors": [{"name": "Garðar Gíslason", "callsign": "TF2IC", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Jóhannes Johannessen", "callsign": "TF3JJ"},
+        {"name": "Birgir Baldursson", "callsign": "TF3BB"},
+        {"name": "Marteinn Sverrisson", "callsign": "TF3MA"},
+        {"name": "Hallgrímur Steinarsson", "callsign": "TF3HS"},
+        {"name": "Guðjón Einarsson", "callsign": null},
+        {"name": "Haraldur Þórðarson", "callsign": null},
+        {"name": "Sveinn Guðmundsson", "callsign": "TF3SG"},
+        {"name": "Þorgeir Björnsson", "callsign": null},
+        {"name": "Sigrún Gísladóttir", "callsign": "TF3YL"},
+        {"name": "Einar Pálsson", "callsign": "TF3EA"}
+      ],
+      "callsigns": ["TF2IC", "TF3JJ", "TF3BB", "TF3MA", "TF3HS", "TF3SG", "TF3YL", "TF3EA"],
+      "tags": ["aðalfundur", "stjórn", "félagsgjöld", "félagsheimili", "tækjasjóður"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 2,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Ávarpið hefst á „Góðir félagar.“; titill saminn. Undirritað „73 TF2IC Garðar Gíslason“."
+    },
+    {
+      "title": "Fréttir af TF2W mönnum",
+      "title_inferred": false,
+      "type": "frásögn",
+      "summary": "Varnarliðsmenn á Keflavíkurflugvelli stofnuðu óformlegan klúbb um miðjan janúar 1970 með um 15 virkum félögum. Stöðin TF2WKF tók þátt í ARRL DX-keppninni 7.–8. feb. með yfir 2000 sambönd, á SWAN 500 og ground plane-loftnet, með sérstöku leyfi Pósts og síma sem náði einnig til 80 m.",
+      "authors": [{"name": "Birgir Baldursson", "callsign": "TF3BB", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Ed", "callsign": "TF2WKP"},
+        {"name": "Clint", "callsign": "TF2WMP"}
+      ],
+      "callsigns": ["TF3BB", "TF2WKP", "TF2WMP", "TF2WKF"],
+      "tags": ["Keflavíkurflugvöllur", "varnarliðið", "keppni", "ARRL DX", "80 m", "klúbbur"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Í textanum er stöðin einnig rituð „TF-2WKF“ og „TF-WKF“."
+    },
+    {
+      "title": "VHF",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "VHF-fréttir: OSCAR 5 var sendur á loft 23. jan. og heyrðist hér á 29,450 og 144,050 MHz. TF3FA náði fyrsta VHF-sambandinu milli Íslands og Bretlands 27. júní á 70 MHz um loftsteinaendurkast við G3JVL og G8LY. Væntanlegur er viti, TF3VHF, á 145,130 MHz í nágrenni Reykjavíkur.",
+      "authors": [{"name": "Marteinn Sverrisson", "callsign": "TF3MA", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Einar", "callsign": "TF3FA"},
+        {"name": null, "callsign": "G3JVL"},
+        {"name": null, "callsign": "G8LY"}
+      ],
+      "callsigns": ["TF3MA", "TF3FA", "G3JVL", "G8LY", "TF3VHF"],
+      "tags": ["VHF", "gervitungl", "OSCAR 5", "4 m", "2 m", "viti", "meteor scatter"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Þrír undirkaflar: „Austrais Oscar 5“, „VHF DX“ og „TF3VHF“. Undirritað „73 TF3MA“; nafnið Marteinn Sverrisson úr stjórnarlista á bls. 1."
+    }
+  ]
+}

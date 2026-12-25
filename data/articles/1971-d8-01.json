@@ -1,0 +1,181 @@
+{
+  "issue": "1971-d8-01",
+  "pages": [1, 7],
+  "issue_meta": {
+    "date_text": "8. árg., 1. tbl. 1971, marz",
+    "month": 3,
+    "editors": [{"name": "Sigurbjörn Þór Bjarnason", "callsign": null}],
+    "note": "Blaðið kom seint út vegna bilunar í fjölritara félagsins. Á bls. 7 er stutt samantekt á ensku yfir efni blaðsins (ekki skráð sem sérstök grein)."
+  },
+  "officials": [
+    {"name": "Ólafur Axelsson", "callsign": "TF3AW", "role": "formaður", "role_text": "formaður", "year": 1971, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Hallgrímur Steinarsson", "callsign": "TF3HS", "role": "varaformaður", "role_text": "varaformaður", "year": 1971, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Guðjón Einarsson", "callsign": null, "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 1971, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Haraldur Þórðarson", "callsign": null, "role": "ritari", "role_text": "ritari", "year": 1971, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Sigurbjörn Þór Bjarnason", "callsign": null, "role": "ritstjóri", "role_text": "ritstjóri", "year": 1971, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Kristinn Daníelsson", "callsign": "TF3KD", "role": "annað", "role_text": "spjaldskrárritari", "year": 1971, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Kristinn Daníelsson", "callsign": "TF3KD", "role": "annað", "role_text": "umsjónarmaður", "year": 1971, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Birgir Baldursson", "callsign": "TF3BB", "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 1971, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Garðar Gíslason", "callsign": "TF3IC", "role": "formaður", "role_text": "fráfarandi formaður", "year": 1970, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Marteinn Sverrisson", "callsign": "TF3MA", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 1970, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Marteinn Sverrisson", "callsign": "TF3MA", "role": "annað", "role_text": "ritnefnd", "year": 1971, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Ívar Þorsteinsson", "callsign": "TF3IS", "role": "annað", "role_text": "ritnefnd", "year": 1971, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Jóhannes Johannessen", "callsign": "TF3JJ", "role": "annað", "role_text": "milligöngumaður ÍRA við Póst og síma", "year": 1971, "year_end": null, "source": "aðalfundur", "page": 2},
+    {"name": "Ívar Þórarinsson", "callsign": "TF3BV", "role": "QSL-stjóri", "role_text": "QSL manager (fráfarandi)", "year": 1971, "year_end": null, "source": "grein", "page": 4},
+    {"name": "Sigrún Gísladóttir", "callsign": "TF3YL", "role": "QSL-stjóri", "role_text": "QSL manager", "year": 1971, "year_end": null, "source": "grein", "page": 4}
+  ],
+  "review": [
+    {
+      "page": null,
+      "kind": "óvíst",
+      "text": "„Ívar Þorsteinsson“ og „Ívar Þórarinsson, TF3BV“ gætu verið sami maður; skráðir sem tveir."
+    },
+    {
+      "page": 5,
+      "kind": "óvíst",
+      "text": "Nokkrar greinar undirritaðar „S. B.“ eru eignaðar Sigurbirni Bjarnasyni (meðalvissa)."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Orð frá formanni",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Nýr formaður fjallar um dræma mætingu á aðalfund (17 af um 140 félögum), slaka innheimtu félagsgjalda og mikilvægi félagsheimilisins fyrir framtíð ÍRA. Kynnt er ný gjaldskrá Póst- og símamálastjórnarinnar fyrir amatörleyfi frá 1. nóvember 1970 (500, 200 og 300 kr.) og varað við að vanskil geti kostað kallmerkið.",
+      "authors": [{"name": "Ólafur Axelsson", "callsign": "TF3AW", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3AW"],
+      "tags": ["félagsgjöld", "leyfisgjöld", "félagsaðstaða", "aðalfundur", "Póst- og símamálastofnun"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað \"TF3AW\"; nafnið úr aðalfundarfrétt í sama blaði."
+    },
+    {
+      "title": "Aðalfundur I.R.A. 1971",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Aðalfundur ÍRA var haldinn í Leifsbúð á Hótel Loftleiðum 31. janúar 1971 með 18 fundarmönnum og framhaldsfundur 18. febrúar þar sem reikningar voru samþykktir. Ólafur Axelsson TF3AW var kjörinn formaður, þriggja manna ritnefnd stofnuð og lagabreytingar samþykktar. Rætt var um innanlandsnet og orkugjafa fyrir útilegur. Ný stjórn er talin upp.",
+      "authors": [{"name": "Haraldur Þórðarson", "callsign": null, "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Sveinn Guðmundsson", "callsign": "TF3SG"},
+        {"name": "Garðar Gíslason", "callsign": "TF3IC"},
+        {"name": "Marteinn Sverrisson", "callsign": "TF3MA"},
+        {"name": "Jóhannes Johannessen", "callsign": "TF3JJ"},
+        {"name": "Kristinn Daníelsson", "callsign": "TF3KD"},
+        {"name": "Sigurbjörn Þór Bjarnason", "callsign": null},
+        {"name": "Ólafur Axelsson", "callsign": "TF3AW"},
+        {"name": "Ívar Þorsteinsson", "callsign": "TF3IS"},
+        {"name": "Hallgrímur Steinarsson", "callsign": "TF3HS"},
+        {"name": "Guðjón Einarsson", "callsign": null},
+        {"name": "Birgir Baldursson", "callsign": "TF3BB"}
+      ],
+      "callsigns": ["TF3SG", "TF3IC", "TF3MA", "TF3JJ", "TF3KD", "TF3AW", "TF3HS", "TF3BB", "TF3IS"],
+      "tags": ["aðalfundur", "stjórn", "stjórnarkjör", "lagabreytingar", "félagsgjöld"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Nafn ritara ritað bæði \"Þórðarsson\" og \"Þórðarson\". Ritnefndarmaður nefndur \"Ívar Þorsteinsson\" hér en QSL-stjóri \"Ívar Þórarinsson TF3BV\" á bls. 4; hugsanlega sami maður."
+    },
+    {
+      "title": "Hugleiðingar um félagsstarfið o.fl.",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Ritstjóri ræðir áhugaleysi amatöra og að nýir leyfishafar komi sjaldan í loftið. Hann hvetur til vikulegs innanlandsnets neðarlega á 80 m, þar sem nýliðar geti tekið þátt, leggur til smíðalýsingu á einföldum QRP-sendi og bendir á auglýsingar á notuðum tækjum og nýjan tillögukassa í félagsheimilinu.",
+      "authors": [{"name": "Sigurbjörn Bjarnason", "callsign": null, "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["net", "80 m", "nýliðaleyfi", "QRP", "félagsaðstaða"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 4,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Frá ritstjóra",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Ritstjóri biðst velvirðingar á seinkun blaðsins, sem stafaði af því að fjölritari félagsins var útslitinn. Æskulýðsráð Reykjavíkur lánaði fjölritara, en ÍRA þarf að eignast nýjan og eru skuldugir félagar hvattir til að greiða félagsgjöld.",
+      "authors": [{"name": "Sigurbjörn Bjarnason", "callsign": null, "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["fjölritari", "útgáfa", "félagsgjöld"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Undirritað \"S.B. ritstjóri\"."
+    },
+    {
+      "title": "Síðustu fréttir",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Stuttar fréttir: rætt um að ÍRA taki að sér að prófa nýliða í morse og radíófræði; Sigrún Gísladóttir TF3YL tekur við sem QSL-stjóri af Ívari Þórarinssyni TF3BV; Gunnlaugur Briem póst- og símamálastjóri varð sjötugur 30. mars og lætur af embætti, en Jón Skúlason tekur við.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Ívar Þórarinsson", "callsign": "TF3BV"},
+        {"name": "Sigrún Gísladóttir", "callsign": "TF3YL"},
+        {"name": "Gunnlaugur Briem", "callsign": null},
+        {"name": "Jón Skúlason", "callsign": null}
+      ],
+      "callsigns": ["TF3BV", "TF3YL"],
+      "tags": ["QSL", "QSL-stjóri", "Póst- og símamálastofnun", "próf", "afmæli"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Innheimta árgjalda",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Vegna erfiðleika við innheimtu árgjalda fylgir blaðinu útfyllt póstávísunareyðublað fyrir árgjaldið, 500 kr., og gilda félagsskírteini sem kvittun. Einnig er bent á að fáir bílmerki ÍRA séu eftir og kosti 100 kr. hjá gjaldkera.",
+      "authors": [{"name": "Sigurbjörn Bjarnason", "callsign": null, "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["félagsgjöld", "árgjald", "bílmerki"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 5,
+      "confidence": "medium",
+      "notes": "Undirritað \"S. B.\"; líklega Sigurbjörn Bjarnason ritstjóri. Póstávísunareyðublaðið fylgir ekki skönnuninni."
+    },
+    {
+      "title": "Súmmer til morsæfinga",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Tvær einfaldar transistorrásir fyrir suðara (tóngjafa) til morseæfinga; flestir lágtíðnitransistorar duga. Önnur rásin þarf ekki heyrnartólin sem sveiflurás og heyrist líka í viðtæki vegna yfirsveiflna.",
+      "authors": [{"name": "Sigurbjörn Bjarnason", "callsign": null, "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["smíði", "morse", "tóngjafi", "transistor"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 5,
+      "confidence": "medium",
+      "notes": "Undirritað \"S. B.\"; líklega Sigurbjörn Bjarnason. Teikningarnar eru ekki í textalaginu."
+    },
+    {
+      "title": "Fréttir frá AMSAT",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "NASA hefur samþykkt að skjóta AMSAT OSCAR B á loft og birtar eru tíðnir fyrir nokkur endurvarpsgervitungl. Einnig er lýst „Project Moonray“, áætlun um að setja 70 cm endurvarpsstöð á tunglið með Apollo-ferð, og þeim búnaði sem amatörar þyrftu til að nota hana.",
+      "authors": [{"name": "Marteinn Sverrisson", "callsign": "TF3MA", "role": "höfundur"}],
+      "mentioned": [
+        {"name": null, "callsign": "DJ4ZC"},
+        {"name": null, "callsign": "DJ5KQ"}
+      ],
+      "callsigns": ["TF3MA", "DJ4ZC", "DJ5KQ"],
+      "tags": ["gervitungl", "AMSAT", "OSCAR", "70 cm", "Moonray", "tunglið"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 7,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Undirritað \"tf3ma\"; nafnið úr aðalfundarfrétt í sama blaði."
+    }
+  ]
+}

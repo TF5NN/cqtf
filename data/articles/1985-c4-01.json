@@ -1,0 +1,91 @@
+{
+  "issue": "1985-c4-01",
+  "pages": [1, 6],
+  "issue_meta": {
+    "date_text": "1. tbl. 1985, janúar",
+    "month": 1,
+    "editors": [],
+    "note": "4. árgangur CQ TF fréttabréfs. Forsíðan sýnir QTH-reitaskiptingu höfuðborgarsvæðisins. Á baksíðu (bls. 6) er kort af Íslandi með kallsvæðum og QTH-reitum („Í hvaða reit ert þú???“). Ritstjóri er ekki nafngreindur."
+  },
+  "officials": [
+    {"name": "Bjarki Brynjarsson", "callsign": "TF3TTN", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 1985, "year_end": null, "source": "grein", "page": 5}
+  ],
+  "review": [],
+  "articles": [
+    {
+      "title": "Hin nýja QTH-reitaskipting",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Ný QTH-reitaskipting (Maidenhead-kerfið, tillögur G4ANB og SM5AGM) tók gildi um allan heim 1. janúar 1985 eftir samþykkt IARU Region 1 á Sikiley. Lýst er spildum, ferhyrningum og reitum, reitum á Íslandi (t.d. Reykjavík HP94, Akureyri IP05) og mögulegum notum í keppnum, diplómum og útileikum.",
+      "authors": [],
+      "mentioned": [{"name": null, "callsign": "G4ANB"}, {"name": null, "callsign": "SM5AGM"}],
+      "callsigns": ["G4ANB", "SM5AGM"],
+      "tags": ["QTH-locator", "reitaskipting", "IARU", "VHF", "diplóm"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Forsíðutextinn „Ný QTH-reitaskipting“ er inngangur að greininni. Kort af Íslandi með kallsvæðum og QTH-reitum og leiðbeiningum um að finna sinn reit er á baksíðu (bls. 6). Höfundur ekki nefndur."
+    },
+    {
+      "title": "Loftnet fyrir stökkbylgju innanlands – prófanir",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "TF3DX prófaði á Hveravöllum 14.–15. ágúst 1983 loftnet fyrir stökkbylgju á 3710 kHz við stöðvar í Reykjavík, Hafnarfirði og á Akureyri. Lágt hálfbylgjunet reyndist 10–25 dB betra en endafætt heilbylgjunet, og toppfædd deltalykkja um 6 dB lakari en „vaff á hvolfi“.",
+      "authors": [{"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX", "role": "höfundur"}],
+      "mentioned": [{"name": null, "callsign": "TF5GW"}, {"name": null, "callsign": "TF3TF"}, {"name": null, "callsign": "TF3OM"}, {"name": null, "callsign": "TF5TP"}, {"name": null, "callsign": "TF3JX"}, {"name": null, "callsign": "TF3OF"}],
+      "callsigns": ["TF3DX", "TF5GW", "TF3TF", "TF3OM", "TF5TP", "TF3JX", "TF3OF"],
+      "tags": ["loftnet", "80 m", "stökkbylgja", "Hveravellir", "deltalykkja", "innanlandssambönd"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 5,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": "„TF30M“ og „TF30F“ í textalagi lesin sem TF3OM og TF3OF."
+    },
+    {
+      "title": "Ein lítil tilgáta",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "TF3KB setur fram tilgátu um hvers vegna toppfædda deltalykkjan í prófunum TF3DX var 6 dB lakari en „vaff á hvolfi“: hún virki sem tvö hálfbylgjunet með hálfum straumi hvort og neðri hlutinn geisli lítið nærri jörðu.",
+      "authors": [{"name": null, "callsign": "TF3KB", "role": "höfundur"}],
+      "mentioned": [{"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX"}],
+      "callsigns": ["TF3KB", "TF3DX"],
+      "tags": ["loftnet", "deltalykkja", "80 m"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Pizzaplace",
+      "title_inferred": false,
+      "type": "annað",
+      "summary": "Reikningsþraut í söguformi: Palli og XYL aka til tengdaforeldra hans með viðkomu á Pizzaplace; lesendur eiga að reikna vegalengdina og fá svarið í QSO við höfundinn.",
+      "authors": [{"name": null, "callsign": "TF3CC", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3CC", "OZ1KQP"],
+      "tags": ["þraut", "skemmtiefni"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Undirritað „73 de TF3CC/OZ1KQP, Odense Danmörku“."
+    },
+    {
+      "title": "Tilkynningar",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "María (Mia) Thors, OH6GB/TF, óskar eftir pöddlum í hálfsjálfvirkan morselykil; gjaldkeri minnir á ógreidd félagsgjöld; CQ TF vantar umsjónarmenn fastra dálka („Í loftinu“, „Tæknimál“, „Hlustarinn“); S. Helgason hf. þakkað fyrir aðstoð við útgáfuna.",
+      "authors": [],
+      "mentioned": [{"name": "María Thors", "callsign": "OH6GB"}, {"name": "Bjarki Brynjarsson", "callsign": "TF3TTN"}],
+      "callsigns": ["OH6GB", "TF3TTN"],
+      "tags": ["smáauglýsingar", "félagsgjöld", "CQ TF", "morselykill"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

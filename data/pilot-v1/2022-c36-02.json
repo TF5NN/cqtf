@@ -1,0 +1,1356 @@
+{
+  "issue": "2022-c36-02",
+  "pages": [
+    1,
+    44
+  ],
+  "issue_meta": {
+    "date_text": "2. tbl. 2022, apríl",
+    "month": 4,
+    "editors": [
+      {
+        "name": "Sigurbjörn Þór Bjarnason",
+        "callsign": "TF3SB"
+      }
+    ],
+    "note": ""
+  },
+  "articles": [
+    {
+      "title": "Frá ritstjóra",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Ritstjóri rekur upphaf SSB-mótunar: John Renshaw Carson fékk einkaleyfi á henni 1923, ekki radíóamatörar. Sagt frá fyrsta talsambandinu yfir Atlantshaf á langbylgju, sendinum GBT í Rugby (60 kHz, 200 kW, SSB) og WNL í Rocky Point, sem var í notkun fram undir 1970.",
+      "authors": [
+        {
+          "name": "Sigurbjörn Þór Bjarnason",
+          "callsign": "TF3SB",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "John Renshaw Carson",
+          "callsign": null
+        }
+      ],
+      "callsigns": [
+        "TF3SB",
+        "GBT",
+        "WNL"
+      ],
+      "tags": [
+        "SSB",
+        "saga fjarskipta",
+        "langbylgja",
+        "sendir",
+        "Western Electric"
+      ],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Frá formanni...",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Formaður þakkar fyrir aðalfund 20. febrúar 2022 og endurkjör. Fjallað um afléttingu sóttvarnaaðgerða, 75 ára afmælisboð ÍRA 14. ágúst, Páskaleika 15.–17. apríl, aðra fjarskiptaviðburði ársins og vornámskeið til amatörprófs í HR sem hefst 28. mars. TF3DC kvaddur úr stjórn og TF2LL boðinn velkominn.",
+      "authors": [
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Vilhjálmur Í. Sigurjónsson",
+          "callsign": "TF3VS"
+        },
+        {
+          "name": "Sæmundur E. Þorsteinsson",
+          "callsign": "TF3UA"
+        },
+        {
+          "name": "Andrés Þórarinsson",
+          "callsign": "TF1AM"
+        },
+        {
+          "name": "Óðinn Þór Hallgrímsson",
+          "callsign": "TF2MSN"
+        },
+        {
+          "name": "Hrafnkell Sigurðsson",
+          "callsign": "TF8KY"
+        },
+        {
+          "name": "Kristinn Andersen",
+          "callsign": "TF3KX"
+        },
+        {
+          "name": "Jón Björnsson",
+          "callsign": "TF3PW"
+        },
+        {
+          "name": "Óskar Sverrisson",
+          "callsign": "TF3DC"
+        },
+        {
+          "name": "Georg Magnússon",
+          "callsign": "TF2LL"
+        }
+      ],
+      "callsigns": [
+        "TF3JB",
+        "TF3VS",
+        "TF3UA",
+        "TF1AM",
+        "TF2MSN",
+        "TF8KY",
+        "TF3KX",
+        "TF3PW",
+        "TF3DC",
+        "TF2LL",
+        "TF3IRA",
+        "TF3W",
+        "TF3HQ",
+        "TF3WARD",
+        "TF3YOTA"
+      ],
+      "tags": [
+        "aðalfundur",
+        "páskaleikar",
+        "námskeið",
+        "Covid-19",
+        "afmæli ÍRA",
+        "stjórn"
+      ],
+      "pdf_page_start": 4,
+      "pdf_page_end": 5,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Nafn TF2MSN (Óðinn Þór Hallgrímsson) fyllt inn úr öðrum stað í blaðinu."
+    },
+    {
+      "title": "Upplýsingar um viðtæki yfir netið",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Tafla yfir viðtæki yfir netið á Íslandi 20. mars 2022: KiwiSDR á Bjargtöngum, Raufarhöfn og Galtastöðum í Flóa (10 kHz–30 MHz) og Airspy R2 SDR í Reykjavík (24–1800 MHz), með fjölda notenda og vefslóðum. Á Bjargtöngum eru tvö viðtæki, frá TF4AH og TF3GZ.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": null,
+          "callsign": "TF4AH"
+        },
+        {
+          "name": "Georg Kulp",
+          "callsign": "TF3GZ"
+        }
+      ],
+      "callsigns": [
+        "TF4AH",
+        "TF3GZ"
+      ],
+      "tags": [
+        "viðtæki",
+        "SDR",
+        "KiwiSDR",
+        "viðtæki yfir netið",
+        "Bjargtangar",
+        "Raufarhöfn"
+      ],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": "Rammagrein neðst á bls. 5, við hlið pistils formanns."
+    },
+    {
+      "title": "Félagsstarfið í Skeljanesi",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Dagbók félagsstarfsins 4. janúar–20. mars 2022: lokanir og opnun í Skeljanesi vegna Covid-19, viðtæki yfir netið og VHF/UHF endurvarpar, andlát Sigurðar Kolbeinssonar TF8TN, aðalfundur 20. febrúar og verðlaun fyrir 2021, keppnisþátttaka TF stöðva, ný stjórn, gestir frá Þýskalandi og undirbúningur námskeiðs til amatörprófs í HR.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Sigurbjörn Þór Bjarnason",
+          "callsign": "TF3SB"
+        },
+        {
+          "name": "Guðjón Einarsson",
+          "callsign": "TF3AC"
+        },
+        {
+          "name": "Kristinn Andersen",
+          "callsign": "TF3KX"
+        },
+        {
+          "name": "Vilhjálmur Í. Sigurjónsson",
+          "callsign": "TF3VS"
+        },
+        {
+          "name": "Óskar Sverrisson",
+          "callsign": "TF3DC"
+        },
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB"
+        },
+        {
+          "name": "Jón Svavarsson",
+          "callsign": "TF3JON"
+        },
+        {
+          "name": "Karl Georg Karlsson",
+          "callsign": "TF3CZ"
+        },
+        {
+          "name": "Rögnvaldur Helgason",
+          "callsign": null
+        },
+        {
+          "name": "Sigurður Kolbeinsson",
+          "callsign": "TF8TN"
+        },
+        {
+          "name": "Benedikt Sveinsson",
+          "callsign": "TF3T"
+        },
+        {
+          "name": "Georg Kulp",
+          "callsign": "TF3GZ"
+        },
+        {
+          "name": "Ólafur B. Ólafsson",
+          "callsign": "TF3ML"
+        },
+        {
+          "name": "Ari Þórólfur Jóhannesson",
+          "callsign": "TF1A"
+        },
+        {
+          "name": "Terry M. Stader",
+          "callsign": "KA8SCP"
+        },
+        {
+          "name": "Jóhann Einarsson",
+          "callsign": "TF1TJN"
+        },
+        {
+          "name": "Sæmundur E. Þorsteinsson",
+          "callsign": "TF3UA"
+        },
+        {
+          "name": "Sveinn Goði Sveinsson",
+          "callsign": "TF3ID"
+        },
+        {
+          "name": "Mathías Hagvaag",
+          "callsign": "TF3MH"
+        },
+        {
+          "name": "Ársæll Óskarsson",
+          "callsign": "TF3AO"
+        },
+        {
+          "name": "Óðinn Þór Hallgrímsson",
+          "callsign": "TF2MSN"
+        },
+        {
+          "name": "Hrafnkell Sigurðsson",
+          "callsign": "TF8KY"
+        },
+        {
+          "name": "Heimir Konráðsson",
+          "callsign": "TF1EIN"
+        },
+        {
+          "name": "Ægir Þór Ólafsson",
+          "callsign": "TF2CT"
+        },
+        {
+          "name": null,
+          "callsign": "TF3LB"
+        },
+        {
+          "name": "Jón Gunnar Harðarson",
+          "callsign": "TF3PPN"
+        },
+        {
+          "name": null,
+          "callsign": "TF3SG"
+        },
+        {
+          "name": "Sigmundur Karlsson",
+          "callsign": "TF3VE"
+        },
+        {
+          "name": null,
+          "callsign": "TF3VG"
+        },
+        {
+          "name": null,
+          "callsign": "TF3XO"
+        },
+        {
+          "name": "Brynjólfur Jónsson",
+          "callsign": "TF5B"
+        },
+        {
+          "name": "Kristján Benediktsson",
+          "callsign": "TF3KB"
+        },
+        {
+          "name": "Haukur Konráðsson",
+          "callsign": "TF3HK"
+        },
+        {
+          "name": "Jón Björnsson",
+          "callsign": "TF3PW"
+        },
+        {
+          "name": "Wilhelm Sigurðsson",
+          "callsign": "TF3AWS"
+        },
+        {
+          "name": "Helge-Jörgen Lammers",
+          "callsign": "DC3SHL"
+        },
+        {
+          "name": "Andrés Þórarinsson",
+          "callsign": "TF1AM"
+        },
+        {
+          "name": "Yngvi Harðarson",
+          "callsign": "TF3Y"
+        },
+        {
+          "name": "Georg Magnússon",
+          "callsign": "TF2LL"
+        },
+        {
+          "name": "Anna Henriksdóttir",
+          "callsign": "TF3VB"
+        },
+        {
+          "name": "Einar Kjartansson",
+          "callsign": "TF3EK"
+        },
+        {
+          "name": "Samúel Þór Guðjónsson",
+          "callsign": "TF3SUT"
+        },
+        {
+          "name": "Eiður Kristinn Magnússon",
+          "callsign": "TF1EM"
+        },
+        {
+          "name": "Ólafur Örn Ólafsson",
+          "callsign": "TF1OL"
+        },
+        {
+          "name": "Magnús Ragnarsson",
+          "callsign": "TF1MT"
+        },
+        {
+          "name": "Sigurður Smári Hreinsson",
+          "callsign": "TF8SM"
+        },
+        {
+          "name": "Þórður Adolfsson",
+          "callsign": "TF3DT"
+        },
+        {
+          "name": "Hansi Reiser",
+          "callsign": "DL9RDZ"
+        },
+        {
+          "name": "Guðmundur Sigurðsson",
+          "callsign": "TF3GS"
+        }
+      ],
+      "callsigns": [
+        "TF3SB",
+        "TF3AC",
+        "TF3KX",
+        "TF3VS",
+        "TF3DC",
+        "TF3JB",
+        "TF3JON",
+        "TF3CZ",
+        "TF8TN",
+        "TF3T",
+        "TF3GZ",
+        "TF3ML",
+        "TF1A",
+        "KA8SCP",
+        "TF1TJN",
+        "TF3UA",
+        "TF3ID",
+        "TF3MH",
+        "TF3AO",
+        "TF2MSN",
+        "TF8KY",
+        "TF1EIN",
+        "TF2CT",
+        "TF3LB",
+        "TF3PPN",
+        "TF3SG",
+        "TF3VE",
+        "TF3VG",
+        "TF3XO",
+        "TF5B",
+        "TF3KB",
+        "TF3HK",
+        "TF3PW",
+        "TF3AWS",
+        "DC3SHL",
+        "TF1AM",
+        "TF3Y",
+        "TF2LL",
+        "TF3VB",
+        "TF3EK",
+        "TF3SUT",
+        "TF1EM",
+        "TF1OL",
+        "TF1MT",
+        "TF8SM",
+        "TF3DT",
+        "DL9RDZ",
+        "TF3GS",
+        "TF7V",
+        "TF3IRA",
+        "TF3RPI",
+        "TF3RPK",
+        "TF3RPA",
+        "TF3RPE",
+        "TF3RPJ",
+        "TF5RPD",
+        "TF1RPB",
+        "TF3RPL"
+      ],
+      "tags": [
+        "félagsaðstaða",
+        "Skeljanes",
+        "Covid-19",
+        "endurvarpar",
+        "viðtæki yfir netið",
+        "aðalfundur",
+        "keppni",
+        "námskeið"
+      ],
+      "pdf_page_start": 6,
+      "pdf_page_end": 17,
+      "printed_page_start": 6,
+      "confidence": "medium",
+      "notes": "Í umsjón stjórnar ÍRA, enginn einstakur höfundur. Inniheldur m.a.: andlát TF8TN (25. jan.), úrslit SAC SSB 2021 (TF3T 1. sæti), CQ WPX RTTY 2022, verðlaunahafa TF útileika, Páskaleika og VHF/UHF leika 2021, afturköllun leyfa í Úkraínu, verkaskiptingu nýrrar stjórnar. Rögnvaldur Helgason er skráður TF3-055 (hlustendanúmer, ekki kallmerki). Nöfn nokkurra kallmerkja (TF3AO, TF2CT, TF3PPN, TF3VE, TF1EIN, TF5B, TF3AC) fyllt inn úr öðrum stöðum í blaðinu; nafn TF3AWS ritað Wilhelm hér en Vilhelm í aðalfundargerð. Textalag brotið á köflum (dálkar blandast)."
+    },
+    {
+      "title": "Aurora – Norðurljós – Dagar á ári – Samanburður við nágrannalöndin",
+      "title_inferred": false,
+      "type": "saga",
+      "summary": "Rammi um erindi Sigurðar R. Jakobssonar TF3CW og Yngva Harðarsonar TF3Y 17.2.2011 um DX-keppnir: sérstöðu Íslands vegna hnattstöðu og norðurljósa, og árangur TF stöðva í helstu keppnum 2010 í ljósi norðurljósavirkni. Tafla ber saman norðurljósadaga á ári á Íslandi (243) og í nágrannalöndum.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Sigurður R. Jakobsson",
+          "callsign": "TF3CW"
+        },
+        {
+          "name": "Yngvi Harðarson",
+          "callsign": "TF3Y"
+        }
+      ],
+      "callsigns": [
+        "TF3CW",
+        "TF3Y"
+      ],
+      "tags": [
+        "norðurljós",
+        "skilyrði",
+        "keppni",
+        "erindi",
+        "DX"
+      ],
+      "pdf_page_start": 17,
+      "pdf_page_end": 17,
+      "printed_page_start": 17,
+      "confidence": "high",
+      "notes": "Rammagrein neðst á bls. 17, aftan við Félagsstarfið; titill staðfestur á síðumynd."
+    },
+    {
+      "title": "Aðalfundur ÍRA 2022",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Fundargerð aðalfundar ÍRA í safnaðarheimili Neskirkju 20. febrúar 2022; 21 félagi mætti. TF3JB endurkjörinn formaður, TF3GZ og TF2LL kjörnir í stjórn í stað TF3DC, árgjald hækkað í 7000 kr. Skýrslur embættismanna, umræða um nýliðun, SYLRA-fundur og verðlaunaafhending. Ársreikningur 2021 fylgir: tekjur 1.054.521 kr., gjöld 855.712 kr.",
+      "authors": [
+        {
+          "name": "Sæmundur E. Þorsteinsson",
+          "callsign": "TF3UA",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Andrés Þórarinsson",
+          "callsign": "TF3AM"
+        },
+        {
+          "name": "Anna Henriksdóttir",
+          "callsign": "TF3VB"
+        },
+        {
+          "name": "Baldvin Þórarinsson",
+          "callsign": null
+        },
+        {
+          "name": "Benedikt Sveinsson",
+          "callsign": "TF3T"
+        },
+        {
+          "name": "Eiður Kristinn Magnússon",
+          "callsign": "TF1EM"
+        },
+        {
+          "name": "Georg Kulp",
+          "callsign": "TF3GZ"
+        },
+        {
+          "name": "Gísli Ófeigsson",
+          "callsign": "TF3G"
+        },
+        {
+          "name": "Hans Konrad Kristjánsson",
+          "callsign": "TF3FG"
+        },
+        {
+          "name": "Hrafnkell Sigurðsson",
+          "callsign": "TF8KY"
+        },
+        {
+          "name": "Hinrik Vilhjálmsson",
+          "callsign": "TF3VH"
+        },
+        {
+          "name": "Jón Björnsson",
+          "callsign": "TF3PW"
+        },
+        {
+          "name": "Jón Svavarsson",
+          "callsign": "TF3JON"
+        },
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB"
+        },
+        {
+          "name": "Kristján Benediktsson",
+          "callsign": "TF3KB"
+        },
+        {
+          "name": "Mathías Hagvaag",
+          "callsign": "TF3MH"
+        },
+        {
+          "name": "Ólafur Örn Ólafsson",
+          "callsign": "TF1OL"
+        },
+        {
+          "name": "Óskar Sverrisson",
+          "callsign": "TF3DC"
+        },
+        {
+          "name": "Sigurbjörn Þór Bjarnason",
+          "callsign": "TF3SB"
+        },
+        {
+          "name": "Vilhelm Sigurðsson",
+          "callsign": "TF3AWS"
+        },
+        {
+          "name": "Vilhjálmur Ívar Sigurjónsson",
+          "callsign": "TF3VS"
+        },
+        {
+          "name": "Karl Jóhann Lilliendahl",
+          "callsign": "TF3KJ"
+        },
+        {
+          "name": "Sigurður Kolbeinsson",
+          "callsign": "TF8TN"
+        },
+        {
+          "name": "Tryggvi Garðar Valgeirsson",
+          "callsign": "TF3TI"
+        },
+        {
+          "name": "Kristinn Andersen",
+          "callsign": "TF3KX"
+        },
+        {
+          "name": "Georg Magnússon",
+          "callsign": "TF2LL"
+        },
+        {
+          "name": "Heimir Konráðsson",
+          "callsign": "TF1EIN"
+        },
+        {
+          "name": "Haukur Konráðsson",
+          "callsign": "TF3HK"
+        },
+        {
+          "name": "Yngvi Harðarson",
+          "callsign": "TF3Y"
+        },
+        {
+          "name": null,
+          "callsign": "TF3EY"
+        }
+      ],
+      "callsigns": [
+        "TF3UA",
+        "TF3AM",
+        "TF3VB",
+        "TF3T",
+        "TF1EM",
+        "TF3GZ",
+        "TF3G",
+        "TF3FG",
+        "TF8KY",
+        "TF3VH",
+        "TF3PW",
+        "TF3JON",
+        "TF3JB",
+        "TF3KB",
+        "TF3MH",
+        "TF1OL",
+        "TF3DC",
+        "TF3SB",
+        "TF3AWS",
+        "TF3VS",
+        "TF3KJ",
+        "TF8TN",
+        "TF3TI",
+        "TF3KX",
+        "TF2LL",
+        "TF1EIN",
+        "TF3HK",
+        "TF3Y",
+        "TF3EY",
+        "OH2LAK"
+      ],
+      "tags": [
+        "aðalfundur",
+        "stjórnarkjör",
+        "ársreikningur",
+        "félagsgjöld",
+        "fundargerð",
+        "QSL"
+      ],
+      "pdf_page_start": 18,
+      "pdf_page_end": 20,
+      "printed_page_start": 18,
+      "confidence": "high",
+      "notes": "Fundargerð undirrituð af fundarritara TF3UA (nafn neðst á bls. 19). Bls. 20 er síðumynd af ársreikningi ÍRA 2021, undirrituðum af skoðunarmönnum TF3HK og TF3Y. Baldvin Þórarinsson skráður TF3-033 (hlustendanúmer). Andrés Þórarinsson er hér TF3AM en TF1AM annars staðar í blaðinu. Gefandi morslykils ritaður OH2LAK/TF3EY, nafn ekki gefið."
+    },
+    {
+      "title": "Stangarloftnet á HF",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Yfirlit yfir fjölbanda lóðrétt stangarloftnet fyrir HF í þremur verðflokkum: HamStick og WiMo GP-3, Hustler 4BTV/5BTV/6BTV með aukahlutum frá DX Engineering, og SteppIR SmallIR/BigIR. Fjallað um stögun, mótvægi og radíala, eigintíðnistillingu, RF vandræði og umsagnir á eHam, með verðtöflum miðað við 11.3.2022.",
+      "authors": [
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [],
+      "callsigns": [
+        "TF3JB"
+      ],
+      "tags": [
+        "loftnet",
+        "stangarloftnet",
+        "HF",
+        "mótvægi",
+        "radíalar",
+        "Hustler",
+        "SteppIR"
+      ],
+      "pdf_page_start": 21,
+      "pdf_page_end": 26,
+      "printed_page_start": 21,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "FT8 samskiptareglurnar 5 ára",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Fimm ár eru liðin frá því Joe Taylor K1JT og Steve Franke K9AN kynntu FT8 28. júní 2017. Lýst helstu einkennum FT8 og FT4: fastar sendilotur (15 og 6 sekúndur), 8 og 4 tónar, öflug villuleiðrétting og móttaka merkja allt niður í -27 dB undir suði.",
+      "authors": [
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Joe Taylor",
+          "callsign": "K1JT"
+        },
+        {
+          "name": "Steve Franke",
+          "callsign": "K9AN"
+        }
+      ],
+      "callsigns": [
+        "TF3JB",
+        "K1JT",
+        "K9AN"
+      ],
+      "tags": [
+        "FT8",
+        "FT4",
+        "stafrænar mótanir",
+        "WSJT"
+      ],
+      "pdf_page_start": 26,
+      "pdf_page_end": 26,
+      "printed_page_start": 26,
+      "confidence": "high",
+      "notes": "Rammagrein á bls. 26, undirrituð 73, TF3JB."
+    },
+    {
+      "title": "Tæknimál",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Tæknidálkur endurbirtur úr 1. tbl. CQ TF 1983. Fjallað um fasaða vertíkala og stefnuvirkni þeirra eftir grein G. H. Brown (1937), skarðsíu í Atlas 350-XL, eiturefni sem radíóamatörar geta rekist á (PCB, berylliumoxíð, geislavirk málning) og notkun almanaksins, m.a. til að finna hánorður og kanna grálínu-DX á 80 metrum.",
+      "authors": [
+        {
+          "name": "Kristján Benediktsson",
+          "callsign": "TF3KB",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "G. H. Brown",
+          "callsign": null
+        },
+        {
+          "name": "Pat Hawker",
+          "callsign": "G3VA"
+        },
+        {
+          "name": "Brian Castle",
+          "callsign": "G4DYF"
+        },
+        {
+          "name": "Þorkell Jóhannesson",
+          "callsign": null
+        }
+      ],
+      "callsigns": [
+        "TF3KB",
+        "G3VA",
+        "G4DYF"
+      ],
+      "tags": [
+        "loftnet",
+        "fasaðir vertíkalar",
+        "skarðsía",
+        "eiturefni",
+        "PCB",
+        "grálína",
+        "80 m"
+      ],
+      "pdf_page_start": 27,
+      "pdf_page_end": 31,
+      "printed_page_start": 27,
+      "confidence": "high",
+      "notes": "Endurbirt úr 1. tbl. CQ TF, febrúar 1983. Bls. 28–29 eru síðumyndir með stefnuritum fasaðra vertíkala (mynd Browns)."
+    },
+    {
+      "title": "Ferðasaga í myndum",
+      "title_inferred": false,
+      "type": "frásögn",
+      "summary": "Arngrímur Jóhannesson TF5AD fór í 19 daga siglingu um jól og áramót með skipinu Ocean Victory frá Ushuaia í Argentínu til Suður-Shetlandseyja, Suðurskautslandsins, Suður-Georgíu og Falklandseyja. Myndir úr ferðinni, m.a. af amatörradíó á safni í Stanley (VP8HDM). Hann hyggst koma upp loftneti á Akureyri og fara í loftið á morsi.",
+      "authors": [
+        {
+          "name": "Arngrímur Jóhannesson",
+          "callsign": "TF5AD",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [],
+      "callsigns": [
+        "TF5AD",
+        "VP8HDM"
+      ],
+      "tags": [
+        "ferðasaga",
+        "Suðurskautslandið",
+        "Falklandseyjar",
+        "sigling",
+        "Akureyri"
+      ],
+      "pdf_page_start": 32,
+      "pdf_page_end": 33,
+      "printed_page_start": 32,
+      "confidence": "high",
+      "notes": "Textinn er skrifaður í þriðju persónu, líklega af ritstjóra upp úr tölvupósti og myndum Arngríms."
+    },
+    {
+      "title": "Félagsmerki í fjörutíu ár",
+      "title_inferred": false,
+      "type": "saga",
+      "summary": "Saga félagsmerkis ÍRA, sem Kristján Benediktsson TF3KB teiknaði upp á nýtt og birtist í 1. tbl. CQ TF 1981, eftir umræðu frá 1976 sem Guðjón Einarsson TF3AC beitti sér fyrir. Merkið er tígullaga í tveimur útgáfum. Vilhjálmur Ívar Sigurjónsson TF3VS gerði stafræna útgáfu um 1998.",
+      "authors": [
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Kristján Benediktsson",
+          "callsign": "TF3KB"
+        },
+        {
+          "name": "Guðjón Einarsson",
+          "callsign": "TF3AC"
+        },
+        {
+          "name": "Vilhjálmur Ívar Sigurjónsson",
+          "callsign": "TF3VS"
+        }
+      ],
+      "callsigns": [
+        "TF3JB",
+        "TF3KB",
+        "TF3AC",
+        "TF3VS"
+      ],
+      "tags": [
+        "félagsmerki",
+        "ÍRA",
+        "saga"
+      ],
+      "pdf_page_start": 34,
+      "pdf_page_end": 34,
+      "printed_page_start": 34,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "DX sambönd og öflun staðfestinga",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Ráð um að ná DX samböndum og fá þau staðfest: hlusta vel, nota netið og þyrpingu, og leiðirnar fimm til staðfestinga (LoTW, direct, OQRS, QSL manager og QSL bureau). Einnig ráð um frágang QSL korta og bréfa sem send eru beint, og um rafrænar staðfestingar á móti pappírskortum.",
+      "authors": [
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Ingi Sveinsson",
+          "callsign": "TF3SV"
+        },
+        {
+          "name": "Lakovos Kutlumusian",
+          "callsign": "SV2RSG"
+        },
+        {
+          "name": null,
+          "callsign": "SV1RP"
+        }
+      ],
+      "callsigns": [
+        "TF3JB",
+        "TF3SV",
+        "SV2RSG",
+        "SV1RP"
+      ],
+      "tags": [
+        "DX",
+        "QSL",
+        "LoTW",
+        "OQRS",
+        "staðfestingar",
+        "DXCC"
+      ],
+      "pdf_page_start": 35,
+      "pdf_page_end": 36,
+      "printed_page_start": 35,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "SYLRA 2022 í Finnlandi",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Ráðstefna SYLRA, samtaka skandinavískra radíóamatörkvenna, verður í Turku í Finnlandi 18.–21. ágúst 2022 eftir frestun vegna Covid. Sagt frá borginni og dagskrá: skoðunarferð í Aboa Vetus, SYLRA-fundur, sigling til Naantali og viðaukaferð til eyjarinnar Katanpää þar sem starfrækt verður amatörstöð.",
+      "authors": [
+        {
+          "name": "Anna Henriksdóttir",
+          "callsign": "TF3VB",
+          "role": "höfundur"
+        },
+        {
+          "name": "Vala Dröfn Hauksdóttir",
+          "callsign": "TF3VD",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Gregor IX",
+          "callsign": null
+        },
+        {
+          "name": "Alexander I",
+          "callsign": null
+        }
+      ],
+      "callsigns": [
+        "TF3VB",
+        "TF3VD"
+      ],
+      "tags": [
+        "SYLRA",
+        "YL",
+        "Finnland",
+        "Turku",
+        "ráðstefna"
+      ],
+      "pdf_page_start": 37,
+      "pdf_page_end": 37,
+      "printed_page_start": 37,
+      "confidence": "high",
+      "notes": "Gregor IX páfi og Alexander I Rússakeisari nefndir í sögu Turku."
+    },
+    {
+      "title": "HF sendimagnarar, lampar eða transistorar?",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Borin eru saman HF magnarar með lampa og transistora í útgangi, kostir og gallar hvors. Varað við að senda stafrænar mótanir eins og FT8 á fullu afli með lampasendi; lækka þarf afl svo lamparnir vinni línulega. Vitnað í grein TF3JB um IMD tölur og RF magnara.",
+      "authors": [
+        {
+          "name": "Ari Þórólfur Jóhannesson",
+          "callsign": "TF1A",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB"
+        }
+      ],
+      "callsigns": [
+        "TF1A",
+        "TF3JB"
+      ],
+      "tags": [
+        "magnari",
+        "lampar",
+        "transistorar",
+        "IMD",
+        "FT8",
+        "HF"
+      ],
+      "pdf_page_start": 38,
+      "pdf_page_end": 38,
+      "printed_page_start": 38,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Minning úr félagsstarfinu",
+      "title_inferred": false,
+      "type": "saga",
+      "summary": "Sigurður R. Jakobsson TF3CW virkjaði TF3W í ARRL DX keppninni á morsi 18.–19. febrúar 2012. Margir félagsmenn hjálpuðu við uppsetningu loftneta, m.a. Vilhjálmur Þór Kjartansson TF3DX sem hannaði aðlögun við „L loftnet á hvolfi“ fyrir 160 metra.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Sigurður R. Jakobsson",
+          "callsign": "TF3CW"
+        },
+        {
+          "name": "Vilhjálmur Þór Kjartansson",
+          "callsign": "TF3DX"
+        },
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB"
+        }
+      ],
+      "callsigns": [
+        "TF3CW",
+        "TF3DX",
+        "TF3JB",
+        "TF3W"
+      ],
+      "tags": [
+        "ARRL DX",
+        "keppni",
+        "loftnet",
+        "160 m",
+        "CW"
+      ],
+      "pdf_page_start": 38,
+      "pdf_page_end": 38,
+      "printed_page_start": 38,
+      "confidence": "high",
+      "notes": "Stutt rammagrein með mynd (ljósmynd TF3JB)."
+    },
+    {
+      "title": "Viðurkenningar radíóamatöra",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Kynning á WAJA (Worked All Japan Prefectures) viðurkenningu JARL: staðfest samband við öll 47 stjórnsýslusvæði Japans. FT8 og batnandi skilyrði í sólblettalotu 25 auðvelda hana. JARL tekur ekki LoTW en eQSL; kostnaður ¥2000. Að minnsta kosti tveir íslenskir radíóamatörar hafa náð henni.",
+      "authors": [
+        {
+          "name": "Brynjólfur Jónsson",
+          "callsign": "TF5B",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": null,
+          "callsign": "AE0Q"
+        }
+      ],
+      "callsigns": [
+        "TF5B",
+        "AE0Q"
+      ],
+      "tags": [
+        "viðurkenningar",
+        "WAJA",
+        "Japan",
+        "JARL",
+        "FT8"
+      ],
+      "pdf_page_start": 39,
+      "pdf_page_end": 39,
+      "printed_page_start": 39,
+      "confidence": "high",
+      "notes": "AE0Q ritað AEØQ í texta (myndrétthafi)."
+    },
+    {
+      "title": "Íslenskir radíóamatörar; starfstímabilið 2021/22 – Fundur nr. 7 í stjórn ÍRA",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Fundargerð 7. stjórnarfundar ÍRA 18. janúar 2022: innkomin erindi, ársreikningur 2021, undirbúningur aðalfundar og námskeiðs til amatörprófs, útgáfumál, gjafir frá ORG ehf. og SRAL, endurnýjuð heimild á 1850–1900 kHz, ljósnet í Skeljanesi, TF3YOTA í YOTA mánuði og björgun loftnetsturns TF3IRA 12.–16. janúar.",
+      "authors": [
+        {
+          "name": "Guðmundur Sigurðsson",
+          "callsign": "TF3GS",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB"
+        },
+        {
+          "name": "Óskar Sverrisson",
+          "callsign": "TF3DC"
+        },
+        {
+          "name": "Jón Björnsson",
+          "callsign": "TF3PW"
+        },
+        {
+          "name": "Georg Kulp",
+          "callsign": "TF3GZ"
+        },
+        {
+          "name": "Sæmundur E. Þorsteinsson",
+          "callsign": "TF3UA"
+        },
+        {
+          "name": "Heimir Konráðsson",
+          "callsign": "TF1EIN"
+        },
+        {
+          "name": "Benedikt Sveinsson",
+          "callsign": "TF3T"
+        },
+        {
+          "name": "Luca Clary",
+          "callsign": "IW7EEQ"
+        },
+        {
+          "name": "Hans Konrad Kristjánsson",
+          "callsign": "TF3FG"
+        },
+        {
+          "name": "Vilhjálmur Í. Sigurjónsson",
+          "callsign": "TF3VS"
+        },
+        {
+          "name": "Oddur Helgason",
+          "callsign": null
+        },
+        {
+          "name": "Elín Sigurðardóttir",
+          "callsign": "TF2EQ"
+        },
+        {
+          "name": "Sigurður Harðarson",
+          "callsign": "TF3WS"
+        },
+        {
+          "name": "Henry A. Hálfdánarson",
+          "callsign": "TF3HRY"
+        },
+        {
+          "name": "Þórður Adolfsson",
+          "callsign": "TF3DT"
+        }
+      ],
+      "callsigns": [
+        "TF3GS",
+        "TF3JB",
+        "TF3DC",
+        "TF3PW",
+        "TF3GZ",
+        "TF3UA",
+        "TF1EIN",
+        "TF3T",
+        "IW7EEQ",
+        "TF3FG",
+        "TF3VS",
+        "TF2EQ",
+        "TF3WS",
+        "TF3HRY",
+        "TF3DT",
+        "TF3IRA",
+        "TF3YOTA"
+      ],
+      "tags": [
+        "stjórnarfundur",
+        "fundargerð",
+        "aðalfundur",
+        "loftnet",
+        "YOTA",
+        "160 m"
+      ],
+      "pdf_page_start": 40,
+      "pdf_page_end": 42,
+      "printed_page_start": 40,
+      "confidence": "high",
+      "notes": "Fundargerð rituð af Guðmundi Sigurðssyni TF3GS, ritara. Nöfn TF3DC og TF1EIN fyllt inn úr öðrum stöðum í blaðinu."
+    },
+    {
+      "title": "Loftnetsgreinir til útláns",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "ÍRA lánar félagsmönnum MFJ-269 loftnetsgreini (1,8–170 MHz og 415–470 MHz) í viku í senn, frá fimmtudegi til fimmtudags. Lýst búnaði tækisins og mælingum sem hægt er að gera á loftnetum, sýndarviðnámi og fæðilínum.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": [
+        "loftnetsgreinir",
+        "MFJ-269",
+        "útlán",
+        "mælitæki"
+      ],
+      "pdf_page_start": 42,
+      "pdf_page_end": 42,
+      "printed_page_start": 42,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Helstu DX keppnir 2022; mars-júní",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Tafla yfir helstu alþjóðlegar DX keppnir mars–júní 2022 með dagsetningu, tíma, mótun, böndum og skilaboðum fyrir TF stöðvar, m.a. ARRL DX SSB, Russian DX, CQ WW WPX SSB og CW, SP DX, Helvetia, ARI og All Asian DX.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": [
+        "keppni",
+        "DX",
+        "keppnisdagatal",
+        "CW",
+        "SSB",
+        "RTTY"
+      ],
+      "pdf_page_start": 43,
+      "pdf_page_end": 43,
+      "printed_page_start": 43,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Friedrichshafen Ham Radio – Dayton Hamvention – Tokyo Hamfair 2022",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Líkur eru á að þrjár stærstu sýningar radíóamatöra verði haldnar 2022: Dayton Hamvention 20.–22. maí, Ham Radio í Friedrichshafen í júní og Tokyo Ham Fair 1.–2. október.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": [
+        "sýningar",
+        "Friedrichshafen",
+        "Dayton Hamvention",
+        "Tokyo Ham Fair"
+      ],
+      "pdf_page_start": 43,
+      "pdf_page_end": 43,
+      "printed_page_start": 43,
+      "confidence": "high",
+      "notes": "Stutt rammagrein. Dagsetning Friedrichshafen prentuð „24.-24. júní“ (líklega 24.–26. júní)."
+    },
+    {
+      "title": "DXCC skráning TF kallmerkja",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Tafla yfir TF kallmerki með virka DXCC skráningu hjá ARRL 15.3.2022, raðað eftir fjölda staðfestra eininga (DXCC Mixed); TF3Y efstur með 344 og sá eini á heiðurslista. Taldir handhafar 5BDXCC og DXCC Challenge, auk kallmerkja með óvirka skráningu, m.a. TF3SV (349 einingar).",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Yngvi Harðarson",
+          "callsign": "TF3Y"
+        },
+        {
+          "name": "Óskar Sverrisson",
+          "callsign": "TF3DC"
+        },
+        {
+          "name": null,
+          "callsign": "TF4M"
+        },
+        {
+          "name": null,
+          "callsign": "TF8GX"
+        },
+        {
+          "name": "Brynjólfur Jónsson",
+          "callsign": "TF5B"
+        },
+        {
+          "name": "Georg Magnússon",
+          "callsign": "TF2LL"
+        },
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB"
+        },
+        {
+          "name": null,
+          "callsign": "TF3SG"
+        },
+        {
+          "name": "Vilhjálmur Í. Sigurjónsson",
+          "callsign": "TF3VS"
+        },
+        {
+          "name": null,
+          "callsign": "TF1DT"
+        },
+        {
+          "name": "Gísli Ófeigsson",
+          "callsign": "TF3G"
+        },
+        {
+          "name": "Ari Þórólfur Jóhannesson",
+          "callsign": "TF1A"
+        },
+        {
+          "name": "Mathías Hagvaag",
+          "callsign": "TF3MH"
+        },
+        {
+          "name": "Einar Kjartansson",
+          "callsign": "TF3EK"
+        },
+        {
+          "name": "Ingi Sveinsson",
+          "callsign": "TF3SV"
+        },
+        {
+          "name": null,
+          "callsign": "TF3IM"
+        },
+        {
+          "name": null,
+          "callsign": "TF2WLC"
+        },
+        {
+          "name": null,
+          "callsign": "TF3AR"
+        },
+        {
+          "name": null,
+          "callsign": "TF3EA"
+        },
+        {
+          "name": null,
+          "callsign": "TF3SF"
+        },
+        {
+          "name": null,
+          "callsign": "TF3ZM"
+        },
+        {
+          "name": null,
+          "callsign": "TF5TP"
+        }
+      ],
+      "callsigns": [
+        "TF3Y",
+        "TF3DC",
+        "TF4M",
+        "TF8GX",
+        "TF5B",
+        "TF2LL",
+        "TF3JB",
+        "TF3SG",
+        "TF3VS",
+        "TF1DT",
+        "TF3G",
+        "TF1A",
+        "TF3MH",
+        "TF3EK",
+        "TF3SV",
+        "TF3IM",
+        "TF2WLC",
+        "TF3AR",
+        "TF3EA",
+        "TF3SF",
+        "TF3ZM",
+        "TF5TP",
+        "TF3IRA"
+      ],
+      "tags": [
+        "DXCC",
+        "ARRL",
+        "viðurkenningar",
+        "Honor Roll",
+        "DX"
+      ],
+      "pdf_page_start": 44,
+      "pdf_page_end": 44,
+      "printed_page_start": 44,
+      "confidence": "high",
+      "notes": "Aðeins kallmerki í töflunni; nöfn fyllt inn þar sem blaðið tengir þau annars staðar. Textalag töflunnar er sundurlaust og dálkar óljósir. TF3SV, TF3AR, TF3EA, TF3SF, TF3ZM og TF5TP merktir SK (látnir)."
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "issue": "1999-c17-03",
+  "pages": [1, 16],
+  "issue_meta": {
+    "date_text": "3. tbl. 17. árg. 1999, júlí",
+    "month": 7,
+    "editors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW"}],
+    "note": "Forsíðumynd af hraundranga með textanum „Þessi gæti verið úr Mývatnssveitinni. Er ekki upplagt að strengja loftnet í svona hraundranga í útileikunum“; engir nafngreindir á myndinni. Dagbókareyðublað, samantektarblað og QTH-reitakort útileikanna fylgja (bls. 9–11)."
+  },
+  "officials": [
+    {"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "formaður", "role_text": "formaður", "year": 1999, "year_end": 2000, "source": "haus", "page": 1},
+    {"name": "Heimir S. Jónsson", "callsign": "TF3TXT", "role": "varaformaður", "role_text": "varaformaður", "year": 1999, "year_end": 2000, "source": "haus", "page": 1},
+    {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS", "role": "ritari", "role_text": "ritari", "year": 1999, "year_end": 2000, "source": "haus", "page": 1},
+    {"name": "Guðjón H. Egilsson", "callsign": "TF3WOT", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 1999, "year_end": 2000, "source": "haus", "page": 1},
+    {"name": "Bjarni Sverrisson", "callsign": "TF3GB", "role": "QSL-stjóri", "role_text": "QSL Manager", "year": 1999, "year_end": 2000, "source": "haus", "page": 1},
+    {"name": "Friðrik Kristjánsson", "callsign": "TF3FK", "role": "varamaður", "role_text": "varamaður", "year": 1999, "year_end": 2000, "source": "haus", "page": 1},
+    {"name": "Halldór Christensen", "callsign": "TF3GC", "role": "varamaður", "role_text": "varamaður", "year": 1999, "year_end": 2000, "source": "haus", "page": 1},
+    {"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "ritstjóri", "role_text": "ritstjóri CQ TF", "year": 1999, "year_end": null, "source": "haus", "page": 1},
+    {"name": "Jón Sigurðsson", "callsign": "TF3JS", "role": "ritari", "role_text": "ritari", "year": 1968, "year_end": null, "source": "grein", "page": 4}
+  ],
+  "review": [
+    {"page": 1, "kind": "ósamræmi", "text": "Í haus er ritarinn Vilhjálmur Í. Sigurjónsson skráður TF3VST, en fundargerðir (bls. 3, 14), greinin „OHR 100 A QRP“ og Fréttir (bls. 16) nota TF3VS. Skráð TF3VST í embættaskrá og TF3VS í greinum; er þetta sami maður?"},
+    {"page": 4, "kind": "óvíst", "text": "Minningargreinin um Jón Sigurðsson TF3JS segir hann hafa verið kjörinn endurskoðandi ÍRA „fljótlega eftir inngöngu“ (1964) en ártalið er ekki gefið; það embætti er því ekki skráð. Hvaða ár var hann endurskoðandi?"},
+    {"page": 4, "kind": "óvíst", "text": "Minningargreinin um TF3JS er undirrituð „de TF3JA“; nafnið Jón Þóroddur er sótt í pistil formanns á bls. 2."}
+  ],
+  "articles": [
+    {
+      "title": "Frá formanni",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Formaður segir frá námskeiði vetrarins: af um 20 þátttakendum fóru 11 í próf með nýju fyrirkomulagi (40% gaf nýliðapróf, 60% A/T) og 9 náðu A/T árangri. Nemendur smíðuðu QRP-sendinn ELMER 101 undir umsjón TF3JA og Háskóli Íslands lánaði húsnæði og mælitæki. Hvatt er til þátttöku í útileikunum og vitahelginni.",
+      "authors": [{"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Jón Þóroddur", "callsign": "TF3JA"},
+        {"name": "Axel", "callsign": "TF3AX"},
+        {"name": null, "callsign": "TF3KB"}
+      ],
+      "callsigns": ["TF3HP", "TF3JA", "TF3AX", "TF3KB"],
+      "tags": ["námskeið", "próf", "smíði", "QRP", "Þróttheimar", "útileikar", "vitahelgi"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Höfundarnafn fyllt út úr haus (undirritað TF3HP)."
+    },
+    {
+      "title": "Hell frá Hell",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "LA1K tók þátt í alþjóðlegu Hell-keppninni í október 1997, í þetta sinn frá þorpinu Hell í Þrændalögum nálægt Værnes-flugvelli Þrándheims. Sagt frá QSL-korti leiðangursins „HELL GODS - EXPEDITION“ og uppruna nafnsins Hell.",
+      "authors": [{"name": null, "callsign": "TF5SJ", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF5SJ", "LA0BX", "LA1K"],
+      "tags": ["Hellschreiber", "QSL", "keppni", "Noregur"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Undirritað „73 de TF5SJ/LA0BX“; nafn höfundar kemur ekki fram."
+    },
+    {
+      "title": "Fundargerðir stjórnarfunda",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Fundargerðir stjórnarfunda 4. maí og 2. júní 1999: fundargerðabók 1953–1970 fundin, umsagnir um kallmerkjaumsóknir (TF2AX, hópstöð TF8GX í Vestmannaeyjum, TF8RX Radíóklúbbs Reykjaness), gestaleyfi, viðurkenningarskjal fyrir morspróf, húsnæðismál og ÍTR, Knarrarósvitaferð, hugmynd að punktakerfi til leyfisframgangs og IOTA-ferð í Viðey.",
+      "authors": [{"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Ómar Einarsson", "callsign": null},
+        {"name": null, "callsign": "TF3AX"},
+        {"name": "Guðlaugur Jónsson", "callsign": "TF8GX"},
+        {"name": "Ulrich Von Aswegen", "callsign": null},
+        {"name": null, "callsign": "TF6RXN"},
+        {"name": "Guðjón H. Egilsson", "callsign": "TF3WOT"},
+        {"name": "Heimir S. Jónsson", "callsign": "TF3TXT"},
+        {"name": null, "callsign": "TF3KB"},
+        {"name": "Bruce Perens", "callsign": null},
+        {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GB"}
+      ],
+      "callsigns": ["TF3VS", "TF3AX", "TF2AX", "TF8GX", "TF7X", "TF7GX", "TF8RX", "TF6RXN", "TF3WOT", "TF3TXT", "TF3KB", "TF3HP", "TF3GB"],
+      "tags": ["stjórnarfundur", "kallmerki", "félagsaðstaða", "IOTA", "Viðey", "Knarrarósviti", "Póst- og fjarskiptastofnun"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 14,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Framhald á bls. 14. Í textalaginu á bls. 3 er röð liða rugluð (niðurlag 6. liðar og 7. liður birtast á undan 1. lið). Ritari undirritar TF3VS; nafnið úr haus."
+    },
+    {
+      "title": "TF3JS þagnaður lykill – silent key",
+      "title_inferred": false,
+      "type": "minning",
+      "summary": "Minningarorð um Jón Sigurðsson TF3JS, sem gekk í ÍRA 1964, var endurskoðandi félagsins og ritari í stjórn frá janúar 1968 uns hann fór til starfa hjá Sameinuðu þjóðunum í Sviss, þar sem hann stýrði stöðinni 4U1ITU 1968–70. Síðastliðinn vetur kenndi hann á námskeiði fyrir verðandi amatöra.",
+      "authors": [{"name": "Jón Þóroddur", "callsign": "TF3JA", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Jón Sigurðsson", "callsign": "TF3JS"},
+        {"name": "Richard Baldwin", "callsign": null}
+      ],
+      "callsigns": ["TF3JA", "TF3JS", "4U1ITU"],
+      "tags": ["minning", "silent key", "ITU", "Sviss", "ARRL"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Námskeið – smíðaverkefni – amatörismi",
+      "title_inferred": false,
+      "type": "námskeið",
+      "summary": "TF3JA boðar ný námskeið frá 1. október til 31. janúar (fræðilegt, mors- og smíðanámskeið) í Þróttheimum og á netinu og óskar eftir tillögum. Hann gagnrýnir deyfð íslenskra amatöra, spáir að amatörismi líði undir lok innan fimm ára ef ekkert breytist og stingur upp á uppákomum eins og refaveiðum og QRP-keppnum af fjallatoppum.",
+      "authors": [{"name": "Jón Þóroddur", "callsign": "TF3JA", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3JA"],
+      "tags": ["námskeið", "smíði", "mors", "próf", "refaveiðar", "QRP"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "OHR 100 A QRP",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Höfundur segir frá smíði 5 W QRP CW-tækisins OHR 100A fyrir 20 m frá Oak Hills Research: eiginleikum (VFO, RIT, stillanleg kristalsía), samsetningu og stillingu sveifluvaka og útgangsafls. Í ramma er lýst einföldum RF-aflmæli með 50 ohma álagi og germaníumdíóðu.",
+      "authors": [{"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Doug DeMaw", "callsign": "W1FB"},
+        {"name": "Dick Witzke", "callsign": "KE8KL"},
+        {"name": "Marshall Emm", "callsign": "N1FN"}
+      ],
+      "callsigns": ["TF3VS", "W1FB", "KE8KL", "N1FN"],
+      "tags": ["QRP", "smíði", "CW", "20 m", "sendir", "aflmælir"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 14,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Framhald á bls. 14. Undirritað „72, de TF3VS“; nafnið úr haus."
+    },
+    {
+      "title": "TF útileikarnir 1999",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Reglur TF-útileikanna um verslunarmannahelgina 31. júlí–2. ágúst 1999: þátttökutímabil, skilaboð og QTC, fullgild QSO, bönd, punktar, margfaldarar (M1–M3), flokkar og skil dagbóka til ÍRA fyrir 1. október. Minnt á innanlandstíðnina 3633 kHz.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["útileikar", "keppni", "reglur", "QTH-lokator", "80 m"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 11,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": "Radíódagbókareyðublað (bls. 9), samantektarblað (bls. 10) og kort af QTH-reitum Íslands, „Í hvaða reit ert þú“ (bls. 11), fylgja."
+    },
+    {
+      "title": "Radíóamatörar",
+      "title_inferred": false,
+      "type": "saga",
+      "summary": "Kynningargrein formanns um ÍRA, stofnað 14. ágúst 1946: fyrsta senditæki smíðað á Seyðisfirði 1913, fyrsta reglugerðin 1946, gervitungl og MIR, endurvarpar og neyðarfjarskipti fyrir Almannavarnir. Boðuð nýliðanámskeið og A/T-námskeið með kynningarfundi í Þróttheimum 4. febrúar.",
+      "authors": [{"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Þorsteinn Gíslason", "callsign": null},
+        {"name": "Friðbjörn Aðalsteinsson", "callsign": null}
+      ],
+      "callsigns": ["TF3HP"],
+      "tags": ["saga ÍRA", "kynning", "námskeið", "neyðarfjarskipti", "endurvarpar", "Morgunblaðið"],
+      "pdf_page_start": 12,
+      "pdf_page_end": 12,
+      "printed_page_start": 12,
+      "confidence": "high",
+      "notes": "Greinin birtist áður í Morgunblaðinu fyrr á árinu (athugasemd ritstjóra)."
+    },
+    {
+      "title": "Stafrænar sendingar",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Kynning á stafrænu mótununum PSK31 og Hellschreiber. PSK31 (SP9VRC, G3PLX) þarf aðeins stöðugan sendi og tölvu með hljóðkorti, virkni um 14070 kHz. Saga Hell frá Rudolf Hell um 1930, endurvakning amatöra 1976 og reynsla höfundar frá 1988; með forriti IZ8BLY eru nú yfir 400 amatörar virkir á Hell, mest á 14061 kHz.",
+      "authors": [{"name": null, "callsign": "TF5SJ", "role": "höfundur"}],
+      "mentioned": [
+        {"name": null, "callsign": "SP9VRC"},
+        {"name": "Peter Martinez", "callsign": "G3PLX"},
+        {"name": "Rudolf Hell", "callsign": null},
+        {"name": null, "callsign": "PA0AOB"},
+        {"name": null, "callsign": "PA0CX"},
+        {"name": null, "callsign": "PA3CTL"},
+        {"name": null, "callsign": "DL1OY"},
+        {"name": "Nino", "callsign": "IZ8BLY"},
+        {"name": "Murray", "callsign": "ZL1BPU"}
+      ],
+      "callsigns": ["TF5SJ", "LA0BX", "SP9VRC", "G3PLX", "PA0AOB", "PA0CX", "PA3CTL", "DL1OY", "IZ8BLY", "ZL1BPU"],
+      "tags": ["PSK31", "Hellschreiber", "stafrænar sendingar", "hljóðkort", "hugbúnaður", "20 m"],
+      "pdf_page_start": 13,
+      "pdf_page_end": 13,
+      "printed_page_start": 13,
+      "confidence": "high",
+      "notes": "Undirritað „73 de TF5SJ/LA0BX“; nafn höfundar kemur ekki fram."
+    },
+    {
+      "title": "Málhreinsun",
+      "title_inferred": false,
+      "type": "annað",
+      "summary": "Hugleiðing um íslensk tækniorð í amatörmáli í stað enskuslettna, þrjár leiðir við orðasmíð (tökuorð, þýðingar, endurvakin orð eins og sími og nóri) og hvatning til lesenda um að senda tillögur að þýðingum á orðum eins og tuner, beam, yagi og quad.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["íslenskt mál", "nýyrði", "íðorð"],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "printed_page_start": 15,
+      "confidence": "high",
+      "notes": "Endurbirt úr Fréttabréfi ÍRA, 1. árg. 2. tbl., apríl 1979."
+    },
+    {
+      "title": "Feld Hell",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Skýring á algengustu útgáfu Hellschreiber, Feld Hell: hver bókstafur tekur 400 ms, merkin raðast í dálka og hver stafur er skrifaður tvisvar svo ein lína verður alltaf læsileg. Hell þolir talsverðar truflanir. Myndir úr SARTG NEWS.",
+      "authors": [{"name": null, "callsign": "TF5SJ", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF5SJ", "LA0BX"],
+      "tags": ["Hellschreiber", "stafrænar sendingar"],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "printed_page_start": 15,
+      "confidence": "high",
+      "notes": "Undirritað „73 de TF5SJ/LA0BX“."
+    },
+    {
+      "title": "Fréttir",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Stuttar fréttir: fyrirhuguð ferð í Viðey síðustu helgina í júlí til að fá IOTA-númer, ARRL-handbókin 1999 til sölu hjá ritara, nýstofnaður Radíóklúbbur Reykjaness (TF8RX), Bandaríkin og Kanada í CEPT-samstarf, Knarrarósvitaferð á vitahelginni 21.–22. ágúst, QSL-ROUTES 1999 á geisladiski og skilafrestur efnis í næsta blað.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
+        {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS"},
+        {"name": "Guðlaugur K. Jónsson", "callsign": "TF8GX"},
+        {"name": "Sigurður Smári Hreinsson", "callsign": "TF8SM"}
+      ],
+      "callsigns": ["TF3HP", "TF3VS", "TF8GX", "TF8SM", "TF8RX"],
+      "tags": ["IOTA", "Viðey", "Radíóklúbbur Reykjaness", "CEPT", "vitahelgi", "Knarrarósviti", "QSL"],
+      "pdf_page_start": 16,
+      "pdf_page_end": 16,
+      "printed_page_start": 16,
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

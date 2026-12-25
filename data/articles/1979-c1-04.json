@@ -1,0 +1,112 @@
+{
+  "issue": "1979-c1-04",
+  "pages": [1, 4],
+  "issue_meta": {
+    "date_text": "1. árg. 4. tbl. 1979, júní",
+    "month": 6,
+    "editors": [{"name": "Kristinn Andersen", "callsign": "TF3KX"}],
+    "note": "Fréttabréfið er þynnra en venjulega vegna próflesturs ritstjóra."
+  },
+  "officials": [
+    {"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður",
+     "year": 1979, "year_end": null, "source": "haus", "page": 4},
+    {"name": null, "callsign": "TF3AC", "role": "QSL-stjóri", "role_text": "QSL-mgr.",
+     "year": 1979, "year_end": null, "source": "grein", "page": 1},
+    {"name": "Yngvi Harðarson", "callsign": "TF3YH", "role": "annað", "role_text": "umsjón DX-frétta fréttabréfsins",
+     "year": 1979, "year_end": null, "source": "grein", "page": 1}
+  ],
+  "review": [
+    {
+      "page": null,
+      "kind": "ólæsilegt",
+      "text": "Nokkur DX-kallmerki eru of brengluð til að lesa og var sleppt: „M1D“, „JY1“, „OH2BP/OH^“."
+    },
+    {
+      "page": 1,
+      "kind": "óvíst",
+      "text": "„Norðlingar…“ er frásögn ritstjóra af bréfi frá Óskari, TF5DC; Óskar er skráður höfundur."
+    },
+    {
+      "page": null,
+      "kind": "óvíst",
+      "text": "TF3AC er skráður QSL-stjóri og TF3YH umsjónarmaður DX-frétta út frá stuttum tilvísunum („QSL-mgr.“). Er það rétt?"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Frá ritstjóra",
+      "title_inferred": true,
+      "type": "leiðari",
+      "summary": "Ritstjóri skýrir að blaðið sé þunnt vegna prófa sinna og tilkynnir að Yngvi Harðarson, TF3YH, einn virkasti DX-maður landsins og sá sem sendi flest QSL-kort sl. ár skv. TF3AC, sjái framvegis um DX-fréttirnar.",
+      "authors": [{"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "höfundur"}],
+      "mentioned": [{"name": "Yngvi Harðarson", "callsign": "TF3YH"}, {"name": null, "callsign": "TF3AC"}],
+      "callsigns": ["TF3KX", "TF3YH", "TF3AC"],
+      "tags": ["fréttabréf", "DX", "QSL"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": 1,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Norðlingar láta sitt ekki eftir liggja",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Útdráttur úr bréfi Óskars, TF5DC, fyrir hönd ÍRA-manna á Norðurlandi: fréttir af virkni TF5TP, TF5GWN, TF5BWN og hlustandans TF5-002, skilyrðum á Akureyri (gott til Japans, slæmt til USA), andstöðu við nýja kallsvæðaskiptingu og áhuga á 160 m og RTTY.",
+      "authors": [{"name": "Óskar", "callsign": "TF5DC", "role": "höfundur"}],
+      "mentioned": [{"name": "Tóti", "callsign": "TF5TP"}, {"name": "Daddi", "callsign": "TF5GWN"}, {"name": "Billi", "callsign": "TF5BWN"}, {"name": "Tóti (yngri)", "callsign": null}],
+      "callsigns": ["TF5DC", "TF5TP", "TF5GWN", "TF5BWN", "TF5-002"],
+      "tags": ["Norðurland", "Akureyri", "DX", "skilyrði", "kallsvæði", "160 m", "RTTY"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 2,
+      "printed_page_start": 1,
+      "confidence": "medium",
+      "notes": "Ritstjóri endursegir bréf TF5DC; Óskar skráður höfundur sem bréfritari. Tóti yngri er hlustandi TF5-002."
+    },
+    {
+      "title": "Umræðukvöld og heimsókn í TF3ALU",
+      "title_inferred": true,
+      "type": "félagsstarf",
+      "summary": "Umræðu- og fræðslukvöld ÍRA hafa verið vel sótt (20–30 manns) með erindum um fæðilínur, loftnet og bylgjuútbreiðslu, m.a. frá Villa, TF3DX, og Kristjáni, TF3KB. Klúbbstöðin TF3ALU í Straumsvík var heimsótt 19. maí.",
+      "authors": [],
+      "mentioned": [{"name": "Villi", "callsign": "TF3DX"}, {"name": "Kristján", "callsign": "TF3KB"}],
+      "callsigns": ["TF3DX", "TF3KB", "TF3ALU"],
+      "tags": ["fræðslukvöld", "fyrirlestrar", "loftnet", "bylgjuútbreiðsla", "Straumsvík", "TF3ALU"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Óundirritað, líklega eftir ritstjóra."
+    },
+    {
+      "title": "DX fréttir",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Óstöðug skilyrði í maí, góð á 40 og 80 m til Ameríku. Listi yfir heyrðar DX-stöðvar eftir böndum og tegund sendinga, fréttir af DX-leiðöngrum OE6XG/A á Abu Ail og SV0AA/5 á Ródos (Tylftaeyjum) og 3A2HB, og dagsetning CQ WW WPX CW keppninnar 26.–27. maí.",
+      "authors": [{"name": "Yngvi Harðarson", "callsign": "TF3YH", "role": "höfundur"}],
+      "mentioned": [{"name": null, "callsign": "SV0AA"}, {"name": null, "callsign": "K5VT"}, {"name": null, "callsign": "WA3HUP"}],
+      "callsigns": ["TF3YH", "ZD8RG", "ZP5EC", "SV0AA", "YV5ANS", "PY7CPC", "ZL5MC", "VR3AH", "KC6GF", "3A2HB", "VP8QG", "CO2PY", "OA2CD", "KH6DX", "OE6XG", "OH2BP", "CN8CY", "TY9ER", "WA3HUP", "SV0WTT", "K5VT", "M1D", "JY1"],
+      "tags": ["DX", "skilyrði", "DX-leiðangur", "CQ WW WPX", "QSL", "10 m"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "medium",
+      "notes": "Textalag skemmt í kallmerkjalista: 'M1D', 'JY1' og 'OH2BP/OH^' óljós (sleppt eða leiðrétt). SV0AA/3 og SV0AA/5 bæði nefnd í texta. Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-039): M1D (San Marínó) og JY1 (Hussein Jórdaníukonungur) eru gild kallmerki; „OH2BP/OH^“ er OH2BP/OH0."
+    },
+    {
+      "title": "Amatörprófin",
+      "title_inferred": true,
+      "type": "námskeið",
+      "summary": "Tilkynning um amatörpróf: A/T-próf 7. júní að Sölvhólsgötu 11 og N-próf 9. júní að Dugguvogi 2 í Reykjavík; próf á Akureyri sama dag og C-próf síðar. Búist er við mikilli þátttöku.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": ["TF4-002"],
+      "tags": ["próf", "leyfi", "Akureyri", "Reykjavík"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Í lokin er stutt þakkarorðsending til Fjölritunarstofu Daníels Halldórssonar sem fjölritar blaðið."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "issue": "1980-c2-07",
+  "pages": [1, 8],
+  "issue_meta": {
+    "date_text": "2. árg. 7. tbl. 1980, júlí",
+    "month": 7,
+    "editors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB"}],
+    "note": "Forsíðan er sex myndir (Guðjón Einarsson, TF3AC, tók) frá fyrstu SSTV-samböndunum frá Íslandi: SSTV-skjámyndir („CQ SSTV DE TF3IRA“, „W2GND RRRDE TF3“) og menn við tækin; enginn nafngreindur í myndatexta. Bls. 8 er auglýsing (Yaesu FRG-7 frá Hljóðtækni)."
+  },
+  "officials": [
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 1980, "year_end": null, "source": "haus", "page": 2},
+    {"name": null, "callsign": "TF3CW", "role": "annað", "role_text": "keppnisstjóri ÍRA", "year": 1980, "year_end": null, "source": "grein", "page": 5}
+  ],
+  "review": [
+    {
+      "page": 1,
+      "kind": "ósamræmi",
+      "text": "Fyrstu SSTV-samböndin: atburðurinn er dagsettur „23. júlí“ en fyrsta sambandið „24/6“. Ferðasagan á bls. 7 er undirrituð „TF3SO/TF2HN“; TF2HN er líklega TF3HN."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Fyrstu SSTV-sambönd frá Íslandi",
+      "title_inferred": true,
+      "type": "frásögn",
+      "summary": "Fyrstu SSTV-sendingarnar frá Íslandi fóru fram frá TF3IRA; Guðjón Einarsson, TF3AC, ýtti á takkann en Hermann Karlsson, TF3KC, lánaði búnaðinn (með Apple II tölvu) og stjórnaði honum. Fyrsta fullgilda sambandið var við W2GND kl. 0010 á 14 MHz og náðust sjö sambönd við Bandaríkin; TF3YH var SSB-stjórnandi.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Guðjón Einarsson", "callsign": "TF3AC"}, {"name": "Hermann Karlsson", "callsign": "TF3KC"}, {"name": null, "callsign": "TF3YH"},
+        {"name": "Harry", "callsign": "W2GND"}, {"name": null, "callsign": "W2IZY"}, {"name": null, "callsign": "WA4OAA"}, {"name": null, "callsign": "WA0TTE"},
+        {"name": null, "callsign": "AI1Z"}, {"name": null, "callsign": "WB1ABL"}, {"name": null, "callsign": "WB2PTH"}
+      ],
+      "callsigns": ["TF3IRA", "TF3AC", "TF3KC", "TF3YH", "W2GND", "W2IZY", "WA4OAA", "WA0TTE", "AI1Z", "WB1ABL", "WB2PTH"],
+      "tags": ["SSTV", "TF3IRA", "20 m", "tölvur", "fyrsta samband"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 2,
+      "printed_page_start": 1,
+      "confidence": "medium",
+      "notes": "Dagsetning óljós: textinn segir „23. júlí“ en fyrsta sambandið „24/6“ (líklega 23. júní). Í listanum stendur „W2GHD(Harry)“, líklega sama stöð og W2GND (sést á forsíðumynd). „WA40AA“ lesið sem WA4OAA."
+    },
+    {
+      "title": "Fréttir af félögum",
+      "title_inferred": true,
+      "type": "tilkynning",
+      "summary": "TF3KX og TF3UA eru í sumarvinnu hjá Siemens í Berlín og hafa „sked“ heim frá DL0JS á 14340 kHz; TF3CC er virkur frá Grænlandi. Óskað er upplýsinga um Íslendinga erlendis. TF3AC á 3 QSL-möppur eftir og TF3DX, á leið á miðhálendið með 80 m ferðasendi, biður menn að hlusta á 3525 kHz kl. 1000, 1600 og 2300z.",
+      "authors": [],
+      "mentioned": [
+        {"name": null, "callsign": "TF3KX"}, {"name": null, "callsign": "TF3UA"}, {"name": null, "callsign": "TF3CC"}, {"name": null, "callsign": "LA0BX"},
+        {"name": null, "callsign": "N1TF"}, {"name": null, "callsign": "TF3TZ"}, {"name": null, "callsign": "TF3OJ"}, {"name": "Guðjón Einarsson", "callsign": "TF3AC"},
+        {"name": null, "callsign": "TF3DX"}
+      ],
+      "callsigns": ["TF3KX", "TF3UA", "DL0JS", "TF3CC", "LA0BX", "N1TF", "TF3TZ", "TF3OJ", "TF3AC", "TF3DX"],
+      "tags": ["sked", "Íslendingar erlendis", "80 m", "QSL-möppur", "Grænland"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Þankar um radíóskilyrði – framhald",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Framhald greinar TF3JO um skilyrði: saga af tilraun til sambands við Ástralíu að beiðni G6ZO, spár WWV, sjaldgæf fyrirbæri og að „long path“ merki frá VK/ZL komi oft úr norðvestri. Fjallað er um fading, „diversity reception“ og „selective fading“ og ráðlagt að sýna þolinmæði við QSB.",
+      "authors": [{"name": null, "callsign": "TF3JO", "role": "höfundur"}],
+      "mentioned": [{"name": null, "callsign": "G6ZO"}, {"name": null, "callsign": "TF3KM"}, {"name": null, "callsign": "VK3YN"}],
+      "callsigns": ["TF3JO", "G6ZO", "TF3KM", "VK3YN", "WWV"],
+      "tags": ["skilyrði", "útbreiðsla", "fading", "long path", "WWV"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Fyrri hluti í 6. tbl. 1980. „3km“ túlkað sem TF3KM; VK3YN eftir minni höfundar („að mig minnir“)."
+    },
+    {
+      "title": "Aðrir TF-útileikarnir 1980",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Stjórn ÍRA kynnir reglur annarra TF-útileikanna um verslunarmannahelgina 1980: þrjú þriggja tíma tímabil, skilaboð með RST, QSO-númeri, QTH, loftneti, afli og ER/RA, punktatafla eftir böndum, þrír margfaldarar (kallmerki, kallsvæði, rafmagn), sex flokkar þar á meðal hlustarar. Dagbókum skal skila til TF3CW fyrir 15. september.",
+      "authors": [],
+      "mentioned": [{"name": null, "callsign": "TF3CW"}],
+      "callsigns": ["TF3CW"],
+      "tags": ["útileikar", "keppni", "reglur", "ferðastöðvar", "kallsvæði"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 5,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Dagsetningar í textanum: laugardag 2. ágúst og „sunnudag 5. ágúst“ (líklega prentvilla fyrir 3. ágúst). Punktataflan er rugluð í textalaginu. Kallsvæðaskiptingin á bls. 6 er sér færsla."
+    },
+    {
+      "title": "DX-fréttir",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Listi yfir DX-stöðvar sem heyrst hafa á 14 og 21 MHz á CW og SSB, með tímum (GMT), m.a. ITU-stöðvarnar 8J7ITU og FM7ITU, JY1, JW9QH, VE1AI á Sable-eyju og TF3CC frá Grænlandi.",
+      "authors": [{"name": null, "callsign": "TF3NA", "role": "höfundur"}],
+      "mentioned": [
+        {"name": null, "callsign": "9K2FP"}, {"name": null, "callsign": "A7XM"}, {"name": null, "callsign": "3B9AE"}, {"name": null, "callsign": "8Q7AW"},
+        {"name": null, "callsign": "JW9QH"}, {"name": null, "callsign": "VP9HK"}, {"name": null, "callsign": "AP5HQ"}, {"name": null, "callsign": "HH6BG"},
+        {"name": null, "callsign": "KG4KK"}, {"name": null, "callsign": "VP8NY"}, {"name": null, "callsign": "VE1AI"}, {"name": null, "callsign": "TF3CC"},
+        {"name": null, "callsign": "HZ1HZ"}, {"name": null, "callsign": "4S7FG"}, {"name": null, "callsign": "CP8AL"}, {"name": null, "callsign": "PW8AL"},
+        {"name": null, "callsign": "SV0AW"}, {"name": null, "callsign": "N4ADJ"}, {"name": null, "callsign": "AH2E"}, {"name": null, "callsign": "VP2MAJ"},
+        {"name": null, "callsign": "A7XD"}, {"name": null, "callsign": "ZP5LOB"}, {"name": null, "callsign": "4S7DJ"}, {"name": null, "callsign": "DU1EFZ"},
+        {"name": null, "callsign": "YC2BWD"}, {"name": null, "callsign": "6T1YP"}, {"name": null, "callsign": "8R1W"}, {"name": null, "callsign": "HS1AMM"},
+        {"name": null, "callsign": "XT2AY"}, {"name": null, "callsign": "TU4AT"}, {"name": null, "callsign": "A9XC"}, {"name": null, "callsign": "CT8MC"},
+        {"name": null, "callsign": "DF3KZ"}, {"name": null, "callsign": "6Y5HM"}, {"name": null, "callsign": "VU2RAK"}, {"name": null, "callsign": "AP2MQ"}
+      ],
+      "callsigns": ["TF3NA", "8J7ITU", "FM7ITU", "5N0MAS", "JY1", "9K2FP", "A7XM", "3B9AE", "8Q7AW", "JW9QH", "VP9HK", "AP5HQ", "HH6BG", "KG4KK", "VP8NY", "VE1AI", "TF3CC", "HZ1HZ", "4S7FG", "CP8AL", "PW8AL", "SV0AW", "N4ADJ", "AH2E", "VP2MAJ", "A7XD", "ZP5LOB", "4S7DJ", "DU1EFZ", "YC2BWD", "6T1YP", "8R1W", "HS1AMM", "XT2AY", "TU4AT", "A9XC", "CT8MC", "DF3KZ", "6Y5HM", "VU2RAK", "AP2MQ"],
+      "tags": ["DX", "14 MHz", "21 MHz", "CW", "SSB"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": 6,
+      "confidence": "medium",
+      "notes": "Undirritað „75 de TF3NA“ (kallmerki gæti verið rangt lesið). Óljós kallmerki sleppt: „U8L“, „9YVU“, „524YU“ (5Z4YU?)."
+    },
+    {
+      "title": "Skipting Íslands í kallsvæði",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Skrá yfir kallsvæði TF1–TF9 og TF0 eftir sýslum og kaupstöðum; TF0 nær yfir óbyggðir og miðhálendið (12 km frá rafveitum eða jökulrönd). Þar sem fjöldi kallsvæða telst nú í útileikunum eru þeir sem nota /P eða /M beðnir að bæta kallsvæðisnúmeri við, t.d. /P/0.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["kallsvæði", "kallmerki", "útileikar", "TF0"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Viðauki við reglur útileikanna á bls. 4–5."
+    },
+    {
+      "title": "TF1",
+      "title_inferred": false,
+      "type": "frásögn",
+      "summary": "Ferðasaga frá 4. maí 1980 þegar TF3SO og TF3HN fóru að Nefsholti í Rangárvallasýslu (TF1) til Olgeirs, bróður Óla, settu upp delta-loop loftnet fyrir 21 og 28 MHz og höfðu samtals 142 sambönd við 25 lönd með tveimur Yaesu FT-200.",
+      "authors": [{"name": null, "callsign": "TF3SO", "role": "höfundur"}, {"name": null, "callsign": "TF3HN", "role": "höfundur"}],
+      "mentioned": [{"name": "Olgeir", "callsign": null}, {"name": "Ron", "callsign": "HP2XSG"}],
+      "callsigns": ["TF3SO", "TF3HN", "HP2XSG"],
+      "tags": ["ferðasaga", "loftnet", "delta loop", "TF1", "Rangárvallasýsla"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": null,
+      "confidence": "medium",
+      "notes": "Undirritað „73's de TF3SO/TF2HN“; í samantekt stendur TF3HN/1, svo TF2HN er líklega prentvilla. „Óli“ er annar ferðafélaganna en ekki ljóst hvor. Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-051): TF2HN er prentvilla fyrir TF3HN."
+    }
+  ]
+}

@@ -1,0 +1,521 @@
+{
+  "issue": "1991-c9-01",
+  "pages": [
+    1,
+    16
+  ],
+  "issue_meta": {
+    "date_text": "25. júlí 1991",
+    "month": 7,
+    "editors": [
+      {
+        "name": "Þórður Ívarsson",
+        "callsign": "TF3PXT"
+      }
+    ],
+    "note": "Forsíða: „Fréttabréf júlí 1991“. Bls. 16 er auglýsing frá Radíóþjónustu Sigga Harðar."
+  },
+  "officials": [
+    {"name": "Bjarni Sverrisson", "callsign": "TF3GBN", "role": "formaður", "role_text": "formaður", "year": 1991, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX", "role": "varaformaður", "role_text": "varaformaður", "year": 1991, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Sæmundur Þorsteinsson", "callsign": "TF3UA", "role": "ritari", "role_text": "ritari", "year": 1991, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Kjartan Bjarnason", "callsign": "TF3BJT", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 1991, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Þórður Ívarsson", "callsign": "TF3PXT", "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 1991, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Ásbjörn Harðarson", "callsign": "TF3ATT", "role": "varamaður", "role_text": "varamaður", "year": 1991, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Heimir Jónsson", "callsign": "TF3TXT", "role": "varamaður", "role_text": "varamaður", "year": 1991, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Haukur Nikulásson", "callsign": "TF3HN", "role": "endurskoðandi", "role_text": "endurskoðandi", "year": 1991, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Kristþór Helgason", "callsign": "TF3TF", "role": "endurskoðandi", "role_text": "endurskoðandi", "year": 1991, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Óskar Sverrisson", "callsign": "TF3DC", "role": "endurskoðandi", "role_text": "endurskoðandi til vara", "year": 1991, "year_end": null, "source": "aðalfundur", "page": 3},
+    {"name": "Þórður Ívarsson", "callsign": "TF3PXT", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 1991, "year_end": null, "source": "haus", "page": 4},
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "formaður", "role_text": "formaður (langur formannsferill)", "year": 1990, "year_end": 1991, "source": "grein", "page": 4}
+  ],
+  "review": [
+    {
+      "page": null,
+      "kind": "óvíst",
+      "text": "Fráfarandi formaður TF3KB: aðeins nefnt langt tímabil sem formaður; skráður formaður árið fyrir aðalfund. Hvenær var Kristján formaður?"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Gjöf til félagsins",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Radíóþjónusta Sigga Harðar gaf félaginu Yaesu FT-4700 sendiviðtæki fyrir 2 m og 70 cm (50 W á 2 m, 40 W á 70 cm) sem getur unnið í „split band“ ham. Siggi fékk sérstakt þakkarskjal fyrir framlag sitt við að gera TF3IRA QRV á 10 cm og 2 m.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Siggi Harðar",
+          "callsign": null
+        }
+      ],
+      "callsigns": [
+        "TF3IRA"
+      ],
+      "tags": [
+        "gjöf",
+        "Yaesu FT-4700",
+        "2 m",
+        "70 cm",
+        "félagsstöð",
+        "TF3IRA"
+      ],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Á forsíðu er einnig ljósmynd með textanum „Úr Esjuferð ÍRA“."
+    },
+    {
+      "title": "Allir út að leika",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Hvatning til radíóamatöra um að taka þátt í útileikum ÍRA um verslunarmannahelgina, með upprifjun á eftirminnilegum atvikum úr fyrri útileikum, t.d. loftneti yfir Almannagjá, 0,25 W AM sambandi frá Bjarkarlundi við TF3AX/M og morsi við kertaljós í Botnssúlum.",
+      "authors": [
+        {
+          "name": "Vilhjálmur Þór Kjartansson",
+          "callsign": "TF3DX",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": null,
+          "callsign": "TF3AX"
+        }
+      ],
+      "callsigns": [
+        "TF3DX",
+        "TF3AX"
+      ],
+      "tags": [
+        "útileikar",
+        "verslunarmannahelgi",
+        "Almannagjá",
+        "Botnssúlur"
+      ],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað TF3DX; nafnið fengið úr greininni Frá formanni í sama blaði."
+    },
+    {
+      "title": "Kvakald",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Lýsing á smíði einfalds pakkalds (packet-mótalds) sem Loftur, TF3LJ/OZ4ACV, hannaði í Danmörku út frá Baycom-hönnun, byggt á TCM3105 mótaldsrás og Baycom-forritinu. Tækið fær spennu frá raðtengi tölvunnar; birt er rásateikning, mótstöðugildi og leiðbeiningar um prófun og stillingar.",
+      "authors": [
+        {
+          "name": "Þórður Ívarsson",
+          "callsign": "TF3PXT",
+          "role": "þýðandi"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Loftur",
+          "callsign": "TF3LJ"
+        }
+      ],
+      "callsigns": [
+        "TF3PXT",
+        "TF3LJ",
+        "OZ4ACV"
+      ],
+      "tags": [
+        "packet",
+        "mótald",
+        "smíði",
+        "Baycom",
+        "TCM3105"
+      ],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "„Greinin er þýdd og endurskrifuð af TF3PXT“; nafn TF3PXT úr blaðhaus. Loftur hannaði tækið en er ekki skráður höfundur textans."
+    },
+    {
+      "title": "Frá formanni",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Formaður segir frá nýrri stjórn sem kjörin var á aðalfundi 10. febrúar og starfi samkvæmt starfsáætlun: félagsfundi 3. mars á Hótel Esju þar sem TF3CW kynnti ferð sína til South Cook og Banaba, refaveiðum 28. mars við Rauðavatn og Esjuferð 22.–23. júní. Einnig um gjöf Sigga Harðar, uppsetningu tækja í félagsheimilinu og komandi viðburði.",
+      "authors": [
+        {
+          "name": "Bjarni Sverrisson",
+          "callsign": "TF3GBN",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Þórður Ívarsson",
+          "callsign": "TF3PXT"
+        },
+        {
+          "name": "Sæmundur Þorsteinsson",
+          "callsign": "TF3UA"
+        },
+        {
+          "name": "Kjartan Bjarnason",
+          "callsign": "TF3BJT"
+        },
+        {
+          "name": "Vilhjálmur Þór Kjartansson",
+          "callsign": "TF3DX"
+        },
+        {
+          "name": "Ásbjörn Harðarson",
+          "callsign": "TF3ATT"
+        },
+        {
+          "name": "Heimir Jónsson",
+          "callsign": "TF3TXT"
+        },
+        {
+          "name": "Haukur Nikulásson",
+          "callsign": "TF3HN"
+        },
+        {
+          "name": "Kristþór Helgason",
+          "callsign": "TF3TF"
+        },
+        {
+          "name": "Óskar Sverrisson",
+          "callsign": "TF3DC"
+        },
+        {
+          "name": "Sigurður Jakobsson",
+          "callsign": "TF3CW"
+        },
+        {
+          "name": "Siggi Harðar",
+          "callsign": null
+        },
+        {
+          "name": "Þorvaldur",
+          "callsign": "TF1MM"
+        },
+        {
+          "name": "Kristján Benediktsson",
+          "callsign": "TF3KB"
+        },
+        {
+          "name": "Rúnar",
+          "callsign": null
+        },
+        {
+          "name": null,
+          "callsign": "TF3SO"
+        }
+      ],
+      "callsigns": [
+        "TF3GBN",
+        "TF3PXT",
+        "TF3UA",
+        "TF3BJT",
+        "TF3DX",
+        "TF3ATT",
+        "TF3TXT",
+        "TF3HN",
+        "TF3TF",
+        "TF3DC",
+        "TF3CW",
+        "TF1MM",
+        "TF3KB",
+        "TF3SO"
+      ],
+      "tags": [
+        "stjórn",
+        "aðalfundur",
+        "félagsfundur",
+        "refaveiðar",
+        "félagsaðstaða",
+        "Esja",
+        "starfsáætlun"
+      ],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Textalag les „TFIMM“; leiðrétt í TF1MM. Kristján TF3KB fullnefndur Kristján Benediktsson í greininni Af aðalfundum."
+    },
+    {
+      "title": "QRM...QTC",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Stuttar fréttir: TF3GBN endursmíðar 80 m loftnet sitt, VK- og ZL-stöðvar reyndu að ná Esjuförum, skilyrði og löng „slóper“-loftnet á Esju, 100 DXCC lönd TF3DX á langan vír á morsi, endurvarpar, radíóvitar (TF8VHF bilaður, TF1VVV virkur, TF3SIX bilaður), svarviti TF3IRA, innanlandstíðnin 3633 kHz, packet og VHF SSB á 144.300.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Bjarni Sverrisson",
+          "callsign": "TF3GBN"
+        },
+        {
+          "name": "Vilhjálmur Þór Kjartansson",
+          "callsign": "TF3DX"
+        },
+        {
+          "name": "Eddie",
+          "callsign": "ZL1TG"
+        },
+        {
+          "name": "Peter",
+          "callsign": "ZL2JJ"
+        },
+        {
+          "name": null,
+          "callsign": "VK4CI"
+        },
+        {
+          "name": null,
+          "callsign": "VK7CW"
+        },
+        {
+          "name": null,
+          "callsign": "ZL1OK"
+        },
+        {
+          "name": "Mary",
+          "callsign": "KL7P"
+        },
+        {
+          "name": "Þórður Ívarsson",
+          "callsign": "TF3PXT"
+        },
+        {
+          "name": null,
+          "callsign": "TF3AJT"
+        },
+        {
+          "name": null,
+          "callsign": "TF3EJ"
+        },
+        {
+          "name": null,
+          "callsign": "I6UTR"
+        },
+        {
+          "name": "Sigurður Jakobsson",
+          "callsign": "TF3CW"
+        }
+      ],
+      "callsigns": [
+        "TF3GBN",
+        "TF3DX",
+        "ZL1TG",
+        "ZL2JJ",
+        "VK4CI",
+        "VK7CW",
+        "ZL1OK",
+        "KL7P",
+        "TF3PXT",
+        "TF3AJT",
+        "TF3EJ",
+        "I6UTR",
+        "TF3CW",
+        "TF8VHF",
+        "TF1VVV",
+        "TF3SIX",
+        "TF3IRA"
+      ],
+      "tags": [
+        "Esja",
+        "skilyrði",
+        "loftnet",
+        "endurvarpar",
+        "radíóvitar",
+        "DXCC",
+        "packet",
+        "80 m"
+      ],
+      "pdf_page_start": 3,
+      "pdf_page_end": 15,
+      "printed_page_start": null,
+      "confidence": "medium",
+      "notes": "Smáfréttadálkurinn birtist á þremur stöðum (bls. 3, 13 og 15); hér sem ein færsla. Á bls. 15 eru dálkar ruglaðir í textalaginu. „ZLIOK“ leiðrétt í ZL1OK. „Pétur“ er heiti endurvarpa, ekki maður."
+    },
+    {
+      "title": "Af aðalfundum",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Um tvo aðalfundi ÍRA. Aðalfundur 1990 tók harða afstöðu gegn CB-sjóræningjum: stjórn var falið að afturkalla ábyrgð á nýliðunum TF1EIN, TF3FKN, TF3FTN og TF3TEN og Ara Þór Jóhannessyni var vísað úr félaginu. Aðalfundur 1991 vekur spurningar um framtíð félagsins eftir að Kristján Benediktsson, TF3KB, hætti sem formaður.",
+      "authors": [
+        {
+          "name": "Vilhjálmur Þór Kjartansson",
+          "callsign": "TF3DX",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": null,
+          "callsign": "TF1EIN"
+        },
+        {
+          "name": null,
+          "callsign": "TF3FKN"
+        },
+        {
+          "name": null,
+          "callsign": "TF3FTN"
+        },
+        {
+          "name": null,
+          "callsign": "TF3TEN"
+        },
+        {
+          "name": "Ari Þór Jóhannesson",
+          "callsign": null
+        },
+        {
+          "name": "Kristján Benediktsson",
+          "callsign": "TF3KB"
+        }
+      ],
+      "callsigns": [
+        "TF3DX",
+        "TF1EIN",
+        "TF3FKN",
+        "TF3FTN",
+        "TF3TEN",
+        "TF3KB"
+      ],
+      "tags": [
+        "aðalfundur",
+        "CB",
+        "sjóræningjastöðvar",
+        "brottvísun",
+        "Póstur og sími",
+        "formaður"
+      ],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað TF3DX."
+    },
+    {
+      "title": "TF útileikarnir 1991",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Reglur þrettándu TF-útileikanna um verslunarmannahelgina 3.–5. ágúst 1991: þátttökutímabil, skilaboð (RST, QSO-númer, QTH, loftnet, afl, ER/RA, QTC), fullgild sambönd, bönd, punktar, margfaldarar, flokkar (hlustarar, nýliðar, HF/MF, VHF/UHF) og dagbókarskil til ÍRA fyrir 1. október.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": [
+        "útileikar",
+        "reglur",
+        "keppni",
+        "QTC",
+        "QTH-locator",
+        "3633 kHz"
+      ],
+      "pdf_page_start": 8,
+      "pdf_page_end": 9,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Í miðopnu fylgja eyðublöð: samantektarblað (bls. 5 og 12), radíódagbók (bls. 6 og 11) og kort af kallsvæðum Íslands og QTH-reitum með leiðbeiningum (bls. 7 og 10). Dæmikallmerkið TF3ÞÞ ekki tekið með."
+    },
+    {
+      "title": "Hljóðnaður lykill",
+      "title_inferred": false,
+      "type": "minning",
+      "summary": "Minning um Sigurð Tómasson, TF3SD, sem lést á síðasta ári fyrir aldur fram. Hann var skoðunarmaður hjá Radíóeftirlitinu og annaðist úttekt við leyfisveitingar til amatöra, nákvæmur en sanngjarn, og mikill morsari.",
+      "authors": [
+        {
+          "name": "Vilhjálmur Þór Kjartansson",
+          "callsign": "TF3DX",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Sigurður Tómasson",
+          "callsign": "TF3SD"
+        }
+      ],
+      "callsigns": [
+        "TF3DX",
+        "TF3SD"
+      ],
+      "tags": [
+        "minning",
+        "Radíóeftirlitið",
+        "CW"
+      ],
+      "pdf_page_start": 13,
+      "pdf_page_end": 13,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað TF3DX."
+    },
+    {
+      "title": "Esjuferð",
+      "title_inferred": false,
+      "type": "frásögn",
+      "summary": "Frásögn af ferð 13 félaga á Esju 22.–23. júní 1991 með fjarskiptabúnað, upp frá Mógilsá að Kerhólakambi. Settir voru upp langir vírar (180 m og 250 m) og G5RV dípóll fyrir 80 m; skilyrði voru léleg en sambönd náðust á 2 m og 14 MHz. Fimm gistu á fjallinu og komið var niður Bliksdal um nóttina.",
+      "authors": [
+        {
+          "name": "Bjarni Sverrisson",
+          "callsign": "TF3GBN",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": null,
+          "callsign": "TF3EJ"
+        }
+      ],
+      "callsigns": [
+        "TF3GBN",
+        "TF3EJ"
+      ],
+      "tags": [
+        "Esja",
+        "ferð",
+        "loftnet",
+        "G5RV",
+        "skilyrði",
+        "2 m",
+        "20 m"
+      ],
+      "pdf_page_start": 13,
+      "pdf_page_end": 13,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað TF3GBN; nafn úr greininni Frá formanni."
+    },
+    {
+      "title": "Auðveld leið",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Leiðbeiningar um einfalt loftnet fyrir útileika: fjórðungsbylgjuvír (byrjað með um 22 m) frá bíl sem notar bílinn sem mótvægi, ásamt ráðum um straumtöku, jarðtengingu og að finna resónans. Sama aðferð nýtist í sumarbústað með málmklæðningu. Höfundur býðst til að aðstoða í félagsheimilinu 1. ágúst.",
+      "authors": [
+        {
+          "name": "Vilhjálmur Þór Kjartansson",
+          "callsign": "TF3DX",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [],
+      "callsigns": [
+        "TF3DX"
+      ],
+      "tags": [
+        "loftnet",
+        "fjórðungsbylgja",
+        "útileikar",
+        "bílstöð",
+        "mótvægi"
+      ],
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað TF3DX."
+    }
+  ]
+}

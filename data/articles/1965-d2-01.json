@@ -1,0 +1,271 @@
+{
+  "issue": "1965-d2-01",
+  "pages": [1, 20],
+  "issue_meta": {
+    "date_text": "2. tbl. 1965, febrúar",
+    "month": 2,
+    "editors": [],
+    "note": "Á forsíðu stendur „2. TBL. FEBRÚAR 1965 2. ÁR“ (í issues.json er heftið skráð sem 1. tbl.). Forsíðumyndin (hópur manna á götu) er án myndatexta. Síða 20 er auglýsing frá Philips (Snorri P. B. Arnar)."
+  },
+  "officials": [
+    {"name": "Garðar Gíslason", "callsign": "TF3IC", "role": "annað", "role_text": "stjórnandi morsenámskeiðs ÍRA", "year": 1965, "year_end": null, "source": "grein", "page": 12},
+    {"name": "Vilhjálmur Þ. Kjartansson", "callsign": "TF3DX", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 1965, "year_end": null, "source": "grein", "page": 15},
+    {"name": "Stefán Þórhallsson", "callsign": "TF3ST", "role": "annað", "role_text": "húsnefnd", "year": 1964, "year_end": null, "source": "aðalfundur", "page": 19},
+    {"name": "Garðar Gíslason", "callsign": "TF3IC", "role": "annað", "role_text": "húsnefnd", "year": 1964, "year_end": null, "source": "aðalfundur", "page": 19},
+    {"name": "Vilhjálmur Þ. Kjartansson", "callsign": "TF3DX", "role": "annað", "role_text": "húsnefnd", "year": 1964, "year_end": null, "source": "aðalfundur", "page": 19}
+  ],
+  "review": [
+    {
+      "page": 1,
+      "kind": "ósamræmi",
+      "text": "Á forsíðu stendur „2. TBL. FEBRÚAR 1965“ en á vef ÍRA er blaðið skráð sem 1. tbl. Í skránni er prentaða númerið notað."
+    },
+    {
+      "page": 1,
+      "kind": "óvíst",
+      "text": "„Refaveiðar“: höfundur ekki skráður. Undirskriftin „(TF3PI)“ kemur á eftir næsta kafla og gæti átt við alla frásögnina. Nafn TF3PI kemur ekki fram í blaðinu."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Refaveiðar",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Frásögn af fyrstu refaveiðum ÍRA 25. október 1964 eftir tillögu Haraldar Sigurðssonar á aðalfundi. Sjö kepptu; Carl J. Eiríksson fann refinn fyrstur á 26 mínútum, síðan Ágúst Bjarnason, Svavar Bjarnason og Ágúst Sigurðsson. Lýst er búnaði keppenda og birtur útdráttur í lauslegri þýðingu úr dönsku reglugerðinni um refaveiðar (EDR).",
+      "authors": [],
+      "mentioned": [
+        {"name": "Haraldur Sigurðsson", "callsign": null},
+        {"name": "Hallgrímur Steinarsson", "callsign": null},
+        {"name": "Carl J. Eiríksson", "callsign": "TF3CJ"},
+        {"name": "Ágúst Bjarnason", "callsign": null},
+        {"name": "Garðar Gíslason", "callsign": "TF3IC"},
+        {"name": "Svavar Bjarnason", "callsign": null},
+        {"name": "Ágúst Sigurðsson", "callsign": null},
+        {"name": "Sigurbjörn Bjarnason", "callsign": null}
+      ],
+      "callsigns": ["TF3CJ", "TF3IC", "OZ7RÆV"],
+      "tags": ["refaveiðar", "miðun", "keppni", "reglur", "Danmörk", "80 m"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 5,
+      "printed_page_start": null,
+      "confidence": "medium",
+      "notes": "Höfundur ekki tilgreindur; undirskriftin (TF3PI) á bls. 5 kemur á eftir næsta kafla og gæti átt við alla greinina. Kallmerki Garðars Gíslasonar fengið úr klausunni „Frá húsnefnd“."
+    },
+    {
+      "title": "Ný miðunaraðferð Carls J. Eiríkssonar",
+      "title_inferred": true,
+      "type": "tækni",
+      "summary": "Stutt símaviðtal við Carl J. Eiríksson, TF3CJ, um nýja miðunaraðferð hans sem Vísir sagði frá. Aðferðin krefst nánast engins búnaðar og hentar gangandi mönnum; Carl hafði flutt erindi um hana í Verkfræðingafélaginu.",
+      "authors": [{"name": "Páll Gröndal", "callsign": "TF3PI", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Carl J. Eiríksson", "callsign": "TF3CJ"}
+      ],
+      "callsigns": ["TF3PI", "TF3CJ"],
+      "tags": ["miðun", "refaveiðar", "loftnet", "Vísir"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 5,
+      "confidence": "medium",
+      "notes": "Undirritað „(TP3PI)“ í textalagi, lesið sem TF3PI."
+    },
+    {
+      "title": "Lýsing",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Carl J. Eiríksson lýsir miðunaraðferð þar sem eingöngu er notuð bein loftnetsstöng á litlu ferðaviðtæki: stönginni er hallað upp og niður og snúið til að finna lágmark merkis og stefnu á sendinn. Fylgir lýsing á góðum og slæmum miðunarstöðum og tæknileg skýring á áhrifum raf- og segulsviðs.",
+      "authors": [{"name": "Carl J. Eiríksson", "callsign": "TF3CJ", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3CJ"],
+      "tags": ["miðun", "loftnet", "refaveiðar", "viðtæki", "miðbylgja"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 8,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Fyrirsögnin er aðeins „LÝSING“; greinin lýsir miðunaraðferð Carls."
+    },
+    {
+      "title": "Oscar",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Saga OSCAR-gervitungla radíóamatöra: Oscar 1 var skotið á loft 12. desember 1961 og sendi „HI“ á 72,5 MHz, Oscar II í júní 1962, og lýst er fyrirhuguðum endurvarpa Oscar III (144,1/145,9 MHz). Íslenskir amatörar eru hvattir til að búa sig undir að nota Oscar III.",
+      "authors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "samantekt"}],
+      "mentioned": [
+        {"name": "Don Stoner", "callsign": "W6TNS"},
+        {"name": "Fred Hicks", "callsign": "W6EJU"}
+      ],
+      "callsigns": ["TF3KB", "W6TNS", "W6EJU", "W6EE", "KC4USB", "KL7EBM", "G2DQ"],
+      "tags": ["gervitungl", "OSCAR", "2 m", "endurvarpi", "geimferðir"],
+      "pdf_page_start": 9,
+      "pdf_page_end": 11,
+      "printed_page_start": 9,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Morse-námskeið Í.R.A.",
+      "title_inferred": false,
+      "type": "námskeið",
+      "summary": "Um 20 áhugamenn skuldbundu sig til að sækja morsenámskeið og greiða námskeiðsgjald; Garðar Gíslason útvegaði húsnæði og stýrir námskeiðinu. 25 skráðu sig, kennt er á mánudags- og fimmtudagskvöldum og stefnt að því að allir kunni stafina í byrjun febrúar, en síðan verði æfingar sendar út á amatörbylgju.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Garðar Gíslason", "callsign": "TF3IC"}
+      ],
+      "callsigns": ["TF3IC"],
+      "tags": ["morse", "námskeið", "CW", "félagsstarf"],
+      "pdf_page_start": 12,
+      "pdf_page_end": 12,
+      "printed_page_start": 12,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Viðtal við yngsta nemandann",
+      "title_inferred": false,
+      "type": "viðtal",
+      "summary": "Stutt viðtal við Hannes Stephensen, 12 ára, yngsta nemanda morsenámskeiðsins, sem fékk áhuga eftir grein í Æskunni og hyggst smíða kristalviðtæki og fá sendileyfi.",
+      "authors": [{"name": "Vilhjálmur Þ. Kjartansson", "callsign": "TF3DX", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Hannes Stephensen", "callsign": null}
+      ],
+      "callsigns": ["TF3DX"],
+      "tags": ["morse", "námskeið", "ungmenni"],
+      "pdf_page_start": 13,
+      "pdf_page_end": 13,
+      "printed_page_start": 13,
+      "confidence": "high",
+      "notes": "Undirritað TF3DX; nafn úr greininni um slagvakann."
+    },
+    {
+      "title": "31st ARRL International DX Competition",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Reglur ARRL DX-keppninnar 1965: tal 13.–14. febrúar og 13.–14. mars, CW 27.–28. febrúar og 27.–28. mars. Hafa skal samband við stöðvar í Bandaríkjunum og Kanada; listi yfir fylkjaskammstafanir, stigagjöf og skilafrestur dagbóka til 24. apríl 1965.",
+      "authors": [{"name": "Páll Gröndal", "callsign": "TF3PI", "role": "þýðandi"}],
+      "mentioned": [],
+      "callsigns": ["TF3PI"],
+      "tags": ["ARRL DX", "keppni", "CW", "SSB", "reglur"],
+      "pdf_page_start": 13,
+      "pdf_page_end": 14,
+      "printed_page_start": 13,
+      "confidence": "high",
+      "notes": "Lauslega þýtt úr tilkynningu ARRL."
+    },
+    {
+      "title": "P.A.C.C. Contest 1965",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Hollenska félagið VERON tilkynnir PACC-keppnina 24.–25. apríl 1965 á 1,8–30 MHz, CW og tal; hollenskar stöðvar gefa upp skammstöfun héraðs á eftir RST.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["PACC", "keppni", "Holland", "VERON"],
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
+      "printed_page_start": 14,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Aðild að ARRL og áskrift að QST",
+      "title_inferred": true,
+      "type": "tilkynning",
+      "summary": "ARRL hefur falið ÍRA að hafa milligöngu um umsóknir um aðild að ARRL og áskrift að QST. Gjaldið hækkar 1. janúar 1965 í 6 dali fyrir einstaklinga og 7 dali fyrir félög; áhugasamir snúi sér til gjaldkera.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["ARRL", "QST", "áskrift"],
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
+      "printed_page_start": 14,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "DX á transistorsendi",
+      "title_inferred": true,
+      "type": "dx",
+      "summary": "TF3KB er ekki sá eini sem hefur náð DX á transistorsendi: 13. apríl 1964 hafði TF3DX samband við HA1KSA í Ungverjalandi með 2,4 W transistorsendi og fékk RST 569.",
+      "authors": [{"name": "Garðar Gíslason", "callsign": "TF3IC", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Kristján Benediktsson", "callsign": "TF3KB"},
+        {"name": "Garðar Gíslason", "callsign": "TF3IC"}
+      ],
+      "callsigns": ["TF3DX", "TF3KB", "HA1KSA", "TF3IC"],
+      "tags": ["transistor", "sendir", "QRP", "DX"],
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
+      "printed_page_start": 14,
+      "confidence": "high",
+      "notes": "Stutt klausa; á eftir henni stendur „TF3IC, - tee ef three I see, - you se? (TF3DX)“ sem virðist vera gamanmál. Óljóst hvort TF3DX eða TF3IC skrifaði klausuna. Staðfest af TF3JB, formanni ÍRA, 14.12.2026 (V-003): höfundur er Garðar, TF3IC."
+    },
+    {
+      "title": "Cornel Simionescu YO3SC/MM",
+      "title_inferred": false,
+      "type": "frásögn",
+      "summary": "Nokkrir amatörar heimsóttu rúmenska verksmiðjutogarann Constanta í Reykjavíkurhöfn 16. desember og hittu loftskeytamanninn Cornel Simionescu, YO3SC/MM. Lýst er loftskeytabúnaði skipsins, m.a. miðunartæki með skjá, og TRIO-stöð hans fyrir 80 og 40 m.",
+      "authors": [{"name": null, "callsign": "TF3OM", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Cornel Simionescu", "callsign": "YO3SC"}
+      ],
+      "callsigns": ["TF3OM", "YO3SC"],
+      "tags": ["heimsókn", "skip", "maritime mobile", "Rúmenía", "80 m", "40 m"],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "printed_page_start": 15,
+      "confidence": "high",
+      "notes": "Undirritað „TF30M“ í textalagi, lesið sem TF3OM. Nafnið er ritað „Simonescu“ í fyrirsögn en „Simionescu“ í texta."
+    },
+    {
+      "title": "Félagsmenn athugið",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Tilkynnt að í næstu heftum verði dálkur þar sem félagsmenn geta auglýst radíóefni og tæki; nánari upplýsingar hjá gjaldkera, Vilhjálmi Þ. Kjartanssyni. Fylgir smáauglýsing TF3IC sem selur ART-13 sendi, BC457 sendi, BC348R viðtæki og spennugjafa.",
+      "authors": [{"name": "Páll Gröndal", "callsign": "TF3PI", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Vilhjálmur Þ. Kjartansson", "callsign": "TF3DX"},
+        {"name": "Garðar Gíslason", "callsign": "TF3IC"}
+      ],
+      "callsigns": ["TF3PI", "TF3DX", "TF3IC"],
+      "tags": ["smáauglýsingar", "sendir", "viðtæki"],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "printed_page_start": 15,
+      "confidence": "medium",
+      "notes": "Tilkynningin er undirrituð „(PI)“ og smáauglýsingin TF3IC."
+    },
+    {
+      "title": "Slagvaki",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Vilhjálmur Þ. Kjartansson kynnir nýyrðið „slagvaki“ (BFO) og lýsir smíði einfalds slagvaka með AF115-smára fyrir byrjendur sem nota venjuleg útvarpsviðtæki til að hlusta á morse. Fylgja efnislisti, tengimynd, prófun og stilling og leiðbeiningar um tengingu við lampa- og transistorviðtæki.",
+      "authors": [{"name": "Vilhjálmur Þ. Kjartansson", "callsign": "TF3DX", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3DX"],
+      "tags": ["slagvaki", "BFO", "smíði", "viðtæki", "transistor", "nýyrði"],
+      "pdf_page_start": 16,
+      "pdf_page_end": 19,
+      "printed_page_start": 16,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Frá húsnefnd",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Í húsnefnd voru 7. október 1964 skipaðir Stefán Þórhallsson, Garðar Gíslason og Vilhjálmur Þór Kjartansson til að sjá um framkvæmdir í húsnæði félagsins að Fríkirkjuvegi 11. Lítið hefur gerst enn; Æskulýðsráð greiðir vinnuborð og í ráði er að koma upp klúbbstöð TF3IRA. Carl Eiríksson sér um loftnet og óskað er eftir búnaði og sjálfboðaliðum.",
+      "authors": [{"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Stefán Þórhallsson", "callsign": "TF3ST"},
+        {"name": "Garðar Gíslason", "callsign": "TF3IC"},
+        {"name": "Carl J. Eiríksson", "callsign": "TF3CJ"}
+      ],
+      "callsigns": ["TF3DX", "TF3ST", "TF3IC", "TF3CJ", "TF3IRA"],
+      "tags": ["félagsaðstaða", "húsnefnd", "Fríkirkjuvegur 11", "klúbbstöð", "TF3IRA"],
+      "pdf_page_start": 19,
+      "pdf_page_end": 19,
+      "printed_page_start": 19,
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

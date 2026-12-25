@@ -1,0 +1,227 @@
+{
+  "issue": "2003-c21-04",
+  "pages": [1, 16],
+  "issue_meta": {
+    "date_text": "4. tbl. 21. árg., sept 2003",
+    "month": 9,
+    "editors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW"}],
+    "note": "Forsíðumynd frá Vitahelginni 2003 við Knarrarósvita þar sem kallmerkið TF1IRA var notað; á myndinni eru Bjarni TF3GB, Sveinn TF3SNN og Vilhjálmur TF3VS. Myndirnar tók TF3GB."
+  },
+  "officials": [
+    {"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "formaður", "role_text": "formaður", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Sveinbjörn Jónsson", "callsign": "TF3VET", "role": "varaformaður", "role_text": "varaformaður", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Benedikt Guðnason", "callsign": "TF3TNT", "role": "ritari", "role_text": "ritari", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Ársæll Óskarsson", "callsign": "TF3AO", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Bjarni Sverrisson", "callsign": "TF3GB", "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Valtýr Einarsson", "callsign": "TF3VG", "role": "varamaður", "role_text": "varamaður", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Sveinn B. Sveinsson", "callsign": "TF3SNN", "role": "varamaður", "role_text": "varamaður", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 2003, "year_end": null, "source": "haus", "page": 2}
+  ],
+  "review": [
+    {"page": 2, "kind": "ósamræmi", "text": "Í pistlinum „Frá ritstjóra“ (bls. 2) og í haus vetraráætlunar (bls. 16) er Sveinbjörn Jónsson sagður TF8VET, en í stjórnarlista og fundargerðum er hann TF3VET. Hvort er rétt á þessum tíma?"},
+    {"page": 4, "kind": "ósamræmi", "text": "Í greininni „Scandinavian YL Radio Amateurs“ er höfundur skráð „Anna Hinriksdóttir“ undir titli en „Anna Henriksdóttir“ í undirskrift (bls. 11). Hvor stafsetningin er rétt?"},
+    {"page": 16, "kind": "annað", "text": "Vetraráætlun ÍRA 2003-2004 á bls. 16 er dagatal í töfluformi sem textalagið ruglar; atburðir eru aðeins teknir saman í grófum dráttum (kynningar á fimmtudögum, keppnir, haust- og vorferð)."}
+  ],
+  "articles": [
+    {
+      "title": "Forsíðumynd: ÍRA á Vitahelginni 2003 við Knarrarósvita",
+      "title_inferred": true,
+      "type": "annað",
+      "summary": "ÍRA tók að venju þátt í Vitahelginni 2003 og fór í loftið frá Knarrarósvita undir kallmerkinu TF1IRA. Á myndinni eru Bjarni TF3GB, Sveinn TF3SNN og Vilhjálmur TF3VS.",
+      "authors": [{"name": "Bjarni Sverrisson", "callsign": "TF3GB", "role": "ljósmyndir"}],
+      "mentioned": [
+        {"name": "Sveinn B. Sveinsson", "callsign": "TF3SNN"},
+        {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS"}
+      ],
+      "callsigns": ["TF1IRA", "TF3GB", "TF3SNN", "TF3VS"],
+      "tags": ["vitahelgi", "Knarrarósviti", "TF1IRA", "forsíðumynd"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Fullt nafn fengið úr stjórnarlista (bls. 2) og þýðingargrein (bls. 5)."
+    },
+    {
+      "title": "Frá ritstjóra",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Ritstjóri segir frá fyrstu samtölum sínum um EchoLink og veltir upp hvort þau eigi heima í radíódagbók (hann telur ekki). Hann kynnir starfsáætlun ÍRA veturinn 2003-2004, segir frá morgunverðarfundi amatöra á Akureyri og óskar NRRL til hamingju með 75 ára afmælið.",
+      "authors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Sveinbjörn Jónsson", "callsign": "TF3VET"},
+        {"name": "Vilhjálmur", "callsign": "TF3DX"},
+        {"name": "Guðrún", "callsign": null},
+        {"name": "Vala", "callsign": "TF3VD"},
+        {"name": "Konráð", "callsign": "TF3KE"},
+        {"name": "Jón Berg", "callsign": "TF5DZ"},
+        {"name": "Matthías", "callsign": "TF5MF"}
+      ],
+      "callsigns": ["TF5BW", "TF3VET", "TF8VET", "TF3DX", "TF3VD", "TF3KE", "TF5DZ", "TF5MF"],
+      "tags": ["EchoLink", "starfsáætlun", "Akureyri", "NRRL", "Noregur"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Sveinbjörn er hér nefndur TF8VET."
+    },
+    {
+      "title": "Hver er hann þessi Elmer?",
+      "title_inferred": false,
+      "type": "annað",
+      "summary": "Höfundur útskýrir hugtakið „Elmer“, reyndan amatör sem leiðbeinir byrjendum, og segir frá ungum dreng í hverfinu sínu í Kanada sem hann kynnti fyrir amatörradíói og lánaði FT-101E viðtæki. Hvetur amatöra til að vekja áhuga annarra.",
+      "authors": [{"name": "Níels Kristjánsson", "callsign": "TF3NJ", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3NJ", "VA6NJ"],
+      "tags": ["nýliðar", "Elmer", "Kanada", "kynning"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Scandinavian YL Radio Amateurs",
+      "title_inferred": false,
+      "type": "frásögn",
+      "summary": "TF3VB og TF3VD segja frá stofnfundi SYLRA, norrænna samtaka kvenradíóamatöra, í Danmörku í ágúst 2003 hjá Inger OZ7AGR. Tíu konur frá fimm löndum mættu, tengiliðir voru tilnefndir (Vala fyrir Ísland) og næsti fundur 2005 fyrirhugaður á Íslandi.",
+      "authors": [
+        {"name": "Anna Henriksdóttir", "callsign": "TF3VB", "role": "höfundur"},
+        {"name": "Vala Dröfn Hauksdóttir", "callsign": "TF3VD", "role": "höfundur"}
+      ],
+      "mentioned": [
+        {"name": "Inger", "callsign": "OZ7AGR"},
+        {"name": "Bjarne", "callsign": null},
+        {"name": "Maija", "callsign": "OH1MK"},
+        {"name": "Tuulikki", "callsign": "OH7XX"},
+        {"name": "Jatta", "callsign": "OH2IO"},
+        {"name": "Eine", "callsign": "SM0UGW"},
+        {"name": "Ingrid", "callsign": null},
+        {"name": "Unni", "callsign": "LA6RHA"},
+        {"name": "Raija", "callsign": "SM0HNV"}
+      ],
+      "callsigns": ["TF3VB", "TF3VD", "OZ7AGR", "OH1MK", "OH7XX", "OH2IO", "SM0UGW", "OH2DL", "LA6RHA", "SM0HNV"],
+      "tags": ["SYLRA", "YL", "kvenradíóamatörar", "Danmörk", "Norðurlönd"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 11,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Framhald á bls. 11. Myndatexti nefnir stofnfélaga; Ingrid er LA/SWL (hlustandi)."
+    },
+    {
+      "title": "Hitt og þetta um hleðslurafhlöður",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Þýdd grein úr QST (des. 2001) um endurhlaðanlegar rafhlöður: NiCd, NiMH, Li-ion, þéttar blý-sýru (SLA) og endurnotanlegar Alkaline, kosti þeirra og galla, samanburðartöflu og ráð um val og viðhald fyrir handstöðvar og varaafl í sjakkinn.",
+      "authors": [
+        {"name": "Ken Stuart", "callsign": "W3VVN", "role": "höfundur"},
+        {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS", "role": "þýðandi"}
+      ],
+      "mentioned": [],
+      "callsigns": ["W3VVN", "TF3VS"],
+      "tags": ["rafhlöður", "NiCd", "NiMH", "Li-ion", "handstöðvar", "varaafl", "QST"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 11,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": "Textalagið blandar dálkum á bls. 7–8."
+    },
+    {
+      "title": "Hitt og þetta um kóaxkapla (frh.)",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Framhald greinar um kóaxkapla: merking RG-númera, tapþættir (yfirborðstap, torleiðitap, skermleki), aflþol og teflonkaplar, val á kapli, kóaxtengi (PL259, N, BNC) og samanburðartöflur fyrir RG58, H155, Aircell 7, RG213 og H1000.",
+      "authors": [{"name": "Ivan Stauning", "callsign": "OZ7IS", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["OZ7IS"],
+      "tags": ["kóaxkapall", "fæðilína", "tengi", "tap"],
+      "pdf_page_start": 12,
+      "pdf_page_end": 14,
+      "printed_page_start": 12,
+      "confidence": "high",
+      "notes": "Framhald í næsta blaði. Þýðandi ekki nefndur."
+    },
+    {
+      "title": "Fundargerðir stjórnarfunda",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Fundargerðir stjórnar ÍRA 22. maí 2003 (verkaskipting nýrrar stjórnar, kaup á Kenwood TS2000, Marconi-dagurinn í Höfða) og 19. júní 2003 (ÍRA tekur að sér 50 MHz keppni NRAU, vöntun á radíóvitum á 2 m og 70 sm, vitahelgi).",
+      "authors": [{"name": "Benedikt Guðnason", "callsign": "TF3TNT", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GB"},
+        {"name": "Ársæll Óskarsson", "callsign": "TF3AO"},
+        {"name": "Sveinbjörn Jónsson", "callsign": "TF3VET"},
+        {"name": "Valtýr Einarsson", "callsign": "TF3VG"},
+        {"name": "Sveinn B. Sveinsson", "callsign": "TF3SNN"},
+        {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS"}
+      ],
+      "callsigns": ["TF3TNT", "TF3HP", "TF3GB", "TF3AO", "TF3VET", "TF3VG", "TF3SNN", "TF3VS"],
+      "tags": ["stjórnarfundur", "fundargerð", "50 MHz", "vitahelgi", "radíóvitar"],
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
+      "printed_page_start": 14,
+      "confidence": "high",
+      "notes": "Nöfn fyllt út eftir stjórnarlista á bls. 2."
+    },
+    {
+      "title": "Radíóskátar flytja í nýtt húsnæði",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Skátafélagið Radíóskátar flytur í nýju skátamiðstöðina að Hraunbæ 123; sumarið verður notað til að standsetja og formleg vígsla verður í lok ágúst. Fundir og vinnukvöld áfram á mánudagskvöldum.",
+      "authors": [{"name": "Vala Dröfn", "callsign": null, "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["Radíóskátar", "skátar", "félagsaðstaða", "Hraunbær"],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "printed_page_start": 15,
+      "confidence": "high",
+      "notes": "Undirritað „Vala Dröfn, Ritari“ (ritari Radíóskáta); líklega Vala Dröfn Hauksdóttir TF3VD en það er ekki tekið fram."
+    },
+    {
+      "title": "Leiðrétting",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Leiðrétting á greininni „Mælitæki og merkjagjafar 2“ eftir Sigfús Jónsson TF5SJ/LA0BX í 2. tbl. 2003, þar sem stafurinn míkró féll úr töflum 1 og 3. Töflurnar um S-einingar (afl og spenna) og næmni ýmissa tækja við S9 eru endurbirtar réttar.",
+      "authors": [],
+      "mentioned": [{"name": "Sigfús Jónsson", "callsign": "TF5SJ"}],
+      "callsigns": ["TF5SJ", "LA0BX"],
+      "tags": ["leiðrétting", "S-mælir", "mælitæki"],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "printed_page_start": 15,
+      "confidence": "high",
+      "notes": "Ritstjóri tekur á sig villuna. Í textalaginu birtist µV sem mV í töflunni."
+    },
+    {
+      "title": "Smáauglýsingar",
+      "title_inferred": true,
+      "type": "tilkynning",
+      "summary": "TF3VS auglýsir til sölu efni í K10+ morslyklara frá K1EL með íslenskum stöfum og býðst til að útvega persónuleg QSL-kort í litlu magni.",
+      "authors": [{"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3VS", "K1EL"],
+      "tags": ["smáauglýsingar", "morslyklari", "QSL"],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "printed_page_start": 15,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Vetraráætlun ÍRA 2003-2004",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Dagatal yfir starf ÍRA frá september 2003 til maí 2004: kynningar á fimmtudögum, haustferð 4. október og vorferð 24. apríl, og keppnir á borð við WAE, JARTS, SAC, CQ WW og 160 m.",
+      "authors": [{"name": "Sveinbjörn Jónsson", "callsign": "TF3VET", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3VET", "TF8VET"],
+      "tags": ["starfsáætlun", "dagatal", "keppni", "kynningar"],
+      "pdf_page_start": 16,
+      "pdf_page_end": 16,
+      "printed_page_start": 16,
+      "confidence": "medium",
+      "notes": "Höfundur prentaður sem TF8VET. Dagatalið er ruglað í textalaginu."
+    }
+  ]
+}

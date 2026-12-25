@@ -1,0 +1,205 @@
+{
+ "issue": "1947-u10-04",
+ "pages": [
+  81,
+  83
+ ],
+ "issue_meta": {
+  "date_text": "10. árg., 4. tbl., 10. mars 1947",
+  "month": 3,
+  "editors": [],
+  "note": ""
+ },
+ "officials": [],
+ "review": [],
+ "terms": [
+  {
+   "term": "öldusvið",
+   "variants": [
+    "öldusviðin"
+   ],
+   "en": [
+    "frequency band"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Tíðnisvið sem sendingar eru leyfðar á.",
+   "quote": "Amatörsíðan hefur frétt, að öldusviðin, sem leyfð verði fyrst um sinn, verði sem hér segir",
+   "page": 81,
+   "check": false
+  },
+  {
+   "term": "kr/s",
+   "variants": [
+    "kílóríð/sek."
+   ],
+   "en": [
+    "kc/s",
+    "kHz"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Kílóríð á sekúndu (kílórið), þ.e. kHz.",
+   "quote": "14020—14380 kr/s — A1 eingöngu",
+   "page": 81,
+   "check": true
+  },
+  {
+   "term": "mr/s",
+   "variants": [
+    "megaríð/sek.",
+    "Mr/sek",
+    "M rið/sek"
+   ],
+   "en": [
+    "Mc/s",
+    "MHz"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Megaríð á sekúndu, þ.e. MHz.",
+   "quote": "28—29.7 mr/s — A1, A3",
+   "page": 81,
+   "check": true
+  },
+  {
+   "term": "A1",
+   "variants": [],
+   "en": [
+    "A1 (CW)"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Útsendingarflokkur: ómótuð morsesending (CW).",
+   "quote": "14020—14380 kr/s — A1 eingöngu",
+   "page": 81,
+   "check": false
+  },
+  {
+   "term": "A2",
+   "variants": [],
+   "en": [
+    "A2 (tone-modulated telegraphy)"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Útsendingarflokkur: tónmótuð morsesending.",
+   "quote": "50—54 — A1, A2, A3",
+   "page": 81,
+   "check": false
+  },
+  {
+   "term": "A3",
+   "variants": [],
+   "en": [
+    "A3 (AM telephony)"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Útsendingarflokkur: talsending með styrkmótun (AM).",
+   "quote": "28—29.7 mr/s — A1, A3",
+   "page": 81,
+   "check": false
+  },
+  {
+   "term": "Q skammstöfun",
+   "variants": [
+    "Q-skammstafanir",
+    "Q-málið"
+   ],
+   "en": [
+    "Q code"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Alþjóðlegar þriggja stafa skammstafanir sem byrja á Q og eru notaðar í loftskeytaviðskiptum.",
+   "quote": "Morsekunnátta mun verða miðuð við 60 stafi á mínútu og hæfni í notkun Q skammstafana.",
+   "page": 81,
+   "check": false
+  },
+  {
+   "term": "ölduriðsmælir",
+   "variants": [],
+   "en": [
+    "frequency meter"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Mælir til að mæla tíðni sendis.",
+   "quote": "Krafist mun verða af öllum sendistöðvum að ölduriðsmælir sé til taks",
+   "page": 81,
+   "check": true
+  },
+  {
+   "term": "bylgjumælir",
+   "variants": [],
+   "en": [
+    "wavemeter"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Tæki til að mæla bylgjulengd (tíðni) sendis.",
+   "quote": "mun bylgjumælir, útbúinn sveifluvaka, verða að fylgja stöðinni",
+   "page": 81,
+   "check": false
+  },
+  {
+   "term": "rás",
+   "variants": [
+    "síðasta rás"
+   ],
+   "en": [
+    "stage"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Stig í sendi eða magnara; „síðasta rás“ = lokastig.",
+   "quote": "Mesta orka, sem leyfð verður, mun vera 50w á plötu síðustu rásar.",
+   "page": 81,
+   "check": true
+  },
+  {
+   "term": "amatörviðskipti",
+   "variants": [],
+   "en": [
+    "amateur communications"
+   ],
+   "kind": "annað",
+   "meaning": "Fjarskipti milli radíóamatöra.",
+   "quote": "munu þeir, sem hlustað hafa á amatörviðskipti, hafa heyrt þær notaðar",
+   "page": 81,
+   "check": false
+  }
+ ],
+ "articles": [
+  {
+   "title": "Væntanleg reglugerð um radíóleyfi áhugamanna",
+   "title_inferred": true,
+   "type": "reglur",
+   "summary": "Reglugerðin var enn óbirt; síðan segir frá væntanlegum skilyrðum: tíðnisvið á 14, 28, 50, 144, 220 og 440 Mc, mest 50 W á plötu, umsækjendur 16 ára og í Í.R.A., morse 60 stafir á mínútu og kunnátta í Q-skammstöfunum, tíðnimælir á hverri stöð.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "reglugerð",
+    "tíðnisvið",
+    "leyfismál",
+    "próf"
+   ],
+   "pdf_page_start": 81,
+   "pdf_page_end": 81,
+   "printed_page_start": 81,
+   "confidence": "high",
+   "notes": "Undir fyrirsögninni „Félag radíóamatöra“; titillinn saminn fyrir skrána."
+  },
+  {
+   "title": "Q.-málið: spurningar",
+   "title_inferred": false,
+   "type": "námskeið",
+   "summary": "Listi yfir alþjóðlegu Q-skammstafanirnar í spurnarformi (QRA–QUM) úr II. viðauka reglna um loftskeytaviðskipti; svörin birtust í næsta blaði.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "Q-kóðar",
+    "skammstafanir",
+    "morse"
+   ],
+   "pdf_page_start": 81,
+   "pdf_page_end": 83,
+   "printed_page_start": 81,
+   "confidence": "high",
+   "notes": "Listinn sjálfur er aðeins í skönnunum (bls. 81–83), ekki skráður orð fyrir orð."
+  }
+ ]
+}

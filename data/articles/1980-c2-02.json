@@ -1,0 +1,92 @@
+{
+  "issue": "1980-c2-02",
+  "pages": [1, 8],
+  "issue_meta": {
+    "date_text": "2. árg. 2. tbl. 1980, febrúar",
+    "month": 2,
+    "editors": [{"name": "Kristinn Andersen", "callsign": "TF3KX"}],
+    "note": "Bls. 6–8 eru auglýsingar og haus (aðeins sem myndir). Á bls. 3 er stutt fundarboð aðalfundar ÍRA 3. febrúar 1980."
+  },
+  "officials": [
+    {"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður",
+     "year": 1980, "year_end": null, "source": "haus", "page": 8}
+  ],
+  "review": [],
+  "articles": [
+    {
+      "title": "Tölfræði um fjölda radíóamatöra",
+      "title_inferred": true,
+      "type": "annað",
+      "summary": "Höfundur kannaði þróun fjölda leyfishafa á Íslandi út frá skrá sem Ólafur Arason hjá Radíóeftirlitinu tók saman. Fjölgunin fylgir veldisvísisfalli og spáð er að leyfi einstaklingsstöðva verði um 200 í árslok 1986 (nú um 111). Óskað er eftir samanburðartölum frá öðrum löndum.",
+      "authors": [{"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "höfundur"}],
+      "mentioned": [{"name": "Ólafur Arason", "callsign": null}],
+      "callsigns": ["TF3KX"],
+      "tags": ["tölfræði", "leyfishafar", "fjöldi amatöra", "Radíóeftirlitið"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 2,
+      "printed_page_start": 1,
+      "confidence": "high",
+      "notes": "Línurit fylgir ekki textalaginu."
+    },
+    {
+      "title": "Um 80 m innanlandsnet og 2m/80m endurvarpsstöð",
+      "title_inferred": true,
+      "type": "tækni",
+      "summary": "TF3KB ræðir hugmynd TF3OM um 80 m innanlandsnet: vanda við squelch og tíðninákvæmni, hvaða sendingartegundir skuli nota og hugsanlega sameiginlega RTTY-tíðni. Hann vekur einnig athygli á hugmynd úr CQ TF 1975 um endurvarpsstöð sem tengir 80 m og 2 m til að auka langdrægni.",
+      "authors": [{"name": null, "callsign": "TF3KB", "role": "höfundur"}],
+      "mentioned": [{"name": null, "callsign": "TF3OM"}],
+      "callsigns": ["TF3KB", "TF3OM"],
+      "tags": ["80 m", "2 m", "innanlandsnet", "endurvarpsstöð", "RTTY", "squelch"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Kassamynd af endurvarpsstöð fylgir ekki textalaginu."
+    },
+    {
+      "title": "DX-fréttir",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Skilyrði í janúar mjög góð á 10–80 m, einkum á 40 og 80 m. Listi yfir stöðvar úr dagbók Haraldar, TF3NA. Fréttir af DX-leiðangri ZL1ADI og ZL1AMO til Kína (BY2F), VE3BVD/ST2 í Súdan og PP0MAG á Trindade (op. PY1MAG).",
+      "authors": [{"name": null, "callsign": "TF3YH", "role": "höfundur"}],
+      "mentioned": [{"name": "Haraldur", "callsign": "TF3NA"}, {"name": null, "callsign": "ZL1ADI"}, {"name": null, "callsign": "ZL1AMO"}, {"name": null, "callsign": "VE3BVD"}, {"name": null, "callsign": "PY1MAG"}],
+      "callsigns": ["TF3YH", "TF3NA", "JX9WT", "FK8CR", "HH2MC", "TA1NAG", "5Z4YV", "J6LOO", "J3AJ", "HM5PX", "8Z4A", "JW8FG", "3D6BW", "9G1JX", "ZD8TC", "VP2SAX", "ZS3BT", "TZ4QSA", "C6ACY", "BY2F", "ZL1ADI", "ZL1AMO", "VE3BVD", "VE3FRA", "PP0MAG", "PY1MAG"],
+      "tags": ["DX", "skilyrði", "DX-leiðangrar", "Kína", "CW", "SSB"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Kallmerkið „6Y/8FZ“ óljóst og sleppt."
+    },
+    {
+      "title": "DXCC-staðan",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Staðfest DXCC-lönd félagsmanna: TF3CW 204, TF3YH 201, TF3SG 160, TF3JB 148, TF3BB 140, TF3DC/TF5DC 132, TF3-035 119, TF3US 119, TF3AC 105 og fleiri, m.a. TF3-033 með 30 lönd.",
+      "authors": [],
+      "mentioned": [{"name": null, "callsign": "TF3CW"}, {"name": null, "callsign": "TF3YH"}, {"name": null, "callsign": "TF3SG"}, {"name": null, "callsign": "TF3JB"}, {"name": null, "callsign": "TF3BB"}, {"name": null, "callsign": "TF3US"}, {"name": null, "callsign": "TF3DC"}, {"name": null, "callsign": "TF3AC"}, {"name": null, "callsign": "TF3HN"}, {"name": null, "callsign": "TF3UA"}, {"name": null, "callsign": "TF3BS"}, {"name": null, "callsign": "TF3GCN"}, {"name": null, "callsign": "TF3KX"}, {"name": null, "callsign": "TF3SO"}, {"name": null, "callsign": "TF3KCN"}, {"name": null, "callsign": "TF3ANN"}, {"name": null, "callsign": "TF3LJ"}],
+      "callsigns": ["TF3CW", "TF3YH", "TF3SG", "TF3JB", "TF3BB", "TF3-035", "TF3US", "TF3DC", "TF5DC", "TF3AC", "TF3HN", "TF3UA", "TF3BS", "TF3GCN", "TF3KX", "TF3-033", "TF3SO", "TF3KCN", "TF3ANN", "TF5AKU", "TF3LJ"],
+      "tags": ["DXCC", "QSL", "listi"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "medium",
+      "notes": "„TF3AMN 1“ túlkað sem TF3ANN (var með 1 land í fyrri listum). TF3DC/TF5DC með 132 hér en 152 í síðasta blaði; önnur talan er líklega prentvilla."
+    },
+    {
+      "title": "CQ TEST – ARRL DX-keppnin",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Nýr mánaðarlegur keppnisdálkur. Kynntar reglur ARRL DX-keppninnar 1980 (CW 16.–17. feb., SSB 1.–2. mars): DX–DX-sambönd nú leyfð, einsbandsþátttaka og QRP-flokkur, skipti á RS(T) og afli, stigagjöf og margfaldarar og hvert senda skal dagbækur.",
+      "authors": [{"name": null, "callsign": "TF3CW", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3CW", "4U1ITU"],
+      "tags": ["ARRL DX", "keppni", "keppnisreglur", "QRP"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

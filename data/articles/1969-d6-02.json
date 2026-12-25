@@ -1,0 +1,150 @@
+{
+  "issue": "1969-d6-02",
+  "pages": [1, 10],
+  "issue_meta": {
+    "date_text": "6. árgangur, 2. tölublað, október 1969",
+    "month": 10,
+    "editors": [{"name": "Jón Þ. Jónsson", "callsign": "TF3JA"}],
+    "note": "Forsíðan, gerð og gefin félaginu af Guðjóni Einarssyni í tilefni opnunar félagsheimilisins, sýnir nýtt félagsheimili ÍRA að Vesturgötu 68 og stjórnarmenn á fyrsta stjórnarfundinum þar (frá vinstri TF3BV, TF3JJ, TF3MA, TF3HS)."
+  },
+  "officials": [
+    {"name": "Jón Þ. Jónsson", "callsign": "TF3JA", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 1969, "year_end": null, "source": "haus", "page": 2},
+    {"name": null, "callsign": "TF3HS", "role": "formaður", "role_text": "formaður", "year": 1969, "year_end": null, "source": "grein", "page": 3},
+    {"name": null, "callsign": "TF3BV", "role": "meðstjórnandi", "role_text": "stjórnarmeðlimur", "year": 1969, "year_end": null, "source": "grein", "page": 3},
+    {"name": null, "callsign": "TF3JJ", "role": "meðstjórnandi", "role_text": "stjórnarmeðlimur", "year": 1969, "year_end": null, "source": "grein", "page": 3},
+    {"name": null, "callsign": "TF3MA", "role": "meðstjórnandi", "role_text": "stjórnarmeðlimur", "year": 1969, "year_end": null, "source": "grein", "page": 3},
+    {"name": null, "callsign": "TF3JJ", "role": "annað", "role_text": "talsmaður ÍRA gagnvart Póst- og símamálastjórninni", "year": 1969, "year_end": null, "source": "grein", "page": 4}
+  ],
+  "review": [
+    {
+      "page": 7,
+      "kind": "óvíst",
+      "text": "„Refaveiðar“ er undirritað „TFJJ“; túlkað sem TF3JJ."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Forsíðumynd: Nýtt félagsheimili ÍRA að Vesturgötu 68",
+      "title_inferred": true,
+      "type": "annað",
+      "summary": "Efri myndin sýnir húsið að Vesturgötu 68 með merkingunni „Félagsheimili Í.R.A.“; á neðri myndinni sitja stjórnarmenn á fyrsta stjórnarfundinum í nýja húsnæðinu, frá vinstri TF3BV, TF3JJ, TF3MA og TF3HS.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Guðjón Einarsson", "callsign": null},
+        {"name": null, "callsign": "TF3BV"},
+        {"name": null, "callsign": "TF3JJ"},
+        {"name": "Matti", "callsign": "TF3MA"},
+        {"name": null, "callsign": "TF3HS"}
+      ],
+      "callsigns": ["TF3BV", "TF3JJ", "TF3MA", "TF3HS"],
+      "tags": ["forsíða", "félagsheimili", "Vesturgata 68", "stjórn"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "medium",
+      "notes": "Myndatexti er á bls. 3 (prentuð bls. 1). Guðjón Einarsson gerði forsíðuna; ekki sagt beinlínis að hann hafi tekið myndirnar."
+    },
+    {
+      "title": "Húsnæðismál ÍRA",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Formaður rekur sögu húsnæðismála félagsins: frá 1964 hafði það tvö herbergi að Fríkirkjuvegi 11 hjá Æskulýðsráði, en nú hefur það leigt húsnæði að Vesturgötu 68, sem félagsmenn hafa innréttað sjálfir og tekið var í notkun 8. október 1969. Lýst er herbergjunum, þörf á hærri félagsgjöldum (150 kr. síðan 1965) og fyrirhuguðu morsenámskeiði.",
+      "authors": [{"name": null, "callsign": "TF3HS", "role": "höfundur"}],
+      "mentioned": [{"name": null, "callsign": "TF3JJ"}, {"name": "Guðjón Einarsson", "callsign": null}, {"name": null, "callsign": "TF3BV"}, {"name": "Matti", "callsign": "TF3MA"}],
+      "callsigns": ["TF3HS", "TF3JJ", "TF3BV", "TF3MA"],
+      "tags": ["félagsaðstaða", "félagsheimili", "Vesturgata 68", "Fríkirkjuvegur 11", "félagsgjöld", "morse"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 3,
+      "printed_page_start": 0,
+      "confidence": "high",
+      "notes": "Undirritað „TF3HS Formaður“; eftirmáli með lýsingu forsíðu og opnunartíma (fimmtudaga kl. 20.30) fylgir. Haus blaðsins efst á bls. 2."
+    },
+    {
+      "title": "P&S málefni",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Talsmaður ÍRA gagnvart Póst- og símamálastjórninni segir frá stöðu mála: tillögur ÍRA að nýjum reglum voru afhentar í mars 1969, stefnt er að gagnkvæmum leyfissamningi við Bandaríkin vegna amatöra á Keflavíkurflugvelli og rætt um skráningu hlustara. Póstþjónustan neitar að fara með QSL-kort sem prentað mál og íslensku QSL-skrifstofunni var lokað.",
+      "authors": [{"name": null, "callsign": "TF3JJ", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3JJ"],
+      "tags": ["Póst- og símamálastjórnin", "reglugerð", "gagnkvæm leyfi", "hlustarar", "QSL", "Keflavíkurflugvöllur"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 5,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Operation Hotspring",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Frásögn af útilegu (Field Day) ÍRA-félaga á Reykjanestá 21.–22. júní 1969 með fjórum stöðvum, 20 m loftnetsmastri, loftbelgjum og DDRR-loftneti. Árangurinn varð 208 sambönd á fjórum böndum við 44 lönd.",
+      "authors": [{"name": null, "callsign": "TF3AU", "role": "höfundur"}],
+      "mentioned": [
+        {"name": null, "callsign": "TF3BT"},
+        {"name": "Matti", "callsign": "TF3MA"},
+        {"name": null, "callsign": "TF3BH"},
+        {"name": "Reidar Óskarsson", "callsign": null},
+        {"name": "Ásgeir Sigurðsson", "callsign": null},
+        {"name": "Gunnar Guðlaugsson", "callsign": null},
+        {"name": null, "callsign": "TF3ST"},
+        {"name": "Sveinn", "callsign": "TF3SG"},
+        {"name": null, "callsign": "TF3BB"},
+        {"name": null, "callsign": "TF3HS"},
+        {"name": "Haddi", "callsign": null},
+        {"name": "Birgir Thomsen", "callsign": null},
+        {"name": "Kristinn Daníelsson", "callsign": null},
+        {"name": null, "callsign": "WA2CZQ"},
+        {"name": null, "callsign": "TF3JJ"},
+        {"name": "Jón Þ. Jónsson", "callsign": "TF3JA"},
+        {"name": null, "callsign": "TF2WHI"}
+      ],
+      "callsigns": ["TF3AU", "TF3BT", "TF3MA", "TF3BH", "TF3ST", "TF3SG", "TF3BB", "TF3HS", "WA2CZQ", "TF3JJ", "TF3JA", "TF2WHI"],
+      "tags": ["Field Day", "útilega", "Reykjanes", "loftnet", "loftbelgir", "DX"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 6,
+      "printed_page_start": 3,
+      "confidence": "medium",
+      "notes": "Sveinn talinn TF3SG (TF3SG kom með loftbelgina). Birgir Thomsen er líklega TF3BT en það er ekki sagt berum orðum; „Haddi“ óþekktur. Einnig nefndur „Ásgeir“ (eiginkona hans kom) – óljóst hvort það er Ásgeir Sigurðsson."
+    },
+    {
+      "title": "Refaveiðar",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Gamansöm frásögn af refaveiðum 13. júlí 1969 sem Matti, TF3MA, og Jón, TF3JA, boðuðu með skömmum fyrirvara frá Geithálsi. Refurinn Matti faldist í trjárunna við Heiðmörk; Kristján, TF3KB, fann hann fyrstur á klukkustund og Gústi, TF3AU, á tveimur, en aðrir villtust og enduðu á að leita á bíl.",
+      "authors": [{"name": null, "callsign": "TF3JJ", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Matti", "callsign": "TF3MA"},
+        {"name": "Jón Þ. Jónsson", "callsign": "TF3JA"},
+        {"name": "Kristján", "callsign": "TF3KB"},
+        {"name": "Gústi", "callsign": "TF3AU"},
+        {"name": "Gústi", "callsign": "TF3OM"},
+        {"name": "Reidar", "callsign": null},
+        {"name": "Kristinn Daníelsson", "callsign": null},
+        {"name": null, "callsign": "TF3BV"}
+      ],
+      "callsigns": ["TF3JJ", "TF3MA", "TF3JA", "TF3KB", "TF3AU", "TF3OM", "TF3BV"],
+      "tags": ["refaveiðar", "miðun", "Geitháls", "Heiðmörk"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 10,
+      "printed_page_start": 5,
+      "confidence": "medium",
+      "notes": "Undirritað „TFJJ“, túlkað sem TF3JJ. Jón, TF3JA („Jón John“), nefndur fullu nafni úr haus blaðsins."
+    },
+    {
+      "title": "DX-hornið",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Listi yfir DX-stöðvar sem náðust í júlí 1969 á 15 m og 20 m (SSB og AM), með tímum í GMT.",
+      "authors": [{"name": null, "callsign": "TF3BV", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3BV", "W6VUW", "W5FCX", "VE2NV", "EA6RH", "I1MRD", "KR6NR", "UA4PW", "W7AZG", "JW1CI", "EL8H", "SM5CCT", "HI8LA", "EA8FP", "4X4YM", "CE4CD", "6Y5ET", "VP9VV", "HV3SJ", "CN8AP", "GC3UMX"],
+      "tags": ["DX", "15 m", "20 m", "SSB"],
+      "pdf_page_start": 10,
+      "pdf_page_end": 10,
+      "printed_page_start": 8,
+      "confidence": "high",
+      "notes": "DX-stöðvar aðeins í callsigns."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+ "issue": "1947-u10-02",
+ "pages": [
+  35,
+  35
+ ],
+ "issue_meta": {
+  "date_text": "10. árg., 2. tbl., 3. febrúar 1947",
+  "month": 2,
+  "editors": [
+   {
+    "name": "Sigurður Halldórsson",
+    "callsign": null
+   }
+  ],
+  "note": ""
+ },
+ "officials": [
+  {
+   "name": "Sigurður Halldórsson",
+   "callsign": null,
+   "role": "ritstjóri",
+   "role_text": "ritstjóri síðu félagsins í Útvarpstíðindum",
+   "year": 1947,
+   "year_end": null,
+   "source": "grein",
+   "page": 35
+  }
+ ],
+ "review": [
+  {
+   "page": 35,
+   "kind": "annað",
+   "text": "Formaður danskra radíóamatöra, Börge Otzen, er sagður formaður „R.D.R.“; danska landsfélagið hét E.D.R. (sbr. 17. tbl. 1946). Prentvilla eða annað félag?"
+  }
+ ],
+ "terms": [
+  {
+   "term": "reglugerð um sendileyfi",
+   "variants": [
+    "reglugerð"
+   ],
+   "en": [
+    "licensing regulations"
+   ],
+   "kind": "annað",
+   "meaning": "Fyrstu reglur um sendileyfi áhugamanna, sem biðu staðfestingar snemma árs 1947.",
+   "quote": "beðið var eftir staðfestingu á reglugerð um sendileyfi alveg fram til þess að Útvarpstíðindin fóru í pressuna",
+   "page": 35,
+   "check": false
+  },
+  {
+   "term": "R.D.R.",
+   "variants": [],
+   "en": [],
+   "kind": "stofnun",
+   "meaning": "Skammstöfun á félagi danskra radíóamatöra eins og hún er prentuð hér (danska landsfélagið heitir annars E.D.R.).",
+   "quote": "Hr. Börge Otzen, form. danskra radioamatöra (R.D.R.), sendi félagi íslenzkra radioamatöra símskeyti",
+   "page": 35,
+   "check": true
+  },
+  {
+   "term": "málgagn",
+   "variants": [],
+   "en": [
+    "organ",
+    "official publication"
+   ],
+   "kind": "annað",
+   "meaning": "Blað eða rit sem flytur mál félags; hér Útvarpstíðindi sem eina málgagn Í.R.A.",
+   "quote": "vegna þess að þau eru eina málgagn félagsins",
+   "page": 35,
+   "check": false
+  }
+ ],
+ "articles": [
+  {
+   "title": "Síða radioamatöra",
+   "title_inferred": false,
+   "type": "reglur",
+   "summary": "Síðan fellur að mestu niður því reglugerðin um sendileyfi beið enn staðfestingar ráðherra og póst- og símamálastjóra. Börge Otzen, formaður danskra radíóamatöra, biður íslenska amatöra að hlusta á Dani á 20 m; stjórnin hvetur félaga til að kaupa Útvarpstíðindi.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": "Börge Otzen",
+     "callsign": null
+    },
+    {
+     "name": "Sigurður Halldórsson",
+     "callsign": null
+    }
+   ],
+   "callsigns": [],
+   "tags": [
+    "reglugerð",
+    "leyfismál",
+    "Danmörk",
+    "20 m",
+    "Útvarpstíðindi"
+   ],
+   "pdf_page_start": 35,
+   "pdf_page_end": 35,
+   "printed_page_start": 35,
+   "confidence": "high",
+   "notes": "Útvarpstíðindi eru sögð „eina málgagn félagsins“."
+  }
+ ]
+}

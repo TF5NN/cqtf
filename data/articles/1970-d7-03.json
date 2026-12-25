@@ -1,0 +1,235 @@
+{
+  "issue": "1970-d7-03",
+  "pages": [1, 9],
+  "issue_meta": {
+    "date_text": "7. árg., 3. tbl. 1970, desember",
+    "month": 12,
+    "editors": [{"name": "Birgir Baldursson", "callsign": "TF3BB"}],
+    "note": "Jólablað (\"Gleðileg jól\" á bls. 8)."
+  },
+  "officials": [
+    {"name": "Birgir Baldursson", "callsign": "TF3BB", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður CQ TF", "year": 1970, "year_end": null, "source": "haus", "page": 1},
+    {"name": "Garðar", "callsign": "TF3IC", "role": "formaður", "role_text": "formaður", "year": 1970, "year_end": null, "source": "grein", "page": 2}
+  ],
+  "review": [
+    {
+      "page": 2,
+      "kind": "ósamræmi",
+      "text": "Gesturinn Heino er ýmist DL2EA eða DL2LA. Klúbbstöðin er einu sinni prentuð „TF3TRA“ (á líklega að vera TF3IRA)."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Orð frá formanni",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Formaður hvetur félaga til að nota nýju klúbbstöðina TF3IRA og manna hana öll fimmtudagskvöld, m.a. á CW og AM. Hann bendir á erlend amatörblöð í félagsheimilinu, stingur upp á að ljúka refakonverterunum og halda refaveiðar, og leggur til gestabók, enda líta 15–20 manns inn á fimmtudagskvöldum.",
+      "authors": [{"name": "Garðar", "callsign": "TF3IC", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Hallgrímur", "callsign": "TF3HS"},
+        {"name": null, "callsign": "TF5TP"}
+      ],
+      "callsigns": ["TF3IC", "TF3HS", "TF5TP", "TF3IRA"],
+      "tags": ["klúbbstöð", "félagsaðstaða", "80 m", "CW", "AM", "refaveiðar"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 2,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað \"formaður TF3IC\"; fornafnið Garðar tekið úr greininni um Uxahala í sama blaði. Klúbbstöðin er nefnd bæði \"TF3TRA\" (líklega prentvilla) og TF3IRA."
+    },
+    {
+      "title": "Heimsókn erlendra amatöra",
+      "title_inferred": false,
+      "type": "frásögn",
+      "summary": "Forseti þýska félagsins DARC, Karl Schultheiss DL1QK, kom við á Íslandi ásamt fylgdarfólki 29. september–1. október 1970 á heimleið frá Bandaríkjunum. Hópurinn hitti félaga, skoðaði félagsheimili ÍRA og sat hóf hjá formanni. Karl færði ÍRA fána DARC og Heino gaf merki DARC þeim sem fyrstur fengi KW-leyfi á Íslandi.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Karl Schultheiss", "callsign": "DL1QK"},
+        {"name": "Karen Witting", "callsign": null},
+        {"name": "Heino", "callsign": "DL2EA"},
+        {"name": "Manfred", "callsign": null},
+        {"name": "Garðar", "callsign": "TF3IC"},
+        {"name": "Guðjón Einarsson", "callsign": null},
+        {"name": "Hallgrímur", "callsign": "TF3HS"},
+        {"name": "Jóhannes", "callsign": "TF3JJ"}
+      ],
+      "callsigns": ["DL1QK", "DL2EA", "TF3IC", "TF3HS", "TF3JJ"],
+      "tags": ["DARC", "Þýskaland", "heimsókn", "erlendir gestir"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "medium",
+      "notes": "Kallmerki Heinos er ritað bæði DL2EA og DL2LA; óvíst hvort er rétt. Kallmerki Karls ritað \"DL 1 QK\". Samkvæmt AI-rannsókn 14.12.2026 (óstaðfest af ÍRA) (V-011): Heino er DL2EA (Heinrich Bongers); DL2LA er prentvilla og TF3TRA á að vera TF3IRA."
+    },
+    {
+      "title": "I.A.R.U. Region 1 fréttir",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Fréttir úr fréttabréfi IARU Region 1: Suður-afríska félagið SARL (1100 félagar) hefur gengið í svæðið og eru félögin nú 36. Pólska félagið PZK fagnar 40 ára afmæli; fjallað um sögu þess, fyrsta formann og forskeytin TP, SP og sérstaka forskeytið 3Z.",
+      "authors": [{"name": "Hallgrímur", "callsign": "TF3HS", "role": "höfundur"}],
+      "mentioned": [{"name": "Janusz Groszkowski", "callsign": null}],
+      "callsigns": ["TF3HS"],
+      "tags": ["IARU", "Region 1", "Pólland", "Suður-Afríka", "forskeyti"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Undirritað \"'3Hs\"; nafnið Hallgrímur úr sama blaði."
+    },
+    {
+      "title": "Félagsfundur",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Frásögn af félagsfundi í Lindarbæ mánudaginn 30. nóvember 1970, þar sem um tuttugu mættu. Carl Eiríksson útskýrði rásir til að aðlaga sendi að loftneti, m.a. fyrir transistorsenda, og sýndi verklega hvernig stilla má langan vír með hjálp 50 ohm gerviálags.",
+      "authors": [{"name": "Kiddi", "callsign": "TF3KD", "role": "höfundur"}],
+      "mentioned": [{"name": "Carl Eiríksson", "callsign": null}],
+      "callsigns": ["TF3KD"],
+      "tags": ["félagsfundur", "loftnet", "aðlögun", "sendir", "fyrirlestur"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Undirritað \"TF3KD\"; gælunafnið Kiddi úr greininni um Uxahala í sama blaði."
+    },
+    {
+      "title": "Morse-námskeiðin og starfið",
+      "title_inferred": false,
+      "type": "námskeið",
+      "summary": "Litið yfir árangur morse- og radíótækninámskeiða ÍRA 1968 og 1969, sem skiluðu fáum nýjum amatörum í loftið. Nýtt morse-námskeið miðað við nýliðaleyfi (35 stafir á mínútu) hefst í janúar í umsjón TF3YL og TF3HS, og áformað er að selja segulbandsupptökur til kennslu úti á landi.",
+      "authors": [{"name": "Hallgrímur", "callsign": "TF3HS", "role": "höfundur"}],
+      "mentioned": [{"name": "Sigrún", "callsign": "TF3YL"}],
+      "callsigns": ["TF3HS", "TF3YL"],
+      "tags": ["morse", "námskeið", "nýliðaleyfi", "CW", "próf"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Titill prentaður \"Morze-námskeiðin og starfið\"."
+    },
+    {
+      "title": "Bjórdósavertikal",
+      "title_inferred": false,
+      "type": "annað",
+      "summary": "Gamansamur pistill um að Danir séu farnir að selja dósabjór og danskir amatörar afli sér þannig efnis í „Beer can vertical“ loftnet; spurt hve lengi íslenskir amatörar þurfi að bíða eftir sama loftnetsefni.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["loftnet", "lóðnet", "gaman", "Danmörk"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Ný tæki félagsins",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Póst- og símamálastjórnin afhenti ÍRA Collins-stöð (32V-1 sendir og 75A-1 viðtæki) sem Þorsteinn Gíslason á Seyðisfirði, einn fyrsti íslenski radíóamatörinn, hafði til afnota; stöðin á síðar að fara á minjasafn. TF3AU og TF3MA settu upp langvírsloftnet. Bréf stofnunarinnar er birt orðrétt.",
+      "authors": [{"name": "Jóhannes", "callsign": "TF3JJ", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Þorsteinn Gíslason", "callsign": null},
+        {"name": "Ágúst", "callsign": "TF3AU"},
+        {"name": "Matti", "callsign": "TF3MA"},
+        {"name": "Gunnlaugur Briem", "callsign": null},
+        {"name": "Sigurður Þorkelsson", "callsign": null}
+      ],
+      "callsigns": ["TF3JJ", "TF3AU", "TF3MA"],
+      "tags": ["klúbbstöð", "Collins", "Póst- og símamálastofnun", "gjöf", "loftnet"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": "Undirritað \"TF 3 JJ\"; nafnið Jóhannes úr sama blaði. Bréfið er undirritað af Sigurði Þorkelssyni f.h. póst- og símamálastjóra."
+    },
+    {
+      "title": "„Operation“ Uxahali",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Frásögn af field day ÍRA við Uxahryggi 26.–28. júní 1970 með níu þátttakendum. Sett var upp stöð á palli flutningabíls með rafstöð, 20 m og 80 m tvípólum og SB-101 og Svan 400; skilyrði voru slæm og alls náðust 24 sambönd. Höfundur hvetur til betri þátttöku og að fjölskyldur komi með.",
+      "authors": [{"name": "Sigrún", "callsign": "TF3YL", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Reidar", "callsign": null},
+        {"name": "Hrefna", "callsign": null},
+        {"name": "Matti", "callsign": "TF3MA"},
+        {"name": "Valdi", "callsign": "TF3SR"},
+        {"name": "Nína", "callsign": null},
+        {"name": "Hallgrímur", "callsign": "TF3HS"},
+        {"name": "Kiddi", "callsign": "TF3KD"},
+        {"name": "Ágúst", "callsign": "TF3AU"},
+        {"name": "Garðar", "callsign": "TF3IC"},
+        {"name": "Bergþóra", "callsign": null}
+      ],
+      "callsigns": ["TF3YL", "TF3MA", "TF3SR", "TF3HS", "TF3KD", "TF3AU", "TF3IC"],
+      "tags": ["field day", "Uxahryggir", "20 m", "80 m", "CW", "rafstöð"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Hallgrímur TF3HS er nefndur \"Haddi\" í textanum. \"XYL Nína\" er bæði nefnd sem kona Valda TF3SR og Garðars TF3IC; líklega villa í texta."
+    },
+    {
+      "title": "Transistor dipper",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Smíðalýsing á transistorknúnum dippmæli (AF139 sveifluvaki og AC126 DC-magnari) sem nota má til að finna resonanstíðni rása og loftneta, sem bylgjumæli og til að mæla óþekkta spólur og þétta. Lýst er spóluvafningi, kvörðun skalans og birt tafla yfir vafninga fyrir svið 1–200 MHz.",
+      "authors": [{"name": "Sigurbjörn Bjarnason", "callsign": null, "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["smíði", "dippmælir", "mælitæki", "transistor"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 8,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": "Taflan á bls. 8 er sundurtætt í textalaginu."
+    },
+    {
+      "title": "AMSAT",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Kynning á AMSAT (Radio Amateur Satellite Corporation), sem stuðlar að smíði gervitungla fyrir radíóamatöra. Árgjald er 5 dalir fyrir einstaklinga og 10 fyrir klúbba. Næsta gervitungl, AMSAT OSCAR-B (OSCAR 6), verður fjölrása endurvarpi knúinn sólarrafhlöðum.",
+      "authors": [{"name": "Matti", "callsign": "TF3MA", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3MA"],
+      "tags": ["gervitungl", "AMSAT", "OSCAR"],
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
+      "printed_page_start": 9,
+      "confidence": "high",
+      "notes": "Undirritað \"'3ma\"; gælunafnið Matti úr sama blaði."
+    },
+    {
+      "title": "VHF Region 1 band plan",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Birt er nýsamþykkt bandskipulag IARU Region 1 fyrir 144, 432 og 1296 MHz með tíðnum fyrir CW, kalltíðni farstöðva, RTTY, SSB og vita, og amatörar beðnir að fara eftir því.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["bandskipulag", "VHF", "UHF", "2 m", "70 cm", "Region 1"],
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
+      "printed_page_start": 9,
+      "confidence": "high",
+      "notes": "Ein tíðnin er prentuð \"145,950 til 144,600\" (líklega villa)."
+    },
+    {
+      "title": "80 metrarnir",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Ritstjóri harmar að lítið heyrist í TF-stöðvum á 80 m, sem áður var líflegt band á 3505 kHz, og leggur til að ÍRA komi upp innanlandsneti á 80 m á CW, AM og SSB á fastri tíðni.",
+      "authors": [{"name": "Birgir Baldursson", "callsign": "TF3BB", "role": "höfundur"}],
+      "mentioned": [
+        {"name": null, "callsign": "TF5TP"},
+        {"name": null, "callsign": "TF3ST"}
+      ],
+      "callsigns": ["TF3BB", "TF5TP", "TF3ST"],
+      "tags": ["80 m", "net", "CW", "AM", "SSB"],
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
+      "printed_page_start": 9,
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

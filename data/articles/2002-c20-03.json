@@ -1,0 +1,227 @@
+{
+  "issue": "2002-c20-03",
+  "pages": [1, 16],
+  "issue_meta": {
+    "date_text": "3. tbl. 20. árg., sep. 2002",
+    "month": 9,
+    "editors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW"}],
+    "note": "Forsíðumynd: fundargestir á fundi NRAU (norrænna landsfélaga radíóamatöra) í Borgarnesi 22.–24. ágúst 2002 í boði ÍRA, fyrir framan Hótel Borgarnes; mynd LA4LN. Enginn er nafngreindur. Blaðið er að mestu helgað NRAU-fundinum."
+  },
+  "officials": [
+    {"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "formaður", "role_text": "formaður", "year": 2002, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Sveinbjörn Jónsson", "callsign": "TF3VET", "role": "varaformaður", "role_text": "varaformaður", "year": 2002, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS", "role": "ritari", "role_text": "ritari", "year": 2002, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Ársæll Óskarsson", "callsign": "TF3AO", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 2002, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Bjarni Sverrisson", "callsign": "TF3GB", "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 2002, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Benedikt Guðnason", "callsign": "TF3TNT", "role": "varamaður", "role_text": "varamaður", "year": 2002, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Valtýr Einarsson", "callsign": "TF3VG", "role": "varamaður", "role_text": "varamaður", "year": 2002, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 2002, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "annað", "role_text": "fulltrúi ÍRA á NRAU-fundi", "year": 2002, "year_end": null, "source": "grein", "page": 10},
+    {"name": "Kristján", "callsign": "TF3KB", "role": "annað", "role_text": "fulltrúi ÍRA á NRAU-fundi", "year": 2002, "year_end": null, "source": "grein", "page": 10},
+    {"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "annað", "role_text": "fulltrúi ÍRA á NRAU-fundi", "year": 2002, "year_end": null, "source": "grein", "page": 10},
+    {"name": "Benedikt Guðnason", "callsign": "TF3TNT", "role": "annað", "role_text": "fulltrúi ÍRA á NRAU-fundi", "year": 2002, "year_end": null, "source": "grein", "page": 10}
+  ],
+  "review": [
+    {"page": 11, "kind": "leiðrétt", "text": "Fyrirsögnin á bls. 11 er prentuð „Punktar frá NARU fundi í Borgarnesi“; leiðrétt í „NRAU“ eins og í efnisyfirliti."},
+    {"page": 10, "kind": "óvíst", "text": "Greinin „qrp á qro tækjum“ byggir á grein Steve White, G3ZVW, í RadCom („TF3GB þýddi og endursagði“) en TF3GB bætir við eigin tilraunum; báðir skráðir höfundar. Er það rétt mat?"},
+    {"page": 10, "kind": "óvíst", "text": "Fulltrúar ÍRA á NRAU-fundinum (TF3HP, TF3KB, TF3KX, TF3TNT, sbr. „Að loknum NRAU fundi“) eru skráðir sem embætti („annað“); á það heima í embættasögunni? Fullt nafn TF3KB (Kristján) kemur ekki fram í blaðinu."}
+  ],
+  "articles": [
+    {
+      "title": "Frá ritstjóra",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Ritstjóri segir NRAU-fundinn í Borgarnesi hafa tekist vel og tekur undir hvatningu gjaldkera um að félagar styrki íslensku fulltrúana. Hann kynnir tvær tillögur um að fjölga margföldurum Íslands í NRAU-Baltic keppninni, annars vegar eftir kallsvæðum TF1–TF0 og hins vegar eftir 13 landssvæðum og sveitarfélögum.",
+      "authors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF5BW"],
+      "tags": ["NRAU", "Borgarnes", "NRAU-Baltic", "keppni", "margfaldarar"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Frá formanni",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Formaður hvetur félaga til að svara erlendum gestum á 2 m endurvarpa og segir frá undirbúningi og framkvæmd NRAU-ráðstefnunnar á Hótel Borgarnesi í ágúst 2002, sem flutt var frá Hvanneyri. Íslensku fulltrúarnir skiptu sér í HF- og VHF-nefndir og erlendir gestir luku lofsorði á skipulagið, sbr. skeyti frá Jari OH2BU.",
+      "authors": [{"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Guðlaugur K. Jónsson", "callsign": "TF8GX"},
+        {"name": "Kristinn Andersen", "callsign": "TF3KX"},
+        {"name": "Benedikt Guðnason", "callsign": "TF3TNT"},
+        {"name": "Kristján", "callsign": "TF3KB"},
+        {"name": "Jari", "callsign": "OH2BU"},
+        {"name": "Jussi", "callsign": "OH5LK"},
+        {"name": "Sven", "callsign": "OZ7S"}
+      ],
+      "callsigns": ["TF3HP", "TF8GX", "TF3KX", "TF3TNT", "TF3KB", "OH2BU", "OH5LK", "OZ7S"],
+      "tags": ["NRAU", "Borgarnes", "2 m", "endurvarpi", "IARU"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 4,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Nefnt er „TF/PA0---“ (kallmerki ekki gefið að fullu); ekki skráð. Nöfn TF8GX og TF3KX fyllt inn úr öðrum greinum blaðsins. Sven OZ7S tekur við formennsku NRAU."
+    },
+    {
+      "title": "VHF umræður NRAU í Borgarnesi 2002",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Kristinn Andersen segir frá starfi VHF-hóps NRAU-fundarins í Borgarnesi 22.–24. ágúst 2002: Baltic-Nordic Field Day lögð niður, raðnúmer ekki tekin upp í Nordic Activity Contest og tillögur til IARU Region 1 um tíðniskipulag á 70 cm vegna ISM-truflana. Einnig ráð um VHF-sambönd frá Íslandi til Evrópu (meteor scatter, norðurljós, WSJT).",
+      "authors": [{"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Kristján", "callsign": "TF3KB"},
+        {"name": "Benedikt Guðnason", "callsign": "TF3TNT"},
+        {"name": "Ivan", "callsign": "OZ7IS"},
+        {"name": "Kjell", "callsign": "LA8KV"},
+        {"name": "Jussi", "callsign": "OH5LK"},
+        {"name": "Anders", "callsign": "SM2ECL"}
+      ],
+      "callsigns": ["TF3KX", "TF3KB", "TF3TNT", "OZ7IS", "LA8KV", "OH5LK", "SM2ECL"],
+      "tags": ["NRAU", "VHF", "IARU Region 1", "70 cm", "meteor scatter", "EME", "bandplan"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 14,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": "Framhald á bls. 14."
+    },
+    {
+      "title": "Knarrarós 2002",
+      "title_inferred": false,
+      "type": "frásögn",
+      "summary": "Fjórða árið í röð virkjuðu ÍRA-félagar Knarrarósvita um vitahelgina 17.–18. ágúst 2002, með inverted-vee dípól og vertical-loftnet og um 500 W magnara. Mikil pile-up á 40 m, CW og SSB, og enduðu þeir með tæplega 600 sambönd. Næsta vitahelgi verður 3. helgina í ágúst 2003.",
+      "authors": [{"name": "Ársæll Óskarsson", "callsign": "TF3AO", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GB"},
+        {"name": "Sveinbjörn Jónsson", "callsign": "TF3VET"},
+        {"name": "Halldór", "callsign": "TF3GC"},
+        {"name": null, "callsign": "TF3S"},
+        {"name": null, "callsign": "TF3AS"},
+        {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS"},
+        {"name": "Hinrik", "callsign": null},
+        {"name": "Benedikt Guðnason", "callsign": "TF3TNT"},
+        {"name": null, "callsign": "TF3RJ"},
+        {"name": "Konni", "callsign": "TF3KE"},
+        {"name": "Vala", "callsign": "TF3VD"}
+      ],
+      "callsigns": ["TF3AO", "TF3HP", "TF3GB", "TF3VET", "TF3GC", "TF3S", "TF3AS", "TF3VS", "TF3TNT", "TF3RJ", "TF3KE", "TF3VD"],
+      "tags": ["vitahelgi", "Knarrarósviti", "40 m", "pile-up", "CW", "SSB"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 14,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": "Framhald á bls. 14. Efnisyfirlit ritar „Knarraós 2002“. Hinrik er yngri sonur TF3VS. Nöfn Halla, Bjarna, Sveinbjörns, Villa og Benna fyllt inn úr haus blaðsins."
+    },
+    {
+      "title": "qrp á qro tækjum",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Lýsing á rás (4011 CMOS sveifluvaki, spennutvöfaldari og spennudeilir) sem gefur -3,2 til -4,0 V á ALC-tengi Alinco DX70TH svo stilla megi útafl frá 100 W niður í millivött, eftir grein Steve White G3ZVW í RadCom. TF3GB prófaði einnig að nota -5 V úr tölvuspennugjafa með stilliviðnámi. Íhlutalisti fylgir.",
+      "authors": [
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GB", "role": "höfundur"},
+        {"name": "Steve White", "callsign": "G3ZVW", "role": "höfundur"}
+      ],
+      "mentioned": [],
+      "callsigns": ["TF3GB", "G3ZVW"],
+      "tags": ["QRP", "ALC", "smíði", "Alinco DX70TH", "RadCom", "sendir"],
+      "pdf_page_start": 8,
+      "pdf_page_end": 10,
+      "printed_page_start": 8,
+      "confidence": "high",
+      "notes": "Á bls. 10 er textinn blandaður saman við greinina „Að loknum NRAU fundi“ í textalaginu."
+    },
+    {
+      "title": "Að loknum NRAU fundi",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Gjaldkeri ÍRA segir fjárhag NRAU-fundarins standa á núlli en fulltrúar ÍRA, TF3HP, TF3KB, TF3KX og TF3TNT, greiði þátttöku sína sjálfir, alls um 85.000 kr. Hann hvetur félaga sem heima sátu til að leggja 1–2 þúsund krónur inn á reikning félagsins.",
+      "authors": [{"name": "Ársæll Óskarsson", "callsign": "TF3AO", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
+        {"name": "Kristján", "callsign": "TF3KB"},
+        {"name": "Kristinn Andersen", "callsign": "TF3KX"},
+        {"name": "Benedikt Guðnason", "callsign": "TF3TNT"}
+      ],
+      "callsigns": ["TF3AO", "TF3HP", "TF3KB", "TF3KX", "TF3TNT"],
+      "tags": ["NRAU", "fjármál", "styrkur", "Borgarnes"],
+      "pdf_page_start": 10,
+      "pdf_page_end": 10,
+      "printed_page_start": 10,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Punktar frá NRAU fundi í Borgarnesi",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Formaður segir frá umræðum á NRAU-fundinum: tillaga DARC um ný fjárframlög til IARU (500 evrur fyrir smá félög) sem myndi hækka gjöld ÍRA mikið, NAC-Baltic keppnin 13.01.2003 þar sem margföldurum Íslands verður fjölgað í 10, og reglur um skipti og endurbirtingu tímarita félaganna.",
+      "authors": [{"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3HP"],
+      "tags": ["NRAU", "IARU", "fjármál", "NAC-Baltic", "keppni", "tímarit"],
+      "pdf_page_start": 11,
+      "pdf_page_end": 11,
+      "printed_page_start": 11,
+      "confidence": "high",
+      "notes": "Dálkar á síðunni eru blandaðir í textalaginu."
+    },
+    {
+      "title": "SM-TF",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Sænski amatörinn Eric SM1TDE segir frá vikudvöl á Íslandi 23. feb.–1. mars 2002 sem TF/SM1TDE hjá Gulla TF8GX í Keflavík. Hann hafði 4232 QSO, þar af 3533 á CW, 387 á SSB og 312 á RTTY, mest á WARC-böndum, og skoðaði Bláa lónið, Geysi og Gullfoss. Tafla yfir QSO eftir böndum fylgir.",
+      "authors": [
+        {"name": "Eric", "callsign": "SM1TDE", "role": "höfundur"},
+        {"name": "Guðlaugur K. Jónsson", "callsign": "TF8GX", "role": "þýðandi"}
+      ],
+      "mentioned": [
+        {"name": "Peter", "callsign": "SM0BSO"},
+        {"name": "Bert", "callsign": "SM1CJV"},
+        {"name": null, "callsign": "9A3GU"},
+        {"name": null, "callsign": "SM3GSK"},
+        {"name": null, "callsign": "SM6CTQ"},
+        {"name": null, "callsign": "RA3WDK"}
+      ],
+      "callsigns": ["SM1TDE", "TF8GX", "SM7UVD", "SM0BSO", "SM1CJV", "9A3GU", "SM3GSK", "SM6CTQ", "RA3WDK", "SL0ZS", "SK1BL", "TF3IRA"],
+      "tags": ["DX", "CW", "RTTY", "WARC", "pile-up", "Keflavík", "heimsókn"],
+      "pdf_page_start": 12,
+      "pdf_page_end": 14,
+      "printed_page_start": 12,
+      "confidence": "high",
+      "notes": "Þýtt af TF8GX úr sænsku amatörblaði. TF8GX hafði áður kallmerkið SM7UVD í Malmö 1990–93. Dæmikallmerki JA1AAS/JA1AAH í frásögninni ekki skráð. Framhald á bls. 14."
+    },
+    {
+      "title": "Stöflun á Yagi",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Útskýring á stöflun stefnuvirkra loftneta til að auka mögnun (2–2,5 dB á hvert net í stað fræðilegra 3 dB), F/B-hlutfall og stefnuvirkni, á VHF/UHF og HF. Tafla sýnir æskilegt bil milli lárétt pólaðra Yagi-neta eftir fjölda elementa, og formúla fyrir bil milli plana.",
+      "authors": [{"name": "Sveinbjörn Jónsson", "callsign": "TF3VET", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3VET"],
+      "tags": ["loftnet", "Yagi", "stöflun", "VHF", "UHF"],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "printed_page_start": 15,
+      "confidence": "high",
+      "notes": "Tafla og formúla eru myndir og ekki í textalaginu."
+    },
+    {
+      "title": "Frá NRAU fundinum",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Myndasíða frá NRAU-fundinum í Borgarnesi í ágúst 2002, m.a. af fundargestum í Bláa lóninu; enginn er nafngreindur.",
+      "authors": [{"name": null, "callsign": "LA4LN", "role": "ljósmyndir"}],
+      "mentioned": [],
+      "callsigns": ["LA4LN"],
+      "tags": ["NRAU", "Borgarnes", "myndir"],
+      "pdf_page_start": 16,
+      "pdf_page_end": 16,
+      "printed_page_start": 16,
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

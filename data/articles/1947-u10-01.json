@@ -1,0 +1,563 @@
+{
+ "issue": "1947-u10-01",
+ "pages": [
+  9,
+  11
+ ],
+ "issue_meta": {
+  "date_text": "10. árg., 1. tbl., 20. janúar 1947",
+  "month": 1,
+  "editors": [
+   {
+    "name": "Sigurður Halldórsson",
+    "callsign": null
+   }
+  ],
+  "note": "Fyrsta skýrsla af aðalfundi félagsins (21. nóvember 1946), með lögum og stjórnarkjöri."
+ },
+ "officials": [
+  {
+   "name": "Einar Pálsson",
+   "callsign": null,
+   "role": "formaður",
+   "role_text": "formaður",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Eiríkur Hagan",
+   "callsign": null,
+   "role": "meðstjórnandi",
+   "role_text": "meðstjórnandi (kosinn til tveggja ára)",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Jón Sigurðsson",
+   "callsign": null,
+   "role": "meðstjórnandi",
+   "role_text": "meðstjórnandi (kosinn til tveggja ára)",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Stefán Björnsson",
+   "callsign": null,
+   "role": "meðstjórnandi",
+   "role_text": "meðstjórnandi (kosinn til tveggja ára)",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Ingólfur Matthíasson",
+   "callsign": null,
+   "role": "meðstjórnandi",
+   "role_text": "meðstjórnandi (kosinn til eins árs)",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Jóhann Gíslason",
+   "callsign": null,
+   "role": "meðstjórnandi",
+   "role_text": "meðstjórnandi (kosinn til eins árs)",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Magnús Jóhannesson",
+   "callsign": null,
+   "role": "meðstjórnandi",
+   "role_text": "meðstjórnandi (kosinn til eins árs)",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Ólafur Þorsteinsson",
+   "callsign": null,
+   "role": "endurskoðandi",
+   "role_text": "endurskoðandi",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Árni Sigurðsson",
+   "callsign": null,
+   "role": "endurskoðandi",
+   "role_text": "endurskoðandi",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Bogi Þorsteinsson",
+   "callsign": null,
+   "role": "endurskoðandi",
+   "role_text": "endurskoðandi til vara",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Sigurður Halldórsson",
+   "callsign": null,
+   "role": "ritstjóri",
+   "role_text": "ritstjóri síðu félagsins í Útvarpstíðindum",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Bogi Þorsteinsson",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "ritnefnd",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Ragnar Guðmundsson",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "ritnefnd",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Árni Egilsson",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "ritnefnd",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Árni Sigurðsson",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "ritnefnd",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Sigurður Einarsson",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "ritnefnd",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Ásgeir Magnússon",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "nefnd um hlustaraamatöra",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Magnús Blöndal",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "nefnd um hlustaraamatöra",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Jón Magnússon",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "nefnd um hlustaraamatöra",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Þorkell Gunnarsson",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "nefnd um hlustaraamatöra",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Sverrir Bergmann",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "nefnd um hlustaraamatöra",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Ingólfur Matthíasson",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "fræðslunefnd",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Sigurður Þorkelsson",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "fræðslunefnd",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Magnús Magnússon",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "fræðslunefnd",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Guðjón Tómasson",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "fræðslunefnd",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  },
+  {
+   "name": "Jón Magnússon",
+   "callsign": null,
+   "role": "annað",
+   "role_text": "fræðslunefnd",
+   "year": 1946,
+   "year_end": null,
+   "source": "aðalfundur",
+   "page": 10
+  }
+ ],
+ "review": [
+  {
+   "page": 10,
+   "kind": "óvíst",
+   "text": "Jón Sigurðsson, meðstjórnandi 1946: er hann sami maður og Jón Sigurðsson TF3JS (minningargrein segir TF3JS hafa gengið í félagið um 1964)? Hér er hann skráður án kallmerkis og ekki tengdur TF3JS."
+  },
+  {
+   "page": 10,
+   "kind": "óvíst",
+   "text": "Ásgeir Magnússon í nefnd um hlustaraamatöra 1946: er hann sami maður og Ásgeir Magnússon TF3AB? Hér skráður án kallmerkis."
+  },
+  {
+   "page": 10,
+   "kind": "óvíst",
+   "text": "Þorkell Gunnarsson í nefnd um hlustaraamatöra 1946: er hann sami maður og Þorkell Gunnarsson TF3AA? Hér skráður án kallmerkis."
+  },
+  {
+   "page": 10,
+   "kind": "óvíst",
+   "text": "Magnús Blöndal í nefnd um hlustaraamatöra 1946: er hann sami maður og Magnús Blöndal TF3MB? Hér skráður án kallmerkis."
+  },
+  {
+   "page": 10,
+   "kind": "óvíst",
+   "text": "Magnús Magnússon í fræðslunefnd 1946: er hann sami maður og Magnús Magnússon TF7MC? Hér skráður án kallmerkis."
+  },
+  {
+   "page": 10,
+   "kind": "annað",
+   "text": "Hverjir í fyrstu stjórninni 1946 fengu síðar kallmerki, og hver? Einar Pálsson fékk TF3EA 1947; hinir eru skráðir án kallmerkis."
+  }
+ ],
+ "terms": [
+  {
+   "term": "IARU",
+   "variants": [],
+   "en": [
+    "International Amateur Radio Union"
+   ],
+   "kind": "stofnun",
+   "meaning": "Alþjóðasamband landsfélaga radíóamatöra.",
+   "quote": "(Félagið er hin íslenzka deild í IARU og NRAU).",
+   "page": 9,
+   "check": false
+  },
+  {
+   "term": "NRAU",
+   "variants": [],
+   "en": [
+    "Nordic Radio Amateur Union"
+   ],
+   "kind": "stofnun",
+   "meaning": "Samband landsfélaga radíóamatöra á Norðurlöndum.",
+   "quote": "(Félagið er hin íslenzka deild í IARU og NRAU).",
+   "page": 9,
+   "check": false
+  },
+  {
+   "term": "radioáhugamaður",
+   "variants": [
+    "radio-áhugamaður"
+   ],
+   "en": [
+    "radio amateur"
+   ],
+   "kind": "annað",
+   "meaning": "Maður sem hefur áhuga á radíótækni og fjarskiptum.",
+   "quote": "Allir íslenzkir radio-áhugamenn geta, að fengnu samþykki stjórnarinnar, gerzt meðlimir félagsins.",
+   "page": 9,
+   "check": false
+  },
+  {
+   "term": "Póst- og símamálastjórn",
+   "variants": [
+    "stjórn póst- og símamála"
+   ],
+   "en": [
+    "Post and Telecommunications Administration"
+   ],
+   "kind": "stofnun",
+   "meaning": "Stjórn póst- og símamála á Íslandi, sem veitti sendileyfi áhugamanna.",
+   "quote": "Hafði hún skrifað og átt tal við Póst- og símamálastjórn um möguleika fyrir veitingu sendileyfa.",
+   "page": 9,
+   "check": false
+  },
+  {
+   "term": "sendileyfi",
+   "variants": [],
+   "en": [
+    "transmitting licence"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Leyfi til að senda út á amatörstöð.",
+   "quote": "um möguleika fyrir veitingu sendileyfa",
+   "page": 9,
+   "check": false
+  },
+  {
+   "term": "hlustaraamatör",
+   "variants": [
+    "„hlustara“ amatör"
+   ],
+   "en": [
+    "short-wave listener",
+    "SWL"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Áhugamaður sem hlustar á amatörviðskipti án þess að senda.",
+   "quote": "tillaga um að kjósa nefnd til að skipuleggja og leiðbeina „hlustara“ amatörum",
+   "page": 10,
+   "check": false
+  },
+  {
+   "term": "QSL kort",
+   "variants": [
+    "QSL-kort",
+    "Q S L kort"
+   ],
+   "en": [
+    "QSL card"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Kort sem amatörar senda hvor öðrum til staðfestingar á sambandi.",
+   "quote": "um afgreiðslu Q S L korta, merki félagsins, erlendan bréfritara o. fl.",
+   "page": 10,
+   "check": false
+  },
+  {
+   "term": "amatörsíða",
+   "variants": [
+    "amatörsíðan"
+   ],
+   "en": [
+    "amateur page"
+   ],
+   "kind": "annað",
+   "meaning": "Síða radíóamatöra í Útvarpstíðindum.",
+   "quote": "Ritstjóri amatörsíðunnar skorar á lesendur",
+   "page": 11,
+   "check": false
+  }
+ ],
+ "articles": [
+  {
+   "title": "Lög fyrir félagið „Íslenzkir radioamatörar“",
+   "title_inferred": false,
+   "type": "félagsstarf",
+   "summary": "Lög félagsins eins og aðalfundur 21. nóvember 1946 samþykkti þau (1.–12. gr.): heitið „Íslenzkir radioamatörar“ (Í.R.A.), deild í IARU og NRAU, tilgangur, stjórn (formaður og 6 meðstjórnendur), aðalfundur í október og félagsgjald 2 kr. á mánuði.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "lög ÍRA",
+    "aðalfundur",
+    "IARU",
+    "NRAU",
+    "stofnun ÍRA"
+   ],
+   "pdf_page_start": 9,
+   "pdf_page_end": 10,
+   "printed_page_start": 9,
+   "confidence": "high",
+   "notes": "Í upphafi er sagt frá skýrslu bráðabirgðastjórnar um viðræður við Póst- og símamálastjórn um sendileyfi."
+  },
+  {
+   "title": "Stjórnarkosning og fleira",
+   "title_inferred": false,
+   "type": "félagsstarf",
+   "summary": "Frá aðalfundinum 21. nóvember 1946: Einar Pálsson kosinn formaður með lófataki, sex meðstjórnendur, endurskoðendur, ritstjóri síðu félagsins (Sigurður Halldórsson), ritnefnd, nefnd um hlustaraamatöra og fræðslunefnd. Samþykktar árnaðaróskir til fyrstu amatöranna, Friðbjörns Aðalsteinssonar og Þorsteins Gíslasonar.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": "Einar Pálsson",
+     "callsign": null
+    },
+    {
+     "name": "Eiríkur Hagan",
+     "callsign": null
+    },
+    {
+     "name": "Jón Sigurðsson",
+     "callsign": null
+    },
+    {
+     "name": "Stefán Björnsson",
+     "callsign": null
+    },
+    {
+     "name": "Ingólfur Matthíasson",
+     "callsign": null
+    },
+    {
+     "name": "Jóhann Gíslason",
+     "callsign": null
+    },
+    {
+     "name": "Magnús Jóhannesson",
+     "callsign": null
+    },
+    {
+     "name": "Ólafur Þorsteinsson",
+     "callsign": null
+    },
+    {
+     "name": "Árni Sigurðsson",
+     "callsign": null
+    },
+    {
+     "name": "Bogi Þorsteinsson",
+     "callsign": null
+    },
+    {
+     "name": "Sigurður Halldórsson",
+     "callsign": null
+    },
+    {
+     "name": "Ragnar Guðmundsson",
+     "callsign": null
+    },
+    {
+     "name": "Árni Egilsson",
+     "callsign": null
+    },
+    {
+     "name": "Sigurður Einarsson",
+     "callsign": null
+    },
+    {
+     "name": "Ásgeir Magnússon",
+     "callsign": null
+    },
+    {
+     "name": "Magnús Blöndal",
+     "callsign": null
+    },
+    {
+     "name": "Jón Magnússon",
+     "callsign": null
+    },
+    {
+     "name": "Þorkell Gunnarsson",
+     "callsign": null
+    },
+    {
+     "name": "Sverrir Bergmann",
+     "callsign": null
+    },
+    {
+     "name": "Sigurður Þorkelsson",
+     "callsign": null
+    },
+    {
+     "name": "Magnús Magnússon",
+     "callsign": null
+    },
+    {
+     "name": "Guðjón Tómasson",
+     "callsign": null
+    },
+    {
+     "name": "Friðbjörn Aðalsteinsson",
+     "callsign": null
+    },
+    {
+     "name": "Þorsteinn Gíslason",
+     "callsign": null
+    }
+   ],
+   "callsigns": [],
+   "tags": [
+    "aðalfundur",
+    "stjórn",
+    "nefndir",
+    "QSL",
+    "ÍRA"
+   ],
+   "pdf_page_start": 10,
+   "pdf_page_end": 11,
+   "printed_page_start": 10,
+   "confidence": "high",
+   "notes": "Ritstjórinn biður lesendur um greinar og fyrirspurnir (Sigurður Halldórsson, Víðimel 35). „Ragnar Guðmundss.“ prentað stytt."
+  }
+ ]
+}

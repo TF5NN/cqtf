@@ -1,0 +1,221 @@
+{
+ "issue": "1946-u9-19",
+ "pages": [
+  444,
+  445
+ ],
+ "issue_meta": {
+  "date_text": "9. árg., 19. tbl., 4. nóvember 1946",
+  "month": 11,
+  "editors": [],
+  "note": ""
+ },
+ "officials": [],
+ "review": [
+  {
+   "page": 444,
+   "kind": "óvíst",
+   "text": "Greinin „Ég hitti einn vin úr loftinu“ er undirrituð „6H6“ (heiti á útvarpslampa). Hver skrifaði hana? Líklega sami félagsmaður og heimsótti félögin í Bretlandi, Danmörku og Noregi (sbr. 18. tbl. 1946)."
+  }
+ ],
+ "terms": [
+  {
+   "term": "WAC",
+   "variants": [],
+   "en": [
+    "Worked All Continents"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Viðurkenning fyrir sambönd við allar heimsálfur (Worked All Continents).",
+   "quote": "sagðist nú bara vanta Ástralíu í WAC þetta kvöld",
+   "page": 444,
+   "check": false
+  },
+  {
+   "term": "sendistöð",
+   "variants": [],
+   "en": [
+    "transmitter",
+    "transmitting station"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Sendir ásamt búnaði; stöð radíóamatörs.",
+   "quote": "Hann þrýsti á hnapp á vel gerðri, stórri sendistöð",
+   "page": 444,
+   "check": false
+  },
+  {
+   "term": "móttakari",
+   "variants": [],
+   "en": [
+    "receiver"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Viðtæki, tæki til að taka á móti radíómerkjum.",
+   "quote": "ók sér dálítið óþolinmóðlega í stólnum og slökkti síðan á móttakaranum",
+   "page": 444,
+   "check": false
+  },
+  {
+   "term": "í loftinu",
+   "variants": [],
+   "en": [
+    "on the air"
+   ],
+   "kind": "slangur",
+   "meaning": "Í fjarskiptasambandi; félagar „í loftinu“ eru þeir sem maður hefur samband við um radíó.",
+   "quote": "leita nýrra félaga „í loftinu“",
+   "page": 444,
+   "check": false
+  },
+  {
+   "term": "skilyrði",
+   "variants": [],
+   "en": [
+    "propagation conditions"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Útbreiðsluskilyrði radíóbylgna.",
+   "quote": "„Það eru að verða ómöguleg skilyrði“, sagði hann og stóð upp.",
+   "page": 445,
+   "check": false
+  },
+  {
+   "term": "sendileyfi",
+   "variants": [],
+   "en": [
+    "transmitting licence"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Leyfi til að senda út á amatörstöð.",
+   "quote": "Þegar íslenzkir radio-amatörar fá sitt langþráða „sendileyfi“",
+   "page": 445,
+   "check": false
+  },
+  {
+   "term": "heimatilbúinn",
+   "variants": [],
+   "en": [
+    "home-made",
+    "homebrew"
+   ],
+   "kind": "slangur",
+   "meaning": "Um tæki sem amatörinn smíðar sjálfur.",
+   "quote": "sérstök ánægja er samt í því fólgin að senda á „heimatilbúnu“ stöðvarnar",
+   "page": 445,
+   "check": false
+  },
+  {
+   "term": "lampi",
+   "variants": [
+    "lampa"
+   ],
+   "en": [
+    "valve",
+    "vacuum tube"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Rafeindalampi; viðtæki er talið eftir fjölda lampa.",
+   "quote": "Viðtækið hefur fjögur bylgjusvið, sem ná frá 540 kc/s í 32 mc., og er 6 lampa.",
+   "page": 445,
+   "check": false
+  },
+  {
+   "term": "mc",
+   "variants": [
+    "Mc"
+   ],
+   "en": [
+    "megacycles",
+    "MHz"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Megacycles (megarið á sekúndu) = MHz.",
+   "quote": "sendir, sem getur unnið á 3, 5, 7, 14, 21 og 28 mc.",
+   "page": 445,
+   "check": false
+  },
+  {
+   "term": "kc/s",
+   "variants": [],
+   "en": [
+    "kilocycles per second",
+    "kHz"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Kílócycles á sekúndu = kHz.",
+   "quote": "sem ná frá 540 kc/s í 32 mc.",
+   "page": 445,
+   "check": false
+  },
+  {
+   "term": "Norska Radíóamatörfélagið",
+   "variants": [],
+   "en": [
+    "Norwegian Radio Relay League",
+    "NRRL"
+   ],
+   "kind": "stofnun",
+   "meaning": "Landsfélag norskra radíóamatöra (NRRL).",
+   "quote": "þegar þeir fimm félagar úr stjórn Norska Radíóamatörfélaginu tóku á móti mér",
+   "page": 444,
+   "check": true
+  }
+ ],
+ "articles": [
+  {
+   "title": "Ég hitti einn vin úr loftinu",
+   "title_inferred": false,
+   "type": "frásögn",
+   "summary": "Höfundur segir frá heimsókn til Leifs Engebretsens, LA7R, í Osló, sem hann kynntist þegar stjórn norska radíóamatörfélagsins tók á móti honum; Leif nær sambandi við Austur-Indíur og vantar aðeins Ástralíu í WAC.",
+   "authors": [
+    {
+     "name": "6H6",
+     "callsign": null,
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [
+    {
+     "name": "Leif Engebretsen",
+     "callsign": "LA7R"
+    }
+   ],
+   "callsigns": [
+    "LA7R"
+   ],
+   "tags": [
+    "Noregur",
+    "NRRL",
+    "DX",
+    "WAC",
+    "heimsókn"
+   ],
+   "pdf_page_start": 444,
+   "pdf_page_end": 445,
+   "printed_page_start": 444,
+   "confidence": "high",
+   "notes": "Undirritað „6H6“ (dulnefni, heiti á útvarpslampa)."
+  },
+  {
+   "title": "Ný amatörtæki",
+   "title_inferred": false,
+   "type": "tækni",
+   "summary": "Sagt frá tilbúinni byrjendastöð sem Hallicrafters setur á markað: 10 W krystalstýrður sendir fyrir 3,5–28 Mc, 6 lampa viðtæki frá 540 kc/s til 32 Mc, lykill, heyrnartól og loftnetsefni; áætlað verð um 100 dollarar.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "Hallicrafters",
+    "sendir",
+    "viðtæki",
+    "tæki"
+   ],
+   "pdf_page_start": 445,
+   "pdf_page_end": 445,
+   "printed_page_start": 445,
+   "confidence": "high",
+   "notes": ""
+  }
+ ]
+}

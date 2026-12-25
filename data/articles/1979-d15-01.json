@@ -1,0 +1,1516 @@
+{
+  "issue": "1979-d15-01",
+  "pages": [
+    1,
+    28
+  ],
+  "issue_meta": {
+    "date_text": "15. árg., 1. tbl. 1979, jan.–maí",
+    "month": 5,
+    "editors": [
+      {
+        "name": "Jónas Bjarnason",
+        "callsign": "TF3JB"
+      }
+    ],
+    "note": "Forsíðan merkt „15. árgangur, 1. tölubl. 1979, jan–maí“. Mánuður ályktaður út frá texta í DX-horninu („En nú er maí“). Forsíðumynd: nokkrir félagsmenn sem hafa unnið ötullega að loftnetamálum fyrir TF3IRA; fremstur TF3BJT, auk m.a. TF3AX, Ólafs Engilbertssonar, TF3ANN, TF3YH, TF3US og TF3KX. Heftinu fylgdi nýtt félagatal (ekki í PDF). Auglýsing frá Hljóðtækni (Yaesu FT-901DM) á bls. 28."
+  },
+  "officials": [
+    {
+      "name": "Kristján Benediktsson",
+      "callsign": "TF3KB",
+      "role": "formaður",
+      "role_text": "formaður",
+      "year": 1979,
+      "year_end": null,
+      "source": "haus",
+      "page": 2
+    },
+    {
+      "name": "Jónas Bjarnason",
+      "callsign": "TF3JB",
+      "role": "varaformaður",
+      "role_text": "varaformaður",
+      "year": 1979,
+      "year_end": null,
+      "source": "haus",
+      "page": 2
+    },
+    {
+      "name": "Sigurður Jakobsson",
+      "callsign": "TF3CW",
+      "role": "ritari",
+      "role_text": "ritari",
+      "year": 1979,
+      "year_end": null,
+      "source": "haus",
+      "page": 2
+    },
+    {
+      "name": "Gísli Ófeigsson",
+      "callsign": "TF3US",
+      "role": "gjaldkeri",
+      "role_text": "gjaldkeri",
+      "year": 1979,
+      "year_end": null,
+      "source": "haus",
+      "page": 2
+    },
+    {
+      "name": "Sigurbjörn Bjarnason",
+      "callsign": "TF3SB",
+      "role": "meðstjórnandi",
+      "role_text": "meðstjórnandi",
+      "year": 1979,
+      "year_end": null,
+      "source": "haus",
+      "page": 2
+    },
+    {
+      "name": "Yngvi Harðarson",
+      "callsign": "TF3YH",
+      "role": "varamaður",
+      "role_text": "varamaður",
+      "year": 1979,
+      "year_end": null,
+      "source": "haus",
+      "page": 2
+    },
+    {
+      "name": "David E. Feher",
+      "callsign": "TF0DF",
+      "role": "varamaður",
+      "role_text": "varamaður",
+      "year": 1979,
+      "year_end": null,
+      "source": "aðalfundur",
+      "page": 3
+    },
+    {
+      "name": "Ásgeir Magnússon",
+      "callsign": "TF3AB",
+      "role": "heiðursfélagi",
+      "role_text": "heiðursfélagi",
+      "year": 1979,
+      "year_end": null,
+      "source": "haus",
+      "page": 2
+    },
+    {
+      "name": "Þórhallur Pálsson",
+      "callsign": "TF5TP",
+      "role": "heiðursfélagi",
+      "role_text": "heiðursfélagi",
+      "year": 1979,
+      "year_end": null,
+      "source": "haus",
+      "page": 2
+    },
+    {
+      "name": "Kristinn Daníelsson",
+      "callsign": "TF3KD",
+      "role": "VHF-stjóri",
+      "role_text": "VHF-stjóri (VHF-Manager)",
+      "year": 1979,
+      "year_end": null,
+      "source": "haus",
+      "page": 2
+    },
+    {
+      "name": null,
+      "callsign": "TF3BJT",
+      "role": "annað",
+      "role_text": "staðgengill VHF-stjóra",
+      "year": 1979,
+      "year_end": null,
+      "source": "haus",
+      "page": 2
+    },
+    {
+      "name": "Guðjón Einarsson",
+      "callsign": "TF3AC",
+      "role": "QSL-stjóri",
+      "role_text": "QSL-stjóri (QSL-Manager)",
+      "year": 1979,
+      "year_end": null,
+      "source": "haus",
+      "page": 2
+    },
+    {
+      "name": "Jónas Bjarnason",
+      "callsign": "TF3JB",
+      "role": "ritstjóri",
+      "role_text": "ritstjóri og ábyrgðarmaður CQ TF",
+      "year": 1979,
+      "year_end": null,
+      "source": "haus",
+      "page": 2
+    },
+    {
+      "name": null,
+      "callsign": "TF3AX",
+      "role": "formaður",
+      "role_text": "formaður",
+      "year": 1978,
+      "year_end": null,
+      "source": "aðalfundur",
+      "page": 3
+    },
+    {
+      "name": "Guðjón Einarsson",
+      "callsign": "TF3AC",
+      "role": "varamaður",
+      "role_text": "2. varamaður í stjórn",
+      "year": 1978,
+      "year_end": null,
+      "source": "aðalfundur",
+      "page": 3
+    },
+    {
+      "name": "Guðjón Einarsson",
+      "callsign": "TF3AC",
+      "role": "endurskoðandi",
+      "role_text": "endurskoðandi",
+      "year": 1979,
+      "year_end": null,
+      "source": "aðalfundur",
+      "page": 3
+    },
+    {
+      "name": null,
+      "callsign": "TF3UA",
+      "role": "endurskoðandi",
+      "role_text": "endurskoðandi",
+      "year": 1979,
+      "year_end": null,
+      "source": "aðalfundur",
+      "page": 3
+    },
+    {
+      "name": null,
+      "callsign": "TF3DX",
+      "role": "annað",
+      "role_text": "varaendurskoðandi",
+      "year": 1979,
+      "year_end": null,
+      "source": "aðalfundur",
+      "page": 3
+    }
+  ],
+  "review": [],
+  "articles": [
+    {
+      "title": "Forsíðumynd: Félagsmenn sem unnið hafa að loftnetamálum TF3IRA",
+      "title_inferred": true,
+      "type": "annað",
+      "summary": "Forsíðumynd af hópi félagsmanna sem hafa unnið ötullega að loftnetamálum fyrir klúbbstöðina TF3IRA. Fremstur á myndinni er TF3BJT; TF3JXN og TF3NNN vantar á myndina.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": null,
+          "callsign": "TF3BJT"
+        },
+        {
+          "name": "Axel Sölvason",
+          "callsign": "TF3AX"
+        },
+        {
+          "name": "Ólafur Engilbertsson",
+          "callsign": null
+        },
+        {
+          "name": null,
+          "callsign": "TF3JMN"
+        },
+        {
+          "name": "Heimir Þór",
+          "callsign": "TF3ANN"
+        },
+        {
+          "name": null,
+          "callsign": "TF3LJN"
+        },
+        {
+          "name": null,
+          "callsign": "TF3GNN"
+        },
+        {
+          "name": "Mathías Hagvaag",
+          "callsign": null
+        },
+        {
+          "name": null,
+          "callsign": "TF3UA"
+        },
+        {
+          "name": "Yngvi Harðarson",
+          "callsign": "TF3YH"
+        },
+        {
+          "name": "Gísli Ófeigsson",
+          "callsign": "TF3US"
+        },
+        {
+          "name": "Kristinn Andersen",
+          "callsign": "TF3KX"
+        },
+        {
+          "name": null,
+          "callsign": "TF3GCN"
+        },
+        {
+          "name": null,
+          "callsign": "TF3JXN"
+        },
+        {
+          "name": null,
+          "callsign": "TF3NNN"
+        }
+      ],
+      "callsigns": [
+        "TF3IRA",
+        "TF3BJT",
+        "TF3AX",
+        "TF3JMN",
+        "TF3ANN",
+        "TF3LJN",
+        "TF3GNN",
+        "TF3-035",
+        "TF3UA",
+        "TF3YH",
+        "TF3US",
+        "TF3KX",
+        "TF3GCN",
+        "TF3-034",
+        "TF3JXN",
+        "TF3NNN"
+      ],
+      "tags": [
+        "forsíðumynd",
+        "loftnet",
+        "TF3IRA"
+      ],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Nöfn fyllt út frá öðrum stöðum í heftinu (TF3-035 = Mathías Hagvaag, sbr. bls. 7). Hlustarinn TF3-034 er ekki nafngreindur og því aðeins í callsigns."
+    },
+    {
+      "title": "Frá ritstjóra",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Ritstjóri segir frá því að fjármagn fáist líklega fyrir a.m.k. fjögur blöð á árinu, að Fréttabréf ÍRA hafi tekið við smærri fréttum og tilkynningum, og kallar eftir tæknilegum greinum og sérstökum tæknilegum ritstjóra fyrir CQ-TF.",
+      "authors": [
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Kristinn Andersen",
+          "callsign": "TF3KX"
+        },
+        {
+          "name": "Guðjón Einarsson",
+          "callsign": "TF3AC"
+        },
+        {
+          "name": "Sigurður Jakobsson",
+          "callsign": "TF3CW"
+        },
+        {
+          "name": null,
+          "callsign": "TF3BJT"
+        }
+      ],
+      "callsigns": [
+        "TF3JB",
+        "TF3KX",
+        "TF3AC",
+        "TF3CW",
+        "TF3BJT"
+      ],
+      "tags": [
+        "CQ TF",
+        "fréttabréf",
+        "útgáfumál",
+        "aðalfundur"
+      ],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Undirritað „'3JB“. Andlátsfregnin í upphafi pistilsins er skráð sér. Stjórnarlisti og blaðhaus á sömu síðu ekki skráð sérstaklega."
+    },
+    {
+      "title": "Tveir radíóamatörar fórust í flugslysi á Colombo",
+      "title_inferred": true,
+      "type": "minning",
+      "summary": "Ásgeir Pétursson, TF3AP, og Ólafur Axelsson, TF3AW, fórust í flugslysinu mikla við flugvöllinn í Colombo á Ceylon í nóvember 1978. Ólafur var fyrrverandi stjórnarmaður ÍRA til margra ára og mikill CW-maður; ÍRA sendi aðstandendum samúðarkveðjur.",
+      "authors": [
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Ásgeir Pétursson",
+          "callsign": "TF3AP"
+        },
+        {
+          "name": "Ólafur Axelsson",
+          "callsign": "TF3AW"
+        }
+      ],
+      "callsigns": [
+        "TF3JB",
+        "TF3AP",
+        "TF3AW"
+      ],
+      "tags": [
+        "andlát",
+        "flugslys",
+        "Colombo",
+        "Srí Lanka"
+      ],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Fyrsta málsgrein í pistlinum „Frá ritstjóra“ (undirritaður '3JB)."
+    },
+    {
+      "title": "Fréttir",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Fréttadálkur félagsins: ÍRA flutti í júlí 1978 frá Vesturgötu 54c í rýmra húsnæði að Dugguvogi 1 og standa endurbætur yfir; Fréttabréf ÍRA (TF3KX) hóf göngu sína; QTC-sendingar á 3,525 MHz hófust á ný (TF3YH); nýliðanámskeið í Straumsvík; nýtt félagatal; QSL-stofan sendi 7173 kort 1978.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Kristinn Andersen",
+          "callsign": "TF3KX"
+        },
+        {
+          "name": "Yngvi Harðarson",
+          "callsign": "TF3YH"
+        },
+        {
+          "name": null,
+          "callsign": "TF3IM"
+        },
+        {
+          "name": "Gísli Ófeigsson",
+          "callsign": "TF3US"
+        },
+        {
+          "name": "Guðjón Einarsson",
+          "callsign": "TF3AC"
+        }
+      ],
+      "callsigns": [
+        "TF3IRA",
+        "TF3KX",
+        "TF3YH",
+        "TF3ALU",
+        "TF3IM",
+        "TF3US",
+        "TF3AC"
+      ],
+      "tags": [
+        "félagsaðstaða",
+        "Dugguvogur",
+        "fréttabréf",
+        "QTC-sendingar",
+        "QSL",
+        "námskeið",
+        "félagatal"
+      ],
+      "pdf_page_start": 3,
+      "pdf_page_end": 9,
+      "printed_page_start": 3,
+      "confidence": "medium",
+      "notes": "Regnhlífarfærsla fyrir styttri fréttir í dálkinum „Fréttir“ (bls. 3–11); stærri undirkaflar skráðir sér. Höfundur ekki tilgreindur við einstakar fréttir; dálkurinn endar á „(TF3JB)“ á bls. 11 og er líklega allur eftir Jónas Bjarnason, TF3JB."
+    },
+    {
+      "title": "Aðalfundur Í.R.A. 1979",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Aðalfundur ÍRA var haldinn í Dugguvogi 1 3. febrúar 1979 með 44 félagsmönnum. TF3AX gaf ekki kost á sér áfram og Kristján Benediktsson, TF3KB, var kjörinn formaður einróma. Greint er frá stjórnarkjöri, verkaskiptingu stjórnar og óbreyttu félagsgjaldi, kr. 7000.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB"
+        },
+        {
+          "name": "Axel Sölvason",
+          "callsign": "TF3AX"
+        },
+        {
+          "name": null,
+          "callsign": "TF3UA"
+        },
+        {
+          "name": "Guðjón Einarsson",
+          "callsign": "TF3AC"
+        },
+        {
+          "name": "Kristján Benediktsson",
+          "callsign": "TF3KB"
+        },
+        {
+          "name": "Sigurður Jakobsson",
+          "callsign": "TF3CW"
+        },
+        {
+          "name": "Sigurbjörn Bjarnason",
+          "callsign": "TF3SB"
+        },
+        {
+          "name": "Gísli Ófeigsson",
+          "callsign": "TF3US"
+        },
+        {
+          "name": "Kristinn Andersen",
+          "callsign": "TF3KX"
+        },
+        {
+          "name": "Vilhjálmur Kjartansson",
+          "callsign": "TF3DX"
+        },
+        {
+          "name": "Heimir Þór",
+          "callsign": "TF3ANN"
+        },
+        {
+          "name": "Yngvi Harðarson",
+          "callsign": "TF3YH"
+        },
+        {
+          "name": "David E. Feher",
+          "callsign": "TF0DF"
+        },
+        {
+          "name": null,
+          "callsign": "TF3OM"
+        }
+      ],
+      "callsigns": [
+        "TF3JB",
+        "TF3AX",
+        "TF3UA",
+        "TF3AC",
+        "TF3KB",
+        "TF3CW",
+        "TF3SB",
+        "TF3US",
+        "TF3KX",
+        "TF3DX",
+        "TF3ANN",
+        "TF3YH",
+        "TF0DF",
+        "TF3OM"
+      ],
+      "tags": [
+        "aðalfundur",
+        "stjórn",
+        "stjórnarkjör",
+        "félagsgjöld",
+        "1979"
+      ],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Í textanum stendur „Kristjón Benediktsson“ (ritvilla); leiðrétt í Kristján skv. stjórnarlista. Nöfn TF3AX, TF3KX, TF3DX og TF3ANN fyllt út frá bls. 7."
+    },
+    {
+      "title": "Nýir leyfishafar",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Listi yfir nýja leyfishafa frá síðasta tölublaði: A-leyfi fengu David E. Feher (TF0DF), Ingólfur H. Tryggvason (TF3JW), Tómas Gunnarsson (TF3TG) og Thomas W. Jenkins (TF0TJ); T-leyfi fengu Jónas Matthíasson (TF3JMT) og Örnólfur Hall (TF3AHT).",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "David E. Feher",
+          "callsign": "TF0DF"
+        },
+        {
+          "name": "Ingólfur H. Tryggvason",
+          "callsign": "TF3JW"
+        },
+        {
+          "name": "Tómas Gunnarsson",
+          "callsign": "TF3TG"
+        },
+        {
+          "name": "Thomas W. Jenkins",
+          "callsign": "TF0TJ"
+        },
+        {
+          "name": "Jónas Matthíasson",
+          "callsign": "TF3JMT"
+        },
+        {
+          "name": "Örnólfur Hall",
+          "callsign": "TF3AHT"
+        }
+      ],
+      "callsigns": [
+        "TF0DF",
+        "TF3JW",
+        "TF3TG",
+        "TF0TJ",
+        "TF3JMT",
+        "TF3AHT"
+      ],
+      "tags": [
+        "nýir leyfishafar",
+        "A-leyfi",
+        "T-leyfi",
+        "kallmerki"
+      ],
+      "pdf_page_start": 3,
+      "pdf_page_end": 4,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Jamboree-on-the-Air (JOTA)",
+      "title_inferred": false,
+      "type": "frásögn",
+      "summary": "JOTA var haldið 21.–22. október 1978, í 6. sinn með íslenskri þátttöku. Þrjár stöðvar voru reknar: TF3JAM hjá BÍS, TF3SS í Hólmgarði og í fyrsta sinn TF2JAM fyrir ameríska skáta á Keflavíkurflugvelli. Birgir Thomsen, TF3BT, hafði yfirumsjón; um 700–800 gestir heimsóttu stöðvarnar.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Birgir Thomsen",
+          "callsign": "TF3BT"
+        },
+        {
+          "name": null,
+          "callsign": "TF3LH"
+        },
+        {
+          "name": null,
+          "callsign": "TF3JGN"
+        },
+        {
+          "name": "Yngvi Harðarson",
+          "callsign": "TF3YH"
+        },
+        {
+          "name": null,
+          "callsign": "TF3BS"
+        },
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB"
+        },
+        {
+          "name": null,
+          "callsign": "TF3LJN"
+        },
+        {
+          "name": "Sturla Bragason",
+          "callsign": null
+        },
+        {
+          "name": "Roger Feldmann",
+          "callsign": null
+        }
+      ],
+      "callsigns": [
+        "TF3JAM",
+        "TF3SS",
+        "TF2JAM",
+        "TF3BT",
+        "TF3LH",
+        "TF3JGN",
+        "TF3YH",
+        "TF3BS",
+        "TF3JB",
+        "TF3LJN",
+        "4X4HP"
+      ],
+      "tags": [
+        "JOTA",
+        "skátar",
+        "Keflavíkurflugvöllur",
+        "2 m",
+        "kynning"
+      ],
+      "pdf_page_start": 4,
+      "pdf_page_end": 5,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "TF6M Operation Klaustur 1978",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Frásögn af „DXpedition“ TF6M að Kirkjubæjarklaustri í júlí 1978. Höfð voru tæplega 11.000 QSO við meira en 150 DXCC-lönd á um 96 klst. frá tveimur stöðvum (SSB og CW); OSCAR-stöðin komst ekki í gang. Árangurinn þótti frábær miðað við TF4F og TF7V.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Sigurður Jakobsson",
+          "callsign": "TF3CW"
+        },
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB"
+        },
+        {
+          "name": "Kristinn Andersen",
+          "callsign": "TF3KX"
+        },
+        {
+          "name": null,
+          "callsign": "TF3UA"
+        },
+        {
+          "name": "Gísli Ófeigsson",
+          "callsign": "TF3US"
+        },
+        {
+          "name": "Yngvi Harðarson",
+          "callsign": "TF3YH"
+        },
+        {
+          "name": "Mathías Hagvaag",
+          "callsign": null
+        },
+        {
+          "name": "Sigurbjörn Bjarnason",
+          "callsign": "TF3SB"
+        },
+        {
+          "name": "Baldvin Þórarinsson",
+          "callsign": null
+        },
+        {
+          "name": "Vilhjálmur Kjartansson",
+          "callsign": "TF3DX"
+        },
+        {
+          "name": null,
+          "callsign": "TF3MA"
+        },
+        {
+          "name": null,
+          "callsign": "TF3JO"
+        },
+        {
+          "name": null,
+          "callsign": "TF3PJN"
+        },
+        {
+          "name": "Guðjón Einarsson",
+          "callsign": "TF3AC"
+        }
+      ],
+      "callsigns": [
+        "TF6M",
+        "TF3CW",
+        "TF3JB",
+        "TF3KX",
+        "TF3UA",
+        "TF3US",
+        "TF3YH",
+        "TF3-035",
+        "TF3SB",
+        "TF3-033",
+        "TF3DX",
+        "TF3MA",
+        "TF3JO",
+        "TF3PJN",
+        "TF3AC",
+        "TF4F",
+        "TF7V",
+        "TF3IRA"
+      ],
+      "tags": [
+        "TF6M",
+        "Kirkjubæjarklaustur",
+        "DXpedition",
+        "SSB",
+        "CW",
+        "DXCC"
+      ],
+      "pdf_page_start": 5,
+      "pdf_page_end": 6,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": "TF3SB nefndur „Doddi“. TF3-035 = Mathías Hagvaag (bls. 7) og TF3-033 = Baldvin Þórarinsson (bls. 18). Ljósmynd af hópnum eftir TF3AC."
+    },
+    {
+      "title": "Námskeið fyrir A-próf",
+      "title_inferred": true,
+      "type": "námskeið",
+      "summary": "Nokkrir nýliðar réðu sér kennara, TF3KB, fyrir A-prófið í nóvember 1978 og buðu öðrum að vera með; alls sóttu 23 manns námskeiðið. Félagið bauð í framhaldinu ókeypis byrjendakennslu í morsi (0–25 st./mín.) sem átta þáðu undir leiðsögn TF3JB.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Kristján Benediktsson",
+          "callsign": "TF3KB"
+        },
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB"
+        },
+        {
+          "name": "Guðjón Einarsson",
+          "callsign": "TF3AC"
+        }
+      ],
+      "callsigns": [
+        "TF3KB",
+        "TF3JB",
+        "TF3AC"
+      ],
+      "tags": [
+        "námskeið",
+        "A-próf",
+        "morse",
+        "nýliðar"
+      ],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „Fréttir“. Ljósmynd frá námskeiðinu eftir TF3AC."
+    },
+    {
+      "title": "Joe H. Reisert, W1JR, gestur Í.R.A.",
+      "title_inferred": true,
+      "type": "frásögn",
+      "summary": "Bandaríski radíóamatörinn Joe H. Reisert, W1JR, sem skrifar mikið um loftnet, heimsótti ÍRA í byrjun mars 1979. Hann hvatti félagsmenn til að kanna 6 metra bandið hér og sækja um takmarkað leyfi og bauðst til að útvega breyti og upplýsingar.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Joe H. Reisert",
+          "callsign": "W1JR"
+        },
+        {
+          "name": "Yngvi Harðarson",
+          "callsign": "TF3YH"
+        }
+      ],
+      "callsigns": [
+        "W1JR",
+        "TF3YH"
+      ],
+      "tags": [
+        "heimsókn",
+        "6 m",
+        "loftnet",
+        "skilyrði"
+      ],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „Fréttir“. Kallmerkið prentast „WlJR“ í textalagi; leiðrétt í W1JR."
+    },
+    {
+      "title": "John A. Attaway, K4IIF, á Íslandi",
+      "title_inferred": true,
+      "type": "frásögn",
+      "summary": "John A. Attaway, K4IIF, ritstjóri DX-síðunnar í CQ, kom til Íslands í október 1978 og tók þátt í CQ World Wide keppninni sem K4IIF/TF3 af herbergi sínu á Hótel Sögu með Drake-stöð sem TF3AX lánaði honum; stjórnarmenn settu upp loftnet.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "John A. Attaway",
+          "callsign": "K4IIF"
+        },
+        {
+          "name": "Axel Sölvason",
+          "callsign": "TF3AX"
+        },
+        {
+          "name": "Kristinn Andersen",
+          "callsign": "TF3KX"
+        },
+        {
+          "name": null,
+          "callsign": "TF3UA"
+        },
+        {
+          "name": "Sigurður Jakobsson",
+          "callsign": "TF3CW"
+        }
+      ],
+      "callsigns": [
+        "K4IIF",
+        "TF3AX",
+        "TF3KX",
+        "TF3UA",
+        "TF3CW"
+      ],
+      "tags": [
+        "heimsókn",
+        "CQ WW",
+        "CQ",
+        "Hótel Saga"
+      ],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „Fréttir“. Mynd af stjórninni við veisluborð með Attaway."
+    },
+    {
+      "title": "Störf utan stjórnar",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Listi yfir trúnaðarstörf í ÍRA utan stjórnar 1979: QSL-, VHF-, RTTY- og stöðvarstjórar, umsjón PÍRA, bóka- og húsvörður, QTC-sendingar, Fréttabréf, CQ-TF, prófnefnd, viðurkenninganefnd og CQ Award-Manager.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Guðjón Einarsson",
+          "callsign": "TF3AC"
+        },
+        {
+          "name": "Kristinn Daníelsson",
+          "callsign": "TF3KD"
+        },
+        {
+          "name": "Kristján Benediktsson",
+          "callsign": "TF3KB"
+        },
+        {
+          "name": "Yngvi Harðarson",
+          "callsign": "TF3YH"
+        },
+        {
+          "name": "Heimir Þór",
+          "callsign": "TF3ANN"
+        },
+        {
+          "name": "Mathías Hagvaag",
+          "callsign": null
+        },
+        {
+          "name": "Kristinn Andersen",
+          "callsign": "TF3KX"
+        },
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB"
+        },
+        {
+          "name": "Vilhjálmur Kjartansson",
+          "callsign": "TF3DX"
+        },
+        {
+          "name": "Axel Sölvason",
+          "callsign": "TF3AX"
+        },
+        {
+          "name": "Leifur Guðmundsson",
+          "callsign": "TF3LG"
+        },
+        {
+          "name": "Sigurður Jakobsson",
+          "callsign": "TF3CW"
+        }
+      ],
+      "callsigns": [
+        "TF3AC",
+        "TF3KD",
+        "TF3KB",
+        "TF3YH",
+        "TF3ANN",
+        "TF3-035",
+        "TF3KX",
+        "TF3JB",
+        "TF3DX",
+        "TF3AX",
+        "TF3LG",
+        "TF3CW",
+        "TF3IRA"
+      ],
+      "tags": [
+        "trúnaðarstörf",
+        "prófnefnd",
+        "QSL",
+        "viðurkenningar",
+        "félagsstarf"
+      ],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „Fréttir“."
+    },
+    {
+      "title": "GM3YOR-hópurinn á Íslandi",
+      "title_inferred": true,
+      "type": "dx",
+      "summary": "Hópur skoskra og breskra amatöra starfaði sumarið 1978 frá Íslandi undir kallmerkinu GM3YOR/TF og hafði um 2.500 sambönd, bæði á HF og með meteor scatter. Hópurinn heimsótti klúbbstöð ÍRA.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Guðjón Einarsson",
+          "callsign": "TF3AC"
+        }
+      ],
+      "callsigns": [
+        "GM3YOR",
+        "TF3AC"
+      ],
+      "tags": [
+        "DXpedition",
+        "meteor scatter",
+        "heimsókn",
+        "HF"
+      ],
+      "pdf_page_start": 8,
+      "pdf_page_end": 8,
+      "printed_page_start": 8,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „Fréttir“. Ljósmynd eftir TF3AC; enginn í hópnum nafngreindur."
+    },
+    {
+      "title": "Íslandsmet í CQ WPX SSB keppninni",
+      "title_inferred": true,
+      "type": "keppnir",
+      "summary": "TF3CW og TF3JB settu nýtt íslenskt met í CQ WPX SSB keppninni í lok mars 1979 í flokknum „multi op – single transmitter“: um 2600 QSO á um 42 klst., tæplega 450 forskeyti og nærri 1,9 milljón stig. Fyrra metið (2000 QSO í CQ WW SSB) áttu sömu aðilar.",
+      "authors": [],
+      "mentioned": [
+        {
+          "name": "Sigurður Jakobsson",
+          "callsign": "TF3CW"
+        },
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB"
+        }
+      ],
+      "callsigns": [
+        "TF3CW",
+        "TF3JB"
+      ],
+      "tags": [
+        "CQ WPX",
+        "keppni",
+        "SSB",
+        "Íslandsmet",
+        "CQ WW"
+      ],
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
+      "printed_page_start": 9,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „Fréttir“."
+    },
+    {
+      "title": "Erlendar fréttir",
+      "title_inferred": false,
+      "type": "annað",
+      "summary": "Fréttir af erlendum amatörfélögum: QSL-stofa DARC, félagsgjöld og blöð ÖVSV, SSA og REF, NZART á Nýja-Sjálandi, uppbygging amatörstarfs í Kamerún og Írak, 50 ára afmæli USKA með HB7-forskeyti og frímerki, umsókn ARCOT á Tonga í IARU, fjöldi leyfishafa í Bandaríkjunum og klúbbstöðvar í Mongólíu.",
+      "authors": [
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": null,
+          "callsign": "ZL3RW"
+        },
+        {
+          "name": null,
+          "callsign": "ZL3NH"
+        },
+        {
+          "name": null,
+          "callsign": "TJ1AF"
+        },
+        {
+          "name": null,
+          "callsign": "TJ1BB"
+        },
+        {
+          "name": null,
+          "callsign": "PA0EZ"
+        },
+        {
+          "name": null,
+          "callsign": "YI1BGD"
+        },
+        {
+          "name": "Tavake Vi",
+          "callsign": "A35AC"
+        },
+        {
+          "name": null,
+          "callsign": "UW3DI"
+        }
+      ],
+      "callsigns": [
+        "TF3JB",
+        "ZL3RW",
+        "ZL3NH",
+        "TJ1AF",
+        "TJ1BB",
+        "PA0EZ",
+        "YI1BGD",
+        "A35I",
+        "A35AC",
+        "JT1AG",
+        "JT1AI",
+        "JT1AN",
+        "JT1AT",
+        "UW3DI"
+      ],
+      "tags": [
+        "erlend félög",
+        "DARC",
+        "QSL",
+        "félagsgjöld",
+        "IARU",
+        "USKA"
+      ],
+      "pdf_page_start": 9,
+      "pdf_page_end": 11,
+      "printed_page_start": 9,
+      "confidence": "high",
+      "notes": "Undirritað „(TF3JB)“ í lok dálksins Fréttir. „XL3NH“ í texta leiðrétt í ZL3NH; l/1-villur í kallmerkjum (TJlAF, YIlBGD, JTIAG o.fl.) leiðréttar."
+    },
+    {
+      "title": "Sjálfvirkir morselyklar",
+      "title_inferred": true,
+      "type": "tækni",
+      "summary": "Yfirlit um sjálfvirka morselykla: mekaníska „víbróplex“-lykla, rafeindalykla með einni og tveimur pöllum (iambic, klíplyklun, punkta- og strikminni), Accu-lykilinn úr ARRL-handbókinni með Accu-minni og CMOS-lykilinn Curtis 8044. Teikning af Curtis-lyklinum og heimilisföng framleiðenda fylgja.",
+      "authors": [
+        {
+          "name": "Kristinn Andersen",
+          "callsign": "TF3KX",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "James Garrett",
+          "callsign": "WB4WF"
+        },
+        {
+          "name": "Curtis",
+          "callsign": null
+        }
+      ],
+      "callsigns": [
+        "TF3KX",
+        "WB4WF"
+      ],
+      "tags": [
+        "morselykill",
+        "CW",
+        "smíði",
+        "CMOS",
+        "Accu-lykill",
+        "Curtis 8044"
+      ],
+      "pdf_page_start": 12,
+      "pdf_page_end": 14,
+      "printed_page_start": 12,
+      "confidence": "high",
+      "notes": "Fyrirsögnin er myndrænt merki „cq cq“ með „de TF3KX“; titill því ályktaður. Undirritað „73 de TF3KX“. Rásateikning af Curtis 8044-lyklinum á bls. 14."
+    },
+    {
+      "title": "Nýliðapróf 12. nóvember 1977",
+      "title_inferred": false,
+      "type": "námskeið",
+      "summary": "Endurprentun á nýliðaprófi ÍRA frá 12. nóvember 1977 með 30 spurningum, flestum krossaspurningum, um rafmagnsfræði (rýmd, viðnám, spanviðnám, yfirsveiflur, sveiflurásir, loftnet) og reglur um nýliðaleyfi.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": [
+        "nýliðapróf",
+        "próf",
+        "rafmagnsfræði",
+        "nýliðar"
+      ],
+      "pdf_page_start": 15,
+      "pdf_page_end": 17,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Skannaðar síður án textalags, lesið af mynd. Skopmyndir „The World of G3COI“ á bls. 17 ekki skráðar."
+    },
+    {
+      "title": "TF-stuttbylgjuhlustarar",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Hlustaraþáttur: QTC-sendingar eru hafnar á ný, nokkrir hlustarar hyggjast taka nýliðapróf 9. júní og í haust, og hlustarar hvattir til að taka þátt í félagsstarfinu og lesa erlend tímarit, einkum MONITOR frá International Shortwave League (ISWL).",
+      "authors": [
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Jóhann Zoega",
+          "callsign": null
+        },
+        {
+          "name": "Mathías Hagvaag",
+          "callsign": null
+        },
+        {
+          "name": "Þórarinn Smári",
+          "callsign": null
+        },
+        {
+          "name": "Baldvin Þórarinsson",
+          "callsign": null
+        },
+        {
+          "name": "Guðjón Einarsson",
+          "callsign": "TF3AC"
+        }
+      ],
+      "callsigns": [
+        "TF3JB",
+        "TF4-002",
+        "TF3-035",
+        "TF6-001",
+        "TF3-033",
+        "TF3AC"
+      ],
+      "tags": [
+        "hlustarar",
+        "nýliðapróf",
+        "QTC-sendingar",
+        "ISWL",
+        "tímarit"
+      ],
+      "pdf_page_start": 18,
+      "pdf_page_end": 18,
+      "printed_page_start": 18,
+      "confidence": "high",
+      "notes": "Fyrirsögn í borða: „Hlustarar:::TF-stuttbylgjuhlustarar“. Undirritað „(TF3JB)“."
+    },
+    {
+      "title": "144 MHz og fl.",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Fræðsla um meteor scatter-sambönd á VHF: hvernig loftsteinar mynda jónaða slóða í 80–120 km hæð, munur á „shower“ og „sporadic“ loftsteinum, besti tíminn um sólarupprás, hraðsending á morsi og reglur um lotur, report-kerfi og færslur í logg.",
+      "authors": [
+        {
+          "name": null,
+          "callsign": "TF3BJT",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Kristinn Daníelsson",
+          "callsign": "TF3KD"
+        }
+      ],
+      "callsigns": [
+        "TF3BJT",
+        "TF3KD",
+        "TF3IRA"
+      ],
+      "tags": [
+        "meteor scatter",
+        "VHF",
+        "2 m",
+        "útbreiðsla",
+        "CW"
+      ],
+      "pdf_page_start": 19,
+      "pdf_page_end": 19,
+      "printed_page_start": 19,
+      "confidence": "high",
+      "notes": "Framhald á bls. 11 (PDF-síðu 11); þar stendur ranglega „Framhald af bls. 18“. Undirritað „Í fjarv. VHF-Manager, 73 de TF3BJT“; VHF-stjóri er Kristinn Daníelsson, TF3KD, skv. blaðhaus."
+    },
+    {
+      "title": "QTC de TF3AC",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Fjallað um nýja skiptingu kallmerkja í Bandaríkjunum frá maí 1978 í hópa A–D eftir leyfisflokkum, og síðan langur listi yfir ný og sérstök forskeyti víða um heim (m.a. GT á Mön, J4, P3, P5, EU, VY1, 4U1UN). Að lokum hamingjuóskir til TF6M-hópsins.",
+      "authors": [
+        {
+          "name": "Guðjón Einarsson",
+          "callsign": "TF3AC",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Kristján Eldjárn",
+          "callsign": null
+        },
+        {
+          "name": null,
+          "callsign": "TA1HY"
+        },
+        {
+          "name": "Sigurður Jakobsson",
+          "callsign": "TF3CW"
+        },
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB"
+        },
+        {
+          "name": "Kristinn Andersen",
+          "callsign": "TF3KX"
+        },
+        {
+          "name": null,
+          "callsign": "TF3UA"
+        },
+        {
+          "name": "Yngvi Harðarson",
+          "callsign": "TF3YH"
+        },
+        {
+          "name": "Mathías Hagvaag",
+          "callsign": null
+        }
+      ],
+      "callsigns": [
+        "TF3AC",
+        "IP5ONU",
+        "I40KOW",
+        "TA1HY",
+        "4D80DU",
+        "4U1UN",
+        "K2UN",
+        "4U1ITU",
+        "5X1AA",
+        "9N1NFO",
+        "EU2ABC",
+        "TF6M",
+        "TF3CW",
+        "TF3JB",
+        "TF3KX",
+        "TF3UA",
+        "TF3YH",
+        "TF3-035"
+      ],
+      "tags": [
+        "kallmerki",
+        "forskeyti",
+        "Bandaríkin",
+        "FCC",
+        "DXCC",
+        "TF6M"
+      ],
+      "pdf_page_start": 20,
+      "pdf_page_end": 22,
+      "printed_page_start": 20,
+      "confidence": "medium",
+      "notes": "Undirkaflar: „Kallmerkin í Bandaríkjunum“ og „Ýmiss kallmerki og breytingar“. „Kristjón Eldjárn“ leiðrétt í Kristján. Kallmerkið sem TA1HY notaði prentast „YNllHY“ (líklega YM1HY) og er sleppt. Stuttri tilkynningu „Frá gjaldkera“ (TF3US) á bls. 22 um félagsgjöld sleppt."
+    },
+    {
+      "title": "DX-hornið",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "DX-fréttir: ný forskeyti (J6, J3, J7) og kallsvæði Grikklands, væntanlegar DX-aðgerðir (Franz Josef Land, Manihiki ZK1HI, Álandseyjar, New Hebrides, Gíbraltar ZB2EY), tíðnir og tímar ýmissa sjaldgæfra stöðva, biðtími eftir DXCC, CQ- og DIG-viðurkenningum og skilyrði í CQ WW WPX CW.",
+      "authors": [
+        {
+          "name": "Jónas Bjarnason",
+          "callsign": "TF3JB",
+          "role": "höfundur"
+        }
+      ],
+      "mentioned": [
+        {
+          "name": "Sigurður Jakobsson",
+          "callsign": "TF3CW"
+        },
+        {
+          "name": null,
+          "callsign": "S79MC"
+        },
+        {
+          "name": null,
+          "callsign": "W7PHO"
+        },
+        {
+          "name": "William Henry Whitworth",
+          "callsign": null
+        },
+        {
+          "name": null,
+          "callsign": "4S7EA"
+        },
+        {
+          "name": null,
+          "callsign": "XT2AV"
+        },
+        {
+          "name": null,
+          "callsign": "5V7HM"
+        },
+        {
+          "name": null,
+          "callsign": "W2TDQ"
+        },
+        {
+          "name": null,
+          "callsign": "SV9JI"
+        },
+        {
+          "name": null,
+          "callsign": "KX6PP"
+        },
+        {
+          "name": null,
+          "callsign": "WD4NVH"
+        },
+        {
+          "name": null,
+          "callsign": "5H3GK"
+        },
+        {
+          "name": null,
+          "callsign": "ZL2ADI"
+        },
+        {
+          "name": null,
+          "callsign": "OH2DP"
+        },
+        {
+          "name": null,
+          "callsign": "CR9AJ"
+        },
+        {
+          "name": null,
+          "callsign": "3B6CD"
+        },
+        {
+          "name": null,
+          "callsign": "JA8AQN"
+        },
+        {
+          "name": null,
+          "callsign": "KA1IW"
+        },
+        {
+          "name": null,
+          "callsign": "WA6DJA"
+        },
+        {
+          "name": null,
+          "callsign": "OH2BH"
+        },
+        {
+          "name": null,
+          "callsign": "VK3OT"
+        },
+        {
+          "name": "Jacques",
+          "callsign": "5T5CJ"
+        },
+        {
+          "name": null,
+          "callsign": "HS1ABD"
+        },
+        {
+          "name": null,
+          "callsign": "K3EST"
+        },
+        {
+          "name": null,
+          "callsign": "DF6SL"
+        },
+        {
+          "name": "Klaus Müller",
+          "callsign": null
+        },
+        {
+          "name": "Kristinn Andersen",
+          "callsign": "TF3KX"
+        },
+        {
+          "name": "Yngvi Harðarson",
+          "callsign": "TF3YH"
+        }
+      ],
+      "callsigns": [
+        "TF3JB",
+        "TF3CW",
+        "S79MC",
+        "W7PHO",
+        "4S7EA",
+        "XT2AV",
+        "5V7HM",
+        "W2TDQ",
+        "SV9JI",
+        "KX6PP",
+        "WD4NVH",
+        "5H3GK",
+        "ZL2ADI",
+        "ZK1HI",
+        "VR6HI",
+        "OH2DP",
+        "CR9AJ",
+        "CT1ADP",
+        "3B6CD",
+        "JA8AQN",
+        "KA1IW",
+        "WA6DJA",
+        "OH2BH",
+        "VK3OT",
+        "YJ8OT",
+        "XZ2BT",
+        "5T5CJ",
+        "HS1ABD",
+        "K3EST",
+        "DF6SL",
+        "ZB2EY",
+        "TF3KX",
+        "TF3YH"
+      ],
+      "tags": [
+        "DX",
+        "DXpedition",
+        "forskeyti",
+        "DXCC",
+        "viðurkenningar",
+        "CQ WPX"
+      ],
+      "pdf_page_start": 23,
+      "pdf_page_end": 24,
+      "printed_page_start": 23,
+      "confidence": "medium",
+      "notes": "Þátturinn er „í umsjá TF3CW“ en skrifaður í fjarveru hans: „(Í fjarveru TF3CW) 73 de TF3JB“. Óljós kallmerki í textalagi sleppt: „THBJM“ (TL8?), „ALlAMO“ (meðleiðangursmaður ZL2ADI), „DLSNJ“ (QSL fyrir ZB2EY) og „DJBVC“ (DIG Awards-Manager). William Henry Whitworth er QSL-heimilisfang S79MC og Klaus Müller (prentað „Miiller“) heimilisfang DF6SL/KC6; skráðir sér þar sem ekki er sagt beint að þeir séu sömu menn."
+    },
+    {
+      "title": "ARRL DXCC listinn",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Endurprentaður DXCC-landalisti ARRL („Current Countries Total: 319“) með forskeytum og heitum landa, ásamt neðanmálsgreinum um dagsetningar sem sambönd gilda frá, með auðum línum til að bæta við.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": [
+        "DXCC",
+        "ARRL",
+        "landalisti",
+        "forskeyti"
+      ],
+      "pdf_page_start": 25,
+      "pdf_page_end": 27,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Skannaðar síður án textalags, lesið af mynd. Á ensku í frumriti."
+    }
+  ]
+}

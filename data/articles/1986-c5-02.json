@@ -1,0 +1,91 @@
+{
+  "issue": "1986-c5-02",
+  "pages": [1, 8],
+  "issue_meta": {
+    "date_text": "2. tbl. 1986",
+    "month": 5,
+    "editors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB"}],
+    "note": "5. árgangur; á forsíðu stendur „Fréttabréf 2/86“. Forsíðumynd: Baldvin Þórarinsson, TF3-033, við eitt loftneta sinna. Mánuður ályktaður af því að DX-spáin gildir fyrir maí 1986. Í haus eru TF3JB, TF3KB og TF3-035 sagðir hafa unnið að blaðinu. Auglýsingar á bls. 5 (Radíóþjónusta Sigga Harðar, Yaesu) og bls. 8 (FÍB); bls. 7 eru línurit DX-spárinnar."
+  },
+  "officials": [
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 1986, "year_end": null, "source": "haus", "page": 2}
+  ],
+  "review": [],
+  "articles": [
+    {
+      "title": "Forsíðumynd: Baldvin Þórarinsson við loftnetsmastur",
+      "title_inferred": true,
+      "type": "annað",
+      "summary": "Forsíðumynd af Baldvin Þórarinssyni, TF3-033, við eitt loftneta sinna, grindarmastur á húsþaki.",
+      "authors": [],
+      "mentioned": [{"name": "Baldvin Þórarinsson", "callsign": null}],
+      "callsigns": ["TF3-033"],
+      "tags": ["forsíðumynd", "loftnet", "mastur"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "TF3-033 er hlustendanúmer."
+    },
+    {
+      "title": "Okkur virðist...",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Leiðari sem svarar fullyrðingu um gagnsleysi amatörradíós: margir íslenskir radíó- og rafeindatæknimenn hófu feril sinn sem radíóamatörar, og kunnátta þeirra gæti nýst t.d. í almannavörnum. ÍRA á að vera sú tæknilega og menntandi þjónusta sem alþjóðaradíóreglugerðin skilgreinir.",
+      "authors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3KB"],
+      "tags": ["amatörradíó", "menntun", "almannavarnir", "Póstur og sími", "alþjóðaradíóreglugerð"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Undirritað (TF3KB); nafn úr haus blaðsins."
+    },
+    {
+      "title": "QSP...",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Alger lokun (blackout) var á HF-böndunum kringum 8.–9. febrúar 1986, en radíóvitinn TF8VHF heyrðist þá í Færeyjum með norðurljósaeinkennum. Þorsteinn Sæmundsson stjarnfræðingur staðfesti að þá hefði orðið einn stærsti segulstormur sem mælst hefur og lýsir norðurljósabeltinu. Minnst er athugana TF3EA heitins á 144 MHz.",
+      "authors": [],
+      "mentioned": [{"name": "Þorsteinn Sæmundsson", "callsign": null}, {"name": null, "callsign": "TF3EA"}],
+      "callsigns": ["TF8VHF", "TF3EA"],
+      "tags": ["skilyrði", "segulstormur", "norðurljós", "radíóviti", "2 m", "Færeyjar"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað „(CQ TF)“."
+    },
+    {
+      "title": "1,8 MHz/3,6 MHz ferðaloftnet",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "TF3DX lýsir endafæddri hálfbylgju (38 m) sem ferðaloftneti fyrir 3,6 MHz og hvernig hann bætti við 1,8 MHz með gildru (spóla og þéttir) í vírnum, prófað á útileikunum. Fjallað er um kosti netsins, virkni gildrunnar sem lengingarspólu og prófun á resónans; teikning með málum og efnislýsingu fylgir.",
+      "authors": [{"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3DX"],
+      "tags": ["loftnet", "160 m", "80 m", "gildra", "ferðaloftnet", "smíði", "útileikar"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 4,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Vísað í fyrri grein TF3DX í CQ TF fréttabréfi, janúar 1985."
+    },
+    {
+      "title": "Spáð í ... DX",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Fjallað er um hvað þarf til að QSO teljist gilt (kallmerki, RS(T) og staðfesting í báðar áttir) og varað við því að RS(T) sé borið á milli, eins og heyrðist nýlega í sambandi TF-stöðva við tyrkneska stöð. DX-spá fyrir maí 1986, miðuð við sólblettatölu 9, fylgir með línuritum.",
+      "authors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3KB"],
+      "tags": ["QSL", "QSO", "skilyrði", "spá", "DX"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 7,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað (TF3KB). Bls. 7 eru línurit spárinnar (Madeira, Pretoría, Buenos Aires, Tókýó, Melbourne, London, Akureyri, Odense, Nashville, München, Þórshöfn o.fl.)."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "issue": "1979-c1-07",
+  "pages": [1, 8],
+  "issue_meta": {
+    "date_text": "1. árg. 7. tbl. 1979, september",
+    "month": 9,
+    "editors": [{"name": "Kristinn Andersen", "callsign": "TF3KX"}],
+    "note": ""
+  },
+  "officials": [
+    {"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður",
+     "year": 1979, "year_end": null, "source": "haus", "page": 8}
+  ],
+  "review": [],
+  "articles": [
+    {
+      "title": "Ævintýri úr útileikunum",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Gamansöm frásögn af þátttöku í fyrstu TF-útileikunum 4. ágúst 1979: höfundur klifraði upp vinnupalla Hallgrímskirkju með 1 W QRP-stöð og vírloftnet, náði samböndum við TF3UA/M og TF3JB/M en var svo færður á lögreglustöðina eftir tilkynningar um „drukkinn mann“ á kirkjunni.",
+      "authors": [{"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "höfundur"}],
+      "mentioned": [{"name": null, "callsign": "TF3ANN"}, {"name": null, "callsign": "TF3UA"}, {"name": null, "callsign": "TF3JB"}, {"name": null, "callsign": "K6SSS"}],
+      "callsigns": ["TF3KX", "TF3ANN", "TF3UA", "TF3JB", "K6SSS"],
+      "tags": ["útileikar", "QRP", "Hallgrímskirkja", "lögreglan", "gamansaga"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 2,
+      "printed_page_start": 1,
+      "confidence": "high",
+      "notes": "Undirritað „73s de TF3KX“; nafn fyllt inn úr haus."
+    },
+    {
+      "title": "Þátttaka mín í útileikum ÍRA 1979",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Höfundur tók þátt í útileikunum frá afskekktum stöðum á hálendinu (Tindfjöll, Emstrur, Hrafntinnusker) með gamlan ferðasendi, en léleg skilyrði á 80 m, sem hann tengir 27 daga snúningi sólar, gerðu það að verkum að eina sambandið var við TF5GW á 3525 kHz.",
+      "authors": [{"name": null, "callsign": "TF3DX", "role": "höfundur"}],
+      "mentioned": [{"name": null, "callsign": "TF5GW"}],
+      "callsigns": ["TF3DX", "TF5GW"],
+      "tags": ["útileikar", "80 m", "skilyrði", "hálendið", "CW"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 4,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "DXCC-staða félagsmanna",
+      "title_inferred": true,
+      "type": "dx",
+      "summary": "Að tillögu TF3JB birtist mánaðarlega listi yfir fjölda staðfestra DXCC-landa félagsmanna. Fyrsti listinn: TF3CW 203, TF3YH 185, TF3JB 138, TF3US 111, TF3DC/TF5DC 107 og hlustari TF3-035 105. Allir eru hvattir til að gefa 3KX eða 3YH upp stöðu sína.",
+      "authors": [],
+      "mentioned": [{"name": null, "callsign": "TF3JB"}, {"name": null, "callsign": "TF3KX"}, {"name": null, "callsign": "TF3CW"}, {"name": null, "callsign": "TF3YH"}, {"name": null, "callsign": "TF3US"}, {"name": null, "callsign": "TF3DC"}],
+      "callsigns": ["TF3JB", "TF3KX", "TF3CW", "TF3YH", "TF3US", "TF3DC", "TF5DC", "TF3-035"],
+      "tags": ["DXCC", "QSL", "listi", "DX"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Hlustaranúmer prentað „TF3035“, túlkað sem TF3-035."
+    },
+    {
+      "title": "RTTY á skjánum, 2. hluti",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Framhald lýsingar á SCT-100 skjá-RTTY-tækinu: Baudot- og ASCII-kóðar, sjálfvirk skipti milli stafa og talna og sjálfvirk línuskipti, 1k RAM-minni (16 línur á skjá), 5870-örtölva, aflgjafi og verð (um $167 ósamsett, lyklaborð um $80) frá XITEX Corp. í Dallas.",
+      "authors": [{"name": null, "callsign": "TF3UA", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3UA"],
+      "tags": ["RTTY", "skjá-RTTY", "Baudot", "ASCII", "örtölva"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 6,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": "Myndir 1 og 2 fylgja ekki textalaginu."
+    },
+    {
+      "title": "DX-fréttir",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Skilyrði í ágúst fremur léleg og 10 m nánast dauðir. Listi yfir DX-stöðvar sem heyrðust á 10–80 m á CW og SSB, og DX-upplýsingar frá TF3DC/TF5DC um leiðangur á St. Paul-eyju (VE7BTV og W7ISX), Botswana (A2CDK, A2CRK), Búrma (VE3FXT) og nýtt 4X6-forskeyti í Ísrael.",
+      "authors": [{"name": null, "callsign": "TF3YH", "role": "höfundur"}],
+      "mentioned": [{"name": null, "callsign": "TF3DC"}, {"name": null, "callsign": "VE7BTV"}, {"name": null, "callsign": "W7ISX"}, {"name": "George", "callsign": "VE3FXT"}],
+      "callsigns": ["TF3YH", "TF3DC", "TF5DC", "VE7BTV", "W7ISX", "VE3FXT", "A2CDK", "A2CRK", "GJ3EML", "C31OE", "4X4VE", "EA9EO", "W2TDQ", "HS1ABD", "OY9J", "K3ALS", "UH8HAI", "ZL4LZ", "VK6YL", "ZK1AM", "M1C", "CE3BF", "VK2AFG", "TG4NX", "WA4UAZ", "CM2RX", "VK5AZ", "LU8DQ", "9H79ED", "KV4CI", "ZP5RG"],
+      "tags": ["DX", "skilyrði", "DX-leiðangrar", "CW", "SSB"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": null,
+      "confidence": "medium",
+      "notes": "Óljóst hvort hluti DX-upplýsinganna er skrifaður af TF3DC eða TF3YH. Kallmerki stöðva sem heyrðust (W2TDQ/SV9, K3ALS/HB0, WA4UAZ/HC1) eru skráð án viðskeytis."
+    },
+    {
+      "title": "Punktar frá TF5",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Áhugi á radíóamatörstarfi hefur aukist á Akureyri; fjórir stóðust nýlega T-próf og einn A-próf. Hópur áhugamanna hefur leigt sameiginlegt húsnæði sem verið er að innrétta, með loftnetum og viðtæki, og mikill áhugi er á 2 m. Tengsl við ÍRA eru óákveðin.",
+      "authors": [{"name": null, "callsign": "TF3DC", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3DC", "TF5DC"],
+      "tags": ["Akureyri", "próf", "félagsaðstaða", "2 m"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað TF3DC/TF5DC. Bls. 8 eru auglýsingar og haus."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Copyrighted source material and derived full-text / page images
+# (PDFs stay on ira.is; Útvarpstíðindi scans & transcriptions stay local per sources/utvarpstidindi/HEIMILD.md)
+pdf/
+text/
+pageimg/
+sources/
+
+# Scratch / temporary renders & local run logs
+tmp/
+logs/
+extract.log
+scratch_extract.log
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store

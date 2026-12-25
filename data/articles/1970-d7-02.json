@@ -1,0 +1,163 @@
+{
+  "issue": "1970-d7-02",
+  "pages": [1, 8],
+  "issue_meta": {
+    "date_text": "7. árg. 2. tbl. 1970, apríl",
+    "month": 4,
+    "editors": [{"name": "Birgir Baldursson", "callsign": "TF3BB"}],
+    "note": "Útgefandi Íslenskir radíóamatörar, Vesturgötu 68, Reykjavík. Ritstjóri og ábyrgðarmaður Birgir Baldursson, TF3BB."
+  },
+  "officials": [
+    {"name": "Birgir Baldursson", "callsign": "TF3BB", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður CQ TF", "year": 1970, "year_end": null, "source": "haus", "page": 1},
+    {"name": "Garðar Gíslason", "callsign": "TF3IC", "role": "formaður", "role_text": "formaður", "year": 1970, "year_end": null, "source": "grein", "page": 3},
+    {"name": null, "callsign": "TF3JJ", "role": "ritari", "role_text": "ritari", "year": 1970, "year_end": null, "source": "grein", "page": 4}
+  ],
+  "review": [],
+  "articles": [
+    {
+      "title": "Frá formanni: Nýjar reglur fyrir radíóamatöra",
+      "title_inferred": true,
+      "type": "reglur",
+      "summary": "Formaður kynnir helstu breytingar í nýjum reglum póst- og símamálastjórnar um radíóamatöra sem taka gildi 1. maí 1970: nýtt nýliðaleyfi fyrir 14 ára og eldri (5 W, CW, kristalstýrt), aldursmark A-leyfis lækkað í 16 ár, B-leyfi hækkað í 200 W, nýjar tíðnir og gagnkvæm leyfi útlendinga (14. gr. birt orðrétt).",
+      "authors": [{"name": "Garðar Gíslason", "callsign": "TF3IC", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3IC"],
+      "tags": ["reglugerð", "leyfi", "nýliðaleyfi", "Póstur og sími", "gagnkvæm leyfi", "tíðnisvið"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Fyrirsögn „Frá formanni:“ og ávarpið „Góðir félagar.“; titill saminn að hluta. Undirritað „Garðar Gíslason, formaður, TF 3 IC“ (í 1. tbl. sama árgangs var hann TF2IC). Dæmakallmerkin WA3KA/TF og LG5HR/TF ekki skráð. Hluti textans um tíðnisvið er sagður ólæsilegur í frumriti."
+    },
+    {
+      "title": "IARU fréttir",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Úr ársyfirliti IARU 1969: þrjú ný félög bættust við og eru þau þá 83; gefin voru út 1993 WAC-viðurkenningarskjöl og Taíland tekið af bannlista ITU. Sagt er frá gervitunglum í undirbúningi, m.a. Euro-Oscar og verkefnum AMSAT, og að samband ÍRA við IARU hafi styrkst.",
+      "authors": [{"name": null, "callsign": "TF3HS", "role": "höfundur"}],
+      "mentioned": [
+        {"name": null, "callsign": "DJ4ZC"},
+        {"name": null, "callsign": "TF3JJ"}
+      ],
+      "callsigns": ["TF3HS", "DJ4ZC", "TF3JJ"],
+      "tags": ["IARU", "gervitungl", "AMSAT", "WAC", "ITU"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "medium",
+      "notes": "Undirritað „73-’3HS“, túlkað sem TF3HS; nafn ekki gefið í þessu tölublaði. „‘3JJ ritaranum“ túlkað sem TF3JJ."
+    },
+    {
+      "title": "Tóngjafi",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Lýsing á einföldum tóngjafa með tveimur smárum (AC172 og AC126) sem nota má við morsæfingar. Útskýrt er hvernig þéttirinn hleðst og afhleðst og stýrir straumpúlsum í hátalaranum og að tíðnin hækki með minni rýmd; efnislisti fylgir.",
+      "authors": [{"name": "Einar Símonarson", "callsign": null, "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["smíði", "tóngjafi", "morse", "smárar"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": "Greinin vísar í teikningu sem ekki er í textalaginu."
+    },
+    {
+      "title": "Contest fréttir",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Keppnis- og viðurkenningafréttir: viðurkenning frá Okinawa (KR6/8), CQ Venezuela-keppnin 4.–5. júlí 1970, stöðin GB3FON á Nottingham-hátíðinni 11.–26. júlí og Kólumbusarorða Ítala fyrir hjálparstarf. Einnig DX-frétt um samband TF3SG við JY1, stöð Husseins Jórdaníukonungs.",
+      "authors": [{"name": "Birgir Baldursson", "callsign": "TF3BB", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Sveinn", "callsign": "TF3SG"},
+        {"name": "Hussein", "callsign": "JY1"}
+      ],
+      "callsigns": ["TF3BB", "TF3SG", "JY1", "GB3FON"],
+      "tags": ["keppni", "viðurkenningar", "CQ Venezuela", "DX", "Nottingham"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 7,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Undirritað „73 TF 3 BB“; nafnið úr haus blaðsins. Nafn TF3SG (Sveinn) úr afmælisfrétt í sama blaði."
+    },
+    {
+      "title": "Afmælisfrétt",
+      "title_inferred": false,
+      "type": "annað",
+      "summary": "TF3SG, Sveinn, á 20 ára amatörafmæli en hann fékk fyrsta leyfi sitt í apríl 1950. Hann hefur gegnt mörgum ábyrgðarstöðum í ÍRA, m.a. verið formaður um margra ára skeið; ÍRA óskar honum til hamingju.",
+      "authors": [],
+      "mentioned": [{"name": "Sveinn", "callsign": "TF3SG"}],
+      "callsigns": ["TF3SG", "TF3IRA"],
+      "tags": ["afmæli", "ÍRA"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": "Undirritað „de TF 3 IRA“."
+    },
+    {
+      "title": "Félagsfundur ÍRA 10. maí",
+      "title_inferred": true,
+      "type": "tilkynning",
+      "summary": "Boðað er til félagsfundar ÍRA í Snorrabúð á Hótel Loftleiðum sunnudaginn 10. maí kl. 15.00 GMT; fundarefni er sumarstarfið.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["félagsfundur", "sumarstarf"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": "Stutt fundarboð frá stjórninni."
+    },
+    {
+      "title": "ITU contest – fjarskiptadagurinn",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Kynning á alþjóðlegri ITU-keppni 16.–17. maí, um hvítasunnu, sem póst- og símamálaráðuneyti Brasilíu skipuleggur. Keppt er einn dag á CW og einn á tali um að ná sem flestum ITU-svæðum; aðeins einstaklingar keppa og bikar er í verðlaun.",
+      "authors": [{"name": "Sveinn", "callsign": "TF3SG", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3SG"],
+      "tags": ["keppni", "ITU", "fjarskiptadagurinn", "CW", "SSB"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": "Undirritað „73 de TF3SG“; fornafnið Sveinn úr afmælisfrétt í sama blaði."
+    },
+    {
+      "title": "Stórsigur á VHF",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "TF3EA, Einar, náði 23. apríl 1970 (sumardaginn fyrsta) sambandi á 2 m við G3CCH í Englandi um loftsteinaendurkast eftir hálfs árs tilraunir. Merki hans höfðu m.a. heyrst hjá F9FT í Reims; sambandið var á hraðri CW og hann notar nú 20 staka geislaloftnet.",
+      "authors": [{"name": null, "callsign": "TF3ES", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Einar", "callsign": "TF3EA"},
+        {"name": null, "callsign": "G3CCH"},
+        {"name": null, "callsign": "F9FT"}
+      ],
+      "callsigns": ["TF3ES", "TF3EA", "G3CCH", "F9FT"],
+      "tags": ["VHF", "2 m", "meteor scatter", "CW", "loftnet"],
+      "pdf_page_start": 8,
+      "pdf_page_end": 8,
+      "printed_page_start": 8,
+      "confidence": "medium",
+      "notes": "Undirritað „73 ‘3ES“, túlkað sem TF3ES; nafn höfundar ekki gefið."
+    },
+    {
+      "title": "Radíóamatörpróf",
+      "title_inferred": false,
+      "type": "námskeið",
+      "summary": "Próf fyrir verðandi radíóamatöra hefjast senn og eru síðustu forvöð að skrá sig; hafa skal samband við stjórnina á fimmtudagskvöldum í félagsheimilinu.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["próf", "leyfi"],
+      "pdf_page_start": 8,
+      "pdf_page_end": 8,
+      "printed_page_start": 8,
+      "confidence": "high",
+      "notes": "Undirritað „Stjórnin“."
+    }
+  ]
+}

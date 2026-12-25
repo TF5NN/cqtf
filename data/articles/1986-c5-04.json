@@ -1,0 +1,235 @@
+{
+  "issue": "1986-c5-04",
+  "pages": [1, 8],
+  "issue_meta": {
+    "date_text": "4. tbl. 1986",
+    "month": 9,
+    "editors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB"}],
+    "note": "5. árgangur; á forsíðu stendur „Fréttabréf 4/86“. Forsíðumyndir sýna „Nýtt félagsheimili Í.R.A.“ (hús við 1. götu 4 í Árbæjarhverfi), enginn nafngreindur. Mánuður ályktaður: vísað er í greiðslustöðu 1. september sl., SAC-keppnin 20.–28. september og nýliðanámskeið í október eru fram undan. Í hausnum stendur að ÍRA hafi verið stofnað 14. ágúst 1946. Auglýsing á bls. 5 (FÍB)."
+  },
+  "officials": [
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 1986, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "formaður", "role_text": "formaður", "year": 1986, "year_end": null, "source": "grein", "page": 8},
+    {"name": "Martin Berkofsky", "callsign": "TF3XUU", "role": "annað", "role_text": "umsjónarmaður radíóvitans TF8VHF", "year": 1986, "year_end": null, "source": "grein", "page": 3},
+    {"name": "Sveinn Guðmundsson", "callsign": "TF3T", "role": "annað", "role_text": "bóka- og blaðavarsla", "year": 1986, "year_end": null, "source": "grein", "page": 8}
+  ],
+  "review": [
+    {
+      "page": 3,
+      "kind": "leiðrétt",
+      "text": "Kallmerki leiðrétt: TF6J2 → TF6JZ, TF3JL → TF3LJ, OZILO → OZ1LO."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Okkur virðist...",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Leiðari um að aðeins um 10% félagsmanna vinni störfin í ÍRA og að óraunhæfar kröfur hreki þá frá. Rifjuð er upp húsnæðissaga félagsins (Fríkirkjuvegur 11, Vesturgata 68, Dugguvogur 1b) og sagt frá því að 20. ágúst 1986 var undirritaður leigusamningur við borgarverkfræðing um hús við 1. götu 4 í Árbæjarhverfi til 3–5 ára.",
+      "authors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "höfundur"}],
+      "mentioned": [{"name": "Charles Boyle", "callsign": null}],
+      "callsigns": ["TF3KB"],
+      "tags": ["félagsstarf", "félagsaðstaða", "húsnæðismál", "40 ára afmæli", "Árbær"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Undirritað (TF3KB); nafn úr haus blaðsins."
+    },
+    {
+      "title": "Til sölu",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Smáauglýsingar félagsmanna: Kenwood TS-120S (TF3OM), Heathkit HW-101 með fylgihlutum (TF3SB og TF3BS), AEA Morse-matic MM2 minnislykill (TF5BW) og ýmis tæki frá TF1PS, m.a. SWR-brú, Motorola handstöð, kvad-loftnet, RTTY-afmótari og Hustler 4-BTV. Smáauglýsingar eru ókeypis fyrir skuldlausa félagsmenn.",
+      "authors": [],
+      "mentioned": [
+        {"name": null, "callsign": "TF3OM"},
+        {"name": null, "callsign": "TF3SB"},
+        {"name": null, "callsign": "TF5BW"},
+        {"name": null, "callsign": "TF3BS"},
+        {"name": "Þorvaldur Stefánsson", "callsign": "TF1PS"}
+      ],
+      "callsigns": ["TF3OM", "TF3SB", "TF5BW", "TF3BS", "TF1PS"],
+      "tags": ["smáauglýsingar", "sendiviðtæki", "Kenwood", "Heathkit", "morselykill"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Nafn TF1PS úr QSP-dálkinum á bls. 4."
+    },
+    {
+      "title": "QSP...",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Radíóvitinn TF8VHF verður áfram við Garðskagavita á 144,939 MHz þótt umsjónarmaðurinn TF3XUU sé fluttur, með aðstoð TF3US á vitamálaskrifstofunni; amatörar eru beðnir að tilkynna ef styrkur fellur. Gjaldkeri biður félagsmenn að sýna biðlund eftir nýjum félagsskírteinum.",
+      "authors": [],
+      "mentioned": [{"name": "Martin Berkofsky", "callsign": "TF3XUU"}, {"name": null, "callsign": "TF3US"}],
+      "callsigns": ["TF8VHF", "TF3XUU", "TF3US"],
+      "tags": ["radíóviti", "2 m", "Garðskagi", "félagsskírteini"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 4,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Undirkaflar um ferð TF3XUU, útileikana, fréttir frá Neskaupstað, heimsókn TF3AC á Expo 86, nýliðapróf og TF7PS eru sérfærslur."
+    },
+    {
+      "title": "Martin Berkofsky, TF3XUU, til Júgóslavíu",
+      "title_inferred": true,
+      "type": "dx",
+      "summary": "Martin Berkofsky, TF3XUU, fór frá landinu 17. ágúst 1986 með Norrænu og starfar sem Fulbright-prófessor við tónlistarháskólann í Títógrad til 15. mars 1987. Hann hefur leyfi á leiðinni (OY, G, F, HB9, OE, I og YU6 með KC3RE) og ætlar að reyna sambönd við Íslendinga á 3710 kHz og síðar 14.340 kHz.",
+      "authors": [],
+      "mentioned": [{"name": "Martin Berkofsky", "callsign": "TF3XUU"}],
+      "callsigns": ["TF3XUU", "KC3RE"],
+      "tags": ["Júgóslavía", "80 m", "20 m", "ferðalag", "gagnkvæmisleyfi"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „QSP...“."
+    },
+    {
+      "title": "Hálendismet á 144 MHz í TF-útileikunum",
+      "title_inferred": true,
+      "type": "keppnir",
+      "summary": "Í TF-útileikunum um verslunarmannahelgina 1986 var sett hálendismet á 144 MHz: TF3LJ og TF3TT við Gæsavötn náðu SSB-sambandi við TF3KB í Reykjavík, um 225 km. Bent er á möguleika til útbreiðslukannana frá Gæsavatnasvæðinu; á 80 m heyrðust m.a. TF3DX og TF3OF á Fjallabaksleið, TF3SS úr Viðey og TF6JZ á Neskaupstað.",
+      "authors": [],
+      "mentioned": [
+        {"name": null, "callsign": "TF3LJ"},
+        {"name": null, "callsign": "TF3TT"},
+        {"name": "Kristján Benediktsson", "callsign": "TF3KB"},
+        {"name": null, "callsign": "TF3DX"},
+        {"name": null, "callsign": "TF3OF"},
+        {"name": null, "callsign": "TF3BP"},
+        {"name": "Jóhann Zoéga", "callsign": "TF6JZ"}
+      ],
+      "callsigns": ["TF3LJ", "TF3TT", "TF3KB", "TF3DX", "TF3OF", "TF3SS", "TF3BP", "TF6JZ"],
+      "tags": ["útileikar", "2 m", "SSB", "hálendið", "Gæsavötn", "útbreiðsla"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „QSP...“. Prentað „TF3JL/0“ (túlkað TF3LJ), „TF30F“ (TF3OF) og „TF6J2“ (TF6JZ). TF3SS var starfrækt frá skátamótinu í Viðey."
+    },
+    {
+      "title": "Fréttir frá Neskaupstað",
+      "title_inferred": true,
+      "type": "dx",
+      "summary": "Jóhann Zoéga, TF6JZ, segir frá óvæntum innanlandssamböndum á 14 MHz frá Neskaupstað, m.a. við TF3KM, TF1PS og TF3TF, sem detta snögglega út. Hann smíðar 17–18 m stagaðan turn eftir eigin hönnun, hyggur á heimasmíðað 3 staka Yagi-loftnet og hlustar eftir TF-stöðvum á 3710 kHz kl. 18–19.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Jóhann Zoéga", "callsign": "TF6JZ"},
+        {"name": null, "callsign": "TF3KM"},
+        {"name": "Þorvaldur Stefánsson", "callsign": "TF1PS"},
+        {"name": null, "callsign": "TF3TF"},
+        {"name": null, "callsign": "TF5BW"}
+      ],
+      "callsigns": ["TF6JZ", "TF3KM", "TF1PS", "TF3TF", "TF5BW"],
+      "tags": ["skilyrði", "20 m", "Neskaupstaður", "turn", "Yagi", "smíði"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 4,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „QSP...“. Kallmerkið prentað „TF6J2“, túlkað TF6JZ."
+    },
+    {
+      "title": "TF3AC heimsótti VE7EXPO á heimssýningunni í Vancouver",
+      "title_inferred": true,
+      "type": "frásögn",
+      "summary": "Guðjón Einarsson, TF3AC, heimsótti amatörstöðina VE7EXPO í Canada Pavilion á heimssýningunni Expo 86 í Vancouver og var vel tekið. Stöðin, sem er í loftinu allan sólarhringinn til 13. október, vill ná sambandi við TF; reyna má á 14.140 kHz og í Marine Net á 14.115 kHz.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Guðjón Einarsson", "callsign": "TF3AC"},
+        {"name": "George", "callsign": "VE7FRE"},
+        {"name": "Stan", "callsign": "VE7GO"},
+        {"name": "Pierre", "callsign": "VE7LO"}
+      ],
+      "callsigns": ["TF3AC", "VE7EXPO", "VE7FRE", "VE7GO", "VE7LO"],
+      "tags": ["Kanada", "Vancouver", "Expo 86", "20 m", "sérstök kallmerki"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „QSP...“."
+    },
+    {
+      "title": "Nýliðapróf",
+      "title_inferred": true,
+      "type": "námskeið",
+      "summary": "Nýliðapróf var haldið í júní 1986 og stóðust tveir, Jakob Helgason í Garðabæ og Björn Þorgilsson í Kópavogi, bróðir TF3BP. Þeir sem vilja taka próf eru beðnir að láta vita með minnst mánaðar fyrirvara, því félagið sækir um prófið til Pósts og síma.",
+      "authors": [],
+      "mentioned": [{"name": "Jakob Helgason", "callsign": null}, {"name": "Björn Þorgilsson", "callsign": null}, {"name": null, "callsign": "TF3BP"}],
+      "callsigns": ["TF3BP"],
+      "tags": ["nýliðapróf", "próf", "nýir leyfishafar", "Póstur og sími"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „QSP...“; sameinar fréttina um prófið og tilkynninguna „Próf“."
+    },
+    {
+      "title": "TF7PS frá Vestmannaeyjum",
+      "title_inferred": true,
+      "type": "dx",
+      "summary": "Þorvaldur Stefánsson, TF1PS, fór í DX-leiðangur til Vestmannaeyja (IOTA EU-71) og starfrækti TF7PS frá símstöðinni með aðstoð Magnúsar Magnússonar stöðvarstjóra Pósts og síma. Þrátt fyrir slæm skilyrði náðust um 300 sambönd, með hjálp I1HYW og I1GEA sem skipulögðu lista; bestu DX voru 4X, 5N2 og KL7.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Þorvaldur Stefánsson", "callsign": "TF1PS"},
+        {"name": "Magnús Magnússon", "callsign": "TF7MC"},
+        {"name": "John", "callsign": "I1HYW"},
+        {"name": "Aldo", "callsign": "I1GEA"}
+      ],
+      "callsigns": ["TF1PS", "TF7PS", "TF7MC", "I1HYW", "I1GEA"],
+      "tags": ["DX-leiðangur", "Vestmannaeyjar", "IOTA", "TF7"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": "Hluti af dálkinum „QSP...“. Magnús er sagður „fyrrum TF7MC“."
+    },
+    {
+      "title": "SAC 1986 – 28. norræna virknikeppnin",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Hvatning til TF-stöðva að taka þátt í Scandinavian Activity Contest á 40 ára afmæli ÍRA, þar sem Ísland keppir við norðlægar þjóðir, og að virða keppnislausu svæðin. Birtar eru reglurnar í íslenskri þýðingu: CW 20.–21. sept. og tal 27.–28. sept. 1986; dagbækur til Leifs Oltosen, OZ1LO, fyrir 30. október.",
+      "authors": [{"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "höfundur"}],
+      "mentioned": [{"name": "Leif Oltosen", "callsign": "OZ1LO"}],
+      "callsigns": ["TF3KB", "OZ1LO"],
+      "tags": ["SAC", "keppni", "NRAU", "reglur", "CW", "SSB"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 7,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Birtist undir dálkheitinu „Spáð í ... DX“; endar á „P.S. Notið DX-spána í síðasta blaði (TF3KB)“. Kallmerkið prentað „OZILO“ og nafnið „Oltosen“ (gæti verið Ottosen)."
+    },
+    {
+      "title": "Ágæti félagsmaður!",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Bréf stjórnar ÍRA um nýja félagsheimilið á afmælisárinu: óskað er eftir sjálfboðaliðum til að mála húsið, setja upp mastur og loftnet, skipuleggja félagsstöð og QTC-sendingar, afmælisboð og pöntunarfélag (PÍRA). TF3T tekur að sér bóka- og blaðavörslu, safnað er fyrir ljósritunarvél og greiðslustaða sést á límmiðanum.",
+      "authors": [],
+      "mentioned": [{"name": "Sveinn Guðmundsson", "callsign": "TF3T"}],
+      "callsigns": ["TF3T"],
+      "tags": ["félagsaðstaða", "sjálfboðaliðar", "félagsgjöld", "ljósritunarvél", "bókasafn"],
+      "pdf_page_start": 8,
+      "pdf_page_end": 8,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað „Með félagskveðju, stjórn ÍRA“. Bréfið var prentað á baksíðu með límmiða (heimilisfang og greiðslustaða)."
+    },
+    {
+      "title": "Símaviðtalstímar formanns og nýliðanámskeið",
+      "title_inferred": true,
+      "type": "tilkynning",
+      "summary": "TF3KB, formaður og ritstjóri CQ TF, tekur símtöl á fimmtudagskvöldum kl. 18–19 og ekki á öðrum tímum. Hann fyrirhugar nýliðanámskeið í byrjun október 1986; skuldlausir félagsmenn fá 10% afslátt af námskeiðsgjaldi.",
+      "authors": [],
+      "mentioned": [{"name": "Kristján Benediktsson", "callsign": "TF3KB"}],
+      "callsigns": ["TF3KB"],
+      "tags": ["nýliðanámskeið", "formaður", "tilkynning"],
+      "pdf_page_start": 8,
+      "pdf_page_end": 8,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

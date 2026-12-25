@@ -1,0 +1,72 @@
+{
+ "issue": "1997-c15-03",
+ "pages": [1, 6],
+ "issue_meta": {
+  "date_text": "3. tbl. 15. árg. 1997, júlí",
+  "month": 7,
+  "editors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW"}],
+  "note": "Forsíðumynd: fjallalandslag með textanum „Nú flykkjast menn til fjalla á útileikana“ (enginn nafngreindur). Blaðið er að mestu helgað TF-útileikunum 1997: reglur, auð eyðublöð (radíódagbók og samantektarblað) og kort af kallsvæðum og QTH-lokatorreitum."
+ },
+ "officials": [
+  {"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "formaður", "role_text": "formaður", "year": 1997, "year_end": null, "source": "haus", "page": 1},
+  {"name": "Sveinbjörn Jónsson", "callsign": "TF3VET", "role": "varaformaður", "role_text": "varaformaður", "year": 1997, "year_end": null, "source": "haus", "page": 1},
+  {"name": "Ársæll Óskarsson", "callsign": "TF3AOT", "role": "ritari", "role_text": "ritari", "year": 1997, "year_end": null, "source": "haus", "page": 1},
+  {"name": "Guðjón H. Egilsson", "callsign": "TF3WOT", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 1997, "year_end": null, "source": "haus", "page": 1},
+  {"name": "Bjarni Sverrisson", "callsign": "TF3GB", "role": "annað", "role_text": "spjaldskrárritari", "year": 1997, "year_end": null, "source": "haus", "page": 1},
+  {"name": "Ásbjörn Harðarson", "callsign": "TF3LA", "role": "varamaður", "role_text": "varamaður", "year": 1997, "year_end": null, "source": "haus", "page": 1},
+  {"name": "Friðrik Kristjánsson", "callsign": "TF3FK", "role": "varamaður", "role_text": "varamaður", "year": 1997, "year_end": null, "source": "haus", "page": 1},
+  {"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "ritstjóri", "role_text": "ritstjóri CQ TF", "year": 1997, "year_end": null, "source": "haus", "page": 1}
+ ],
+ "review": [
+  {"page": 6, "kind": "ósamræmi", "text": "Í „Smá upplýsingar um heiðursskjöl ÍRA“ segir að skjölin séu 6 og alls hafi 288 verið gefin út, en aðeins 5 skjöl eru talin upp og tölur þeirra (19+51+174+14+18) gera 276. Vantar eitt skjal í upptalninguna, og hvert er það?"}
+ ],
+ "articles": [
+  {
+   "title": "TF útileikarnir 1997",
+   "title_inferred": false,
+   "type": "keppnir",
+   "summary": "Reglur TF-útileikanna um verslunarmannahelgina 2.–4. ágúst 1997: aðalþátttökutímabil, skilaboð og QTC, skilyrði fullgildra sambanda, bönd, punktareikningur, margfaldarar M1–M3, flokkar (hlustarar, nýliðar, HF/MF og VHF/UHF) og skil á dagbók til ÍRA fyrir 1. október. Ný innanlandstíðni er 3633 kHz.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": ["útileikar", "keppni", "reglur", "QTC", "80 m", "VHF"],
+   "pdf_page_start": 2, "pdf_page_end": 2, "printed_page_start": 2,
+   "confidence": "high",
+   "notes": "Á bls. 3–4 eru auð eyðublöð fyrir útileikana (radíódagbók og samantektarblað), án textalags. Kallmerkið TF3ÞÞ í dæmi um QTC er tilbúið dæmi og ekki skráð."
+  },
+  {
+   "title": "Í hvaða reit ert þú? Kallsvæði Íslands og QTH-lokator",
+   "title_inferred": false,
+   "type": "keppnir",
+   "summary": "Kort ÍRA af kallsvæðum Íslands (TF1–TF9 og TF0) og QTH-lokatorreitum (HP og IP) með leiðbeiningum um að finna sex stafa lokator út frá lengd og breidd. Birt með gögnum útileikanna, þar sem kallsvæði og reitir ráða margföldurum og fjarlægðarpunktum.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": ["QTH-lokator", "kallsvæði", "kort", "útileikar"],
+   "pdf_page_start": 5, "pdf_page_end": 5, "printed_page_start": 5,
+   "confidence": "medium",
+   "notes": "Síðan er án textalags og kortið prentað á hlið; lesið af mynd. Fyrirsögn á kortinu: „Íslenzkir radíóamatörar – Kallsvæði Íslands og QTH-locator“."
+  },
+  {
+   "title": "Smá upplýsingar um heiðursskjöl ÍRA",
+   "title_inferred": false,
+   "type": "keppnir",
+   "summary": "Yfirlit yfir heiðursskjöl ÍRA: IRAA (fyrst 1984, 19 útgefin), IRA Zone 40 Award (51), WANC (174), skjal vegna 50 ára afmælis lýðveldisins (14) og The Iceland Award (18), með fyrsta og síðasta umsækjanda hvers. Alls 288 skjöl frá upphafi, nær eingöngu til erlendra amatöra.",
+   "authors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "höfundur"}],
+   "mentioned": [
+    {"name": null, "callsign": "OY2H"},
+    {"name": null, "callsign": "VE3AT"},
+    {"name": null, "callsign": "LA0BX"},
+    {"name": null, "callsign": "G3JFC"},
+    {"name": null, "callsign": "PA2SAM"},
+    {"name": null, "callsign": "OZ1KGP"},
+    {"name": null, "callsign": "ON4CAU"}
+   ],
+   "callsigns": ["TF5BW", "OY2H", "VE3AT", "LA0BX", "G3JFC", "PA2SAM", "OZ1KGP", "ON4CAU", "OH3-9111"],
+   "tags": ["viðurkenningar", "heiðursskjöl", "IRAA", "WANC", "Iceland Award"],
+   "pdf_page_start": 6, "pdf_page_end": 6, "printed_page_start": 6,
+   "confidence": "high",
+   "notes": "Undirritað „73's de TF5BW“; ritstjóri þakkar einnig góðar móttökur á síðasta blaði. OH3-9111 (fyrsti umsækjandi um The Iceland Award) er hlustendanúmer."
+  }
+ ]
+}

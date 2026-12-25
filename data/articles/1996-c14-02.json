@@ -1,0 +1,162 @@
+{
+  "issue": "1996-c14-02",
+  "pages": [1, 5],
+  "issue_meta": {
+    "date_text": "2. tbl. 1996",
+    "month": 12,
+    "editors": [{"name": "Haraldur Þórðarson", "callsign": "TF3HP"}],
+    "note": "Á forsíðu stendur aðeins „2 tölublað 1996“; engin forsíðumynd. Mánuður ályktaður út frá efninu: CQ WW CW-keppnin 23.–24. nóvember er liðin, stjórnin óskar gleðilegra jóla og fundur er boðaður 14. desember 1996, svo blaðið kom líklega út í byrjun desember. Bls. 5 er fundarboð (á hlið, enginn textalag)."
+  },
+  "officials": [
+    {"name": "Kristján Benediktsson", "callsign": "TF3KB", "role": "annað", "role_text": "alþjóðatengiliður ÍRA (fylgist með tíðnimálum og alþjóðaráðstefnum radíóamatöra)", "year": 1996, "year_end": null, "source": "grein", "page": 1},
+    {"name": null, "callsign": "TF3DX", "role": "prófnefnd", "role_text": "formaður prófnefndar", "year": 1996, "year_end": null, "source": "grein", "page": 3},
+    {"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 1996, "year_end": null, "source": "haus", "page": 4}
+  ],
+  "review": [
+    {"page": 1, "kind": "óvíst", "text": "Stjórn ÍRA bað Kristján Benediktsson, TF3KB, að setja sig inn í mál ráðstefnu radíóamatöra í Ísrael og fylgjast með umræðu um tíðnimál; skráð sem embætti („annað“), en óvíst er hvort það telst formlegt hlutverk."}
+  ],
+  "articles": [
+    {
+      "title": "Námskeið til A/T-prófs",
+      "title_inferred": true,
+      "type": "námskeið",
+      "summary": "Námskeiði ÍRA til A/T-prófs er nýlokið; tíu fóru í prófið og sjö náðu, og tveir stóðust morsepróf. Bjarni Sverrisson TF3GB kenndi mors en Haukur Konráðsson TF3HKT, Kristinn Andersen TF3KX, Lárus F. Guðmundsson TF3LFT og Þór Þórisson TF3GW raffræði og reglugerð. Höfundur telur að stefna ætti á lengri námskeið, t.d. 12 vikna.",
+      "authors": [{"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GB"},
+        {"name": "Haukur Konráðsson", "callsign": "TF3HKT"},
+        {"name": "Kristinn Andersen", "callsign": "TF3KX"},
+        {"name": "Lárus F. Guðmundsson", "callsign": "TF3LFT"},
+        {"name": "Þór Þórisson", "callsign": "TF3GW"}
+      ],
+      "callsigns": ["TF3HP", "TF3GB", "TF3HKT", "TF3KX", "TF3LFT", "TF3GW"],
+      "tags": ["námskeið", "próf", "morse", "A-leyfi", "T-leyfi"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Forsíðupistill án fyrirsagnar, undirritaður TF3HP (ritstjórinn Haraldur Þórðarson skv. haus á bls. 4); skipt í þrjár færslur eftir efni."
+    },
+    {
+      "title": "Ráðstefna í Ísrael og tíðnimál",
+      "title_inferred": true,
+      "type": "reglur",
+      "summary": "ÍRA átti engan fulltrúa á ráðstefnu um málefni radíóamatöra í Ísrael haustið 1996, en stjórnin hefur beðið Kristján Benediktsson, TF3KB, að setja sig inn í málin og fylgjast með umræðu um tíðnimál, þar sem heyrst hafa kröfur í tíðnisvið amatöra á VHF og GHz.",
+      "authors": [{"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "höfundur"}],
+      "mentioned": [{"name": "Kristján Benediktsson", "callsign": "TF3KB"}],
+      "callsigns": ["TF3HP", "TF3KB"],
+      "tags": ["tíðnimál", "ráðstefna", "Ísrael", "VHF"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Prentað „Ísarel“."
+    },
+    {
+      "title": "Breytingar í Þróttheimum",
+      "title_inferred": true,
+      "type": "félagsstarf",
+      "summary": "Íþróttafélagið Þróttur hefur selt Reykjavíkurborg sinn hluta í Þróttheimum ásamt lóð; líklega verður byggt á hluta lóðarinnar og húsið notað sem þjónustuhúsnæði borgarinnar, og ÍRA þarf að fylgjast með og semja um framtíð sína í húsinu.",
+      "authors": [{"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3HP"],
+      "tags": ["félagsaðstaða", "Þróttheimar", "húsnæði"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Upprisa Reglugerðar um raforkuvirki",
+      "title_inferred": false,
+      "type": "námskeið",
+      "summary": "Formaður prófnefndar svarar kvörtunum um að námsefni til A/T-prófs byggi á úreltri reglugerð. Hann leitaði til Rafmagnseftirlits ríkisins og komst að því að Reglugerð um raforkuvirki er enn í fullu gildi; verksvið eftirlitsins hefur breyst (skoðun færð til sjálfstæðra stofa) en það starfar enn að reglugerðarmálum.",
+      "authors": [{"name": null, "callsign": "TF3DX", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Mark Twain", "callsign": null},
+        {"name": "Trausti", "callsign": null},
+        {"name": "Bergur", "callsign": null}
+      ],
+      "callsigns": ["TF3DX"],
+      "tags": ["próf", "námsefni", "reglugerð", "rafmagnsöryggi", "prófnefnd"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Undirritað „TF3DX, form. prófnefndar“; nafn ekki gefið í blaðinu. Bergur er nefndur í gríni sem hugsanlegur starfsmaður Rafmagnseftirlitsins."
+    },
+    {
+      "title": "Loftnet í Þróttheimum og TF50IRA í CQ WW CW",
+      "title_inferred": true,
+      "type": "keppnir",
+      "summary": "Loftnet („OLGA“) hefur verið sett upp í Þróttheimum. ÍRA tók þátt í CQ WW CW-keppninni 23.–24. nóvember 1996 undir kallmerkinu TF50IRA og náði yfir 1000 samböndum og um 500.000 punktum; TF3GB, TF3EJ og TF3DC sáu um stöðina með FT-101 félagsins, magnara frá TF3EJ og tölvu frá Háskóla Íslands. GP-loftnet fyrir 6 og 2 m eru í undirbúningi.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GB"},
+        {"name": null, "callsign": "TF3EJ"},
+        {"name": null, "callsign": "TF3DC"},
+        {"name": null, "callsign": "TF3KM"}
+      ],
+      "callsigns": ["TF50IRA", "TF3GB", "TF3EJ", "TF3DC", "TF3KM"],
+      "tags": ["CQ WW", "keppni", "CW", "loftnet", "félagsstöð", "160 m"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Óundirritað. Nafn TF3GB úr pistlinum á bls. 1."
+    },
+    {
+      "title": "Ný kallmerki",
+      "title_inferred": false,
+      "type": "tilkynning",
+      "summary": "Ný kallmerki: Jónas Friðgeirsson TF3JFT, Vilhjálmur Í. Sigurjónsson TF3VST, Benedikt Guðnason TF3TNT, Viðar Einarsson TF3VIT og Róbert Harry Jónsson TF3RBT. Friðrik TF3FK hefur sleppt T-inu og heyrist nú á HF.",
+      "authors": [],
+      "mentioned": [
+        {"name": "Jónas Friðgeirsson", "callsign": "TF3JFT"},
+        {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VST"},
+        {"name": "Benedikt Guðnason", "callsign": "TF3TNT"},
+        {"name": "Viðar Einarsson", "callsign": "TF3VIT"},
+        {"name": "Róbert Harry Jónsson", "callsign": "TF3RBT"},
+        {"name": "Friðrik", "callsign": "TF3FK"}
+      ],
+      "callsigns": ["TF3JFT", "TF3VST", "TF3TNT", "TF3VIT", "TF3RBT", "TF3FK"],
+      "tags": ["ný kallmerki", "leyfi"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 3,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Fjarskiptasveit",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Að frumkvæði Almannavarna ríkisins hafa stjórnir ÍRA og Radíóskáta kannað samstarf um fjarskipti, og félagsfundir veittu stjórnunum umboð til samninga. Nú er rætt um að stofna eina sveit, Fjarskiptasveit almannavarna, sem sinni fjarskiptum á vettvangi; erlendis eru amatörar oft kallaðir til við hamfarir og slys.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["neyðarfjarskipti", "almannavarnir", "radíóskátar", "fjarskiptasveit"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Á eftir greininni er ein lína um að erfiðlega hafi gengið að koma endurvörpum í nothæft ástand en vonandi verði það fyrir jól."
+    },
+    {
+      "title": "Fundur um samstarf við Almannavarnir ríkisins",
+      "title_inferred": true,
+      "type": "tilkynning",
+      "summary": "Radíóamatörar sem hafa áhuga á samstarfi við Almannavarnir ríkisins um fjarskiptamál eru boðaðir á fund laugardaginn 14. desember 1996 í stofu 158 í VR 2, byggingu verkfræðideildar Háskólans við Hjarðarhaga; um kvöldið hittast menn í félagsheimili kafara í Nauthólsvík.",
+      "authors": [],
+      "mentioned": [],
+      "callsigns": [],
+      "tags": ["fundarboð", "almannavarnir", "neyðarfjarskipti"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Lesið af síðumynd (á hlið); undirritað „Nefndin!!!!!“."
+    }
+  ]
+}

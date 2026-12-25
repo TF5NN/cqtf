@@ -1,0 +1,265 @@
+{
+  "issue": "2003-c21-05",
+  "pages": [1, 16],
+  "issue_meta": {
+    "date_text": "5. tbl. 21. árg., des. 2003",
+    "month": 12,
+    "editors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW"}],
+    "note": "Forsíðumynd: Force-12 C3 loftnetið sett upp í Skeljanesi laugardaginn 27. september 2003; á myndinni eru Bjarni TF3GB, Haraldur TF3HP, Ársæll TF3AO, Halldór TF3GC og Sveinn TF3SNN. Myndina tók Eggert Steinsen TF3ES."
+  },
+  "officials": [
+    {"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "formaður", "role_text": "formaður", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Sveinbjörn Jónsson", "callsign": "TF3VET", "role": "varaformaður", "role_text": "varaformaður", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Benedikt Guðnason", "callsign": "TF3TNT", "role": "ritari", "role_text": "ritari", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Ársæll Óskarsson", "callsign": "TF3AO", "role": "gjaldkeri", "role_text": "gjaldkeri", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Bjarni Sverrisson", "callsign": "TF3GB", "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Valtýr Einarsson", "callsign": "TF3VG", "role": "varamaður", "role_text": "varamaður", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Sveinn B. Sveinsson", "callsign": "TF3SNN", "role": "varamaður", "role_text": "varamaður", "year": 2003, "year_end": null, "source": "haus", "page": 2},
+    {"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 2003, "year_end": null, "source": "haus", "page": 2}
+  ],
+  "review": [
+    {"page": 4, "kind": "ósamræmi", "text": "Danskt kallmerki Birgis Baldurssonar TF3BB er OZ1LDV í efnisyfirliti (bls. 1) en OZ1LVD í minningargreininni og pistli ritstjóra. Skráð sem OZ1LVD; hvort er rétt?"},
+    {"page": 4, "kind": "annað", "text": "Í minningargrein um Birgi Baldursson segir að hann hafi verið „burðarásin á 14330 MHz“; líklega er átt við 14330 kHz (20 m)."},
+    {"page": 12, "kind": "ósamræmi", "text": "Í fundargerð stjórnarfundar 9. okt. 2003 (bls. 12) er Sveinbjörn Jónsson nefndur TF8VET en TF3VET í stjórnarlista og fundarmætingu sama fundar. Hvort er rétt?"},
+    {"page": 13, "kind": "leiðrétt", "text": "Í efnisyfirliti stendur „Clobal Overlay Mapping“; leiðrétt í „Global Overlay Mapping“ eftir fyrirsögn greinarinnar á bls. 13."},
+    {"page": 16, "kind": "annað", "text": "Á bls. 16 eru aðeins myndir af um 50 ára gömlum sjakk frá Haraldi Sigurðssyni TF3A; skýringartextinn (númeraður tækjalisti) er á bls. 15 þótt vísað sé á bls. 16. Myndirnar sjálfar voru ekki skoðaðar."}
+  ],
+  "articles": [
+    {
+      "title": "Forsíðumynd: Force-12 C3 loftnetið sett upp í Skeljanesi",
+      "title_inferred": true,
+      "type": "annað",
+      "summary": "Laugardaginn 27. september 2003 var Force-12 C3 loftnetið sett upp í Skeljanesi. Á myndinni eru Bjarni TF3GB, Haraldur TF3HP, Ársæll TF3AO, Halldór TF3GC og Sveinn TF3SNN.",
+      "authors": [{"name": "Eggert Steinsen", "callsign": "TF3AS", "role": "ljósmyndir"}],
+      "mentioned": [
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GB"},
+        {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
+        {"name": "Ársæll Óskarsson", "callsign": "TF3AO"},
+        {"name": "Halldór", "callsign": "TF3GC"},
+        {"name": "Sveinn B. Sveinsson", "callsign": "TF3SNN"}
+      ],
+      "callsigns": ["TF3AS", "TF3GB", "TF3HP", "TF3AO", "TF3GC", "TF3SNN"],
+      "tags": ["loftnet", "Force-12", "Skeljanes", "félagsaðstaða", "forsíðumynd"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "printed_page_start": null,
+      "confidence": "high",
+      "notes": "Full nöfn stjórnarmanna úr stjórnarlista á bls. 2."
+    },
+    {
+      "title": "Frá ritstjóra",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Ritstjóri vottar fjölskyldum Birgis TF3BB og Kristjáns TF3KM samúð, ræðir hvers vegna fáir nýir leyfishafar fara í loftið og segir frá misheppnaðri ferð með Þór TF3GW upp á Vaðlaheiði til að skipta um tíðni endurvarpans vegna snjóa. Óskar félögum gleðilegra jóla.",
+      "authors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Birgir Baldursson", "callsign": "TF3BB"},
+        {"name": "Kristján Magnússon", "callsign": "TF3KM"},
+        {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
+        {"name": "Þór", "callsign": "TF3GW"}
+      ],
+      "callsigns": ["TF5BW", "TF3BB", "OZ1LVD", "TF3KM", "TF3HP", "TF3GW"],
+      "tags": ["endurvarpi", "Vaðlaheiði", "nýliðar", "morse"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Kristján Magnússon TF3KM, minning",
+      "title_inferred": false,
+      "type": "minning",
+      "summary": "Minningargrein um Kristján Magnússon TF3KM, jazzpíanista, ljósmyndara og radíóamatör. Hann tók amatörpróf 1973, var oft eini tengiliður ferðafélaga á fjöllum, hafði samband á morsi og tali og hafði unun af loftnetasmíði.",
+      "authors": [{"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Kristján Magnússon", "callsign": "TF3KM"},
+        {"name": "Guðmundur Ingólfsson", "callsign": null},
+        {"name": "Chet Baker", "callsign": null},
+        {"name": "Errol Garner", "callsign": null},
+        {"name": "Árni Scheving", "callsign": null},
+        {"name": "Þorleifur Gíslason", "callsign": null}
+      ],
+      "callsigns": ["TF3DX", "TF3KM"],
+      "tags": ["minning", "jazz", "fjallaferðir", "loftnet"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 4,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Textalag blandar dálkum á bls. 3."
+    },
+    {
+      "title": "Birgir Baldursson TF3BB/OZ1LVD, minning",
+      "title_inferred": false,
+      "type": "minning",
+      "summary": "Haraldur TF3HP minnist Birgis Baldurssonar TF3BB/OZ1LVD, sem lést í Kaupmannahöfn sumarið 2003. Birgir aðstoðaði nýliða við smíði á tíma Vesturgötu-aðstöðunnar, bjó lengi í Danmörku og var burðarás á 20 m tíðninni 14330.",
+      "authors": [{"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "höfundur"}],
+      "mentioned": [{"name": "Birgir Baldursson", "callsign": "TF3BB"}],
+      "callsigns": ["TF3HP", "TF3BB", "OZ1LVD"],
+      "tags": ["minning", "Danmörk", "smíði"],
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
+      "printed_page_start": 4,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Frá formanni",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Formaður ræðir morskröfur í amatörprófi: Norðurlöndin eru að fella þær niður (Finnland 1.11.2003, Noregur þegar) og fáir af um 20 nýjum leyfishöfum síðustu tvö ár hafa farið í loftið. Hann veltir upp leiðum fyrir N-leyfið, t.d. SSB á takmörkuðum tíðnum, og birtir svar Jari OH2BU frá Finnlandi.",
+      "authors": [{"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "höfundur"}],
+      "mentioned": [{"name": "Jari", "callsign": "OH2BU"}],
+      "callsigns": ["TF3HP", "OH2BU"],
+      "tags": ["morse", "CW", "leyfisflokkar", "N-leyfi", "reglugerð", "Finnland"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": "Dálkar blandast í textalaginu."
+    },
+    {
+      "title": "Fréttir af Martin Berkofsky",
+      "title_inferred": false,
+      "type": "frásögn",
+      "summary": "Endursögn fréttar úr QST (nóv. 2003): Martin Berkofsky TF3XUU/KC3RE, fyrrum félagi, hljóp 1.416 km frá Tulsa til Zion í Illinois (9. apríl–20. ágúst 2003) til styrktar krabbameinsrannsóknum og safnaði yfir 80 þúsund dollurum; hann hafði samband við amatöra á VHF/UHF og APRS á leiðinni.",
+      "authors": [{"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Martin Berkofsky", "callsign": "TF3XUU"},
+        {"name": "Murray Green", "callsign": "K3BEQ"}
+      ],
+      "callsigns": ["TF3DX", "TF3XUU", "KC3RE", "K3BEQ"],
+      "tags": ["góðgerðarhlaup", "APRS", "QST", "Bandaríkin"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "CQ WW SSB 2003",
+      "title_inferred": false,
+      "type": "keppnir",
+      "summary": "Klúbbstöðin tók þátt í CQ WW SSB í lok október 2003 undir keppniskallmerkinu TF3W í M/S flokki: 2461 gild sambönd, 3958 punktar, 258 DXCC og 72 svæði. Þátttakendur voru TF3AO, TF3CW, TF3GB, TF3HP, TF3SNN og TF3VS; bæta þarf loftnet fyrir 80 og 160 m.",
+      "authors": [{"name": "Ársæll Óskarsson", "callsign": "TF3AO", "role": "höfundur"}],
+      "mentioned": [
+        {"name": null, "callsign": "TF3CW"},
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GB"},
+        {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
+        {"name": "Sveinn B. Sveinsson", "callsign": "TF3SNN"},
+        {"name": null, "callsign": "TF3VS"}
+      ],
+      "callsigns": ["TF3AO", "TF3W", "TF3CW", "TF3GB", "TF3HP", "TF3SNN", "TF3VS"],
+      "tags": ["CQ WW", "SSB", "keppni", "TF3W", "klúbbstöð"],
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "printed_page_start": 7,
+      "confidence": "high",
+      "notes": "Niðurstöðutafla eftir böndum fylgir."
+    },
+    {
+      "title": "Hitt og þetta um kóaxkapla (frh.)",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Framhald greinar um kóaxkapla í spurningum og svörum: kapalval fyrir VHF/UHF og bím í garðinum, hardline-kaplar, tap í tengjum, ódýrir kaplar, hraðastuðull, ÚF-þol og hvernig verja á kapla og tengi gegn vatni.",
+      "authors": [{"name": "Ivan Stauning", "callsign": "OZ7IS", "role": "höfundur"}],
+      "mentioned": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW"}],
+      "callsigns": ["OZ7IS", "TF5BW"],
+      "tags": ["kóaxkapall", "fæðilína", "tengi", "VHF", "UHF"],
+      "pdf_page_start": 8,
+      "pdf_page_end": 11,
+      "printed_page_start": 8,
+      "confidence": "high",
+      "notes": "Ritstjóri (TF5BW) skýtur inn athugasemd um sýrulaust silikon. Töflur koma í næsta blaði."
+    },
+    {
+      "title": "Fundargerðir stjórnarfunda",
+      "title_inferred": false,
+      "type": "félagsstarf",
+      "summary": "Fundargerðir stjórnar ÍRA 9. okt. 2003 (rangt forskeyti CEPT-gesta, 6 m bím að gjöf frá TF3FK, stuðningur við niðurfellingu morskrafna) og 4. nóv. 2003 (VHF/UHF-loftnet, tölva fyrir TS-2000, INRAD-síur fyrir FT-1000, dagbókarmál, morskröfur, póstkosningar IARU).",
+      "authors": [
+        {"name": "Ársæll Óskarsson", "callsign": "TF3AO", "role": "höfundur"},
+        {"name": "Benedikt Guðnason", "callsign": "TF3TNT", "role": "höfundur"}
+      ],
+      "mentioned": [
+        {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GB"},
+        {"name": "Valtýr Einarsson", "callsign": "TF3VG"},
+        {"name": "Sveinbjörn Jónsson", "callsign": "TF3VET"},
+        {"name": "Sveinn B. Sveinsson", "callsign": "TF3SNN"},
+        {"name": "Kristján Magnússon", "callsign": "TF3KM"},
+        {"name": null, "callsign": "TF3FK"}
+      ],
+      "callsigns": ["TF3AO", "TF3TNT", "TF3HP", "TF3GB", "TF3VG", "TF3VET", "TF8VET", "TF3SNN", "TF3KM", "TF3FK"],
+      "tags": ["stjórnarfundur", "fundargerð", "morse", "CEPT", "VHF", "UHF"],
+      "pdf_page_start": 12,
+      "pdf_page_end": 12,
+      "printed_page_start": 12,
+      "confidence": "high",
+      "notes": "Nöfn fyllt út eftir stjórnarlista á bls. 2."
+    },
+    {
+      "title": "Global Overlay Mapping",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Ritstjóri prófar kortaforritið Global Overlay Mapper eftir Tim Makins EI8IC: lagskipt álfukort í vafra með löndum, CQ/ITU-svæðum, Grid Locator, forskeytum og IOTA, ásamt fjarlægð og stefnu. Verð 19 evrur; Svalbarða og nyrstu hluta Rússlands vantar.",
+      "authors": [{"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "höfundur"}],
+      "mentioned": [{"name": "Tim Makins", "callsign": "EI8IC"}],
+      "callsigns": ["TF5BW", "EI8IC"],
+      "tags": ["hugbúnaður", "kort", "umsögn", "IOTA", "locator"],
+      "pdf_page_start": 13,
+      "pdf_page_end": 14,
+      "printed_page_start": 13,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Smá tölfræði frá Austur Timor",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "TF3MM tekur saman sambönd sín frá Austur-Tímor: 42418 QSO sem 4W6MM, 2015 sem 4U1ET og 15771 sem 4W3DX, alls 60204 QSO (58% CW, 35,8% SSB, 5,4% RTTY). Hann hefur QSL-að tæplega 21 þúsund sambönd.",
+      "authors": [{"name": "Þorvaldur Stefánsson", "callsign": "TF3MM", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3MM", "4W6MM", "4U1ET", "4W3DX"],
+      "tags": ["Austur-Tímor", "DX", "QSL", "CW", "RTTY"],
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
+      "printed_page_start": 14,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "title": "Úr ýmsum áttum",
+      "title_inferred": false,
+      "type": "reglur",
+      "summary": "Fréttir af WRC-2003: bandið 7100–7200 kHz verður eingöngu fyrir amatöra um allan heim frá 29. mars 2009 og morskunnátta er ekki lengur alþjóðlegt skilyrði fyrir leyfi á stuttbylgju; hvert ríki ræður.",
+      "authors": [
+        {"name": "Kristján", "callsign": "TF3KB", "role": "höfundur"},
+        {"name": "Brynjólfur Jónsson", "callsign": "TF5BW", "role": "samantekt"}
+      ],
+      "mentioned": [],
+      "callsigns": ["TF3KB", "TF5BW"],
+      "tags": ["WRC-2003", "ITU", "40 m", "morse", "tíðniúthlutun"],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "printed_page_start": 15,
+      "confidence": "medium",
+      "notes": "Dálkurinn er merktur TF5BW en fréttin undirrituð „73 de TF3KB“ (Kristján); ritstjóri biðst afsökunar á að hún birtist ekki í síðasta blaði."
+    },
+    {
+      "title": "50 ára sjakkur eða þar um bil",
+      "title_inferred": false,
+      "type": "saga",
+      "summary": "Myndir frá um 1950 af amatörstöð Haralds Sigurðssonar TF3A með númeruðum skýringum: VFO með 6AG7, útgangsstig 2x807, BC-748 viðtæki, BC-221 tíðnimælir, Pedersen morslykill og 144 MHz sendir og viðtæki.",
+      "authors": [{"name": "Haraldur Sigurðsson", "callsign": "TF3A", "role": "ljósmyndir"}],
+      "mentioned": [],
+      "callsigns": ["TF3A"],
+      "tags": ["saga", "sjakkur", "lampatæki", "ljósmyndir"],
+      "pdf_page_start": 15,
+      "pdf_page_end": 16,
+      "printed_page_start": 15,
+      "confidence": "medium",
+      "notes": "Skýringartexti á bls. 15, myndir á bls. 16."
+    }
+  ]
+}

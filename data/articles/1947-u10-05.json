@@ -1,0 +1,124 @@
+{
+ "issue": "1947-u10-05",
+ "pages": [
+  116,
+  119
+ ],
+ "issue_meta": {
+  "date_text": "10. árg., 5. tbl., 24. mars 1947",
+  "month": 3,
+  "editors": [],
+  "note": ""
+ },
+ "officials": [],
+ "review": [
+  {
+   "page": 116,
+   "kind": "leiðrétt",
+   "text": "Í „Bandarískir amatörar“ er kallmerkið prentað „WIVW/ 9“ og „WIVE“; skráð sem W1VE (I fyrir 1)."
+  }
+ ],
+ "terms": [
+  {
+   "term": "W",
+   "variants": [
+    "W stöð"
+   ],
+   "en": [
+    "W (US prefix)"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Forskeyti bandarískra kallmerkja; haft um bandaríska amatöra og stöðvar þeirra.",
+   "quote": "hafa W (bandarískir amatörar fengið nýtt band",
+   "page": 116,
+   "check": false
+  },
+  {
+   "term": "landshluti",
+   "variants": [],
+   "en": [
+    "call area",
+    "call district"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Kallsvæði innan lands, táknað með tölustaf í kallmerkinu (t.d. W 9).",
+   "quote": "W1VE er með hreyfanlega stöð og er staddur í W 9 landshluta",
+   "page": 116,
+   "check": true
+  },
+  {
+   "term": "leyfisleysi",
+   "variants": [],
+   "en": [
+    "unlicensed operation"
+   ],
+   "kind": "annað",
+   "meaning": "Það að senda án sendileyfis.",
+   "quote": "kæra hvern þann mann, sem hún veit um, sem sendir í leyfisleysi",
+   "page": 116,
+   "check": false
+  }
+ ],
+ "articles": [
+  {
+   "title": "Viðvörun stjórnar Í.R.A.",
+   "title_inferred": true,
+   "type": "reglur",
+   "summary": "Reglugerðin er enn ekki komin til framkvæmda. Stjórnin skorar á félagsmenn að senda ekki án leyfis og segist munu kæra hvern sem hún veit að sendir í leyfisleysi.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "reglugerð",
+    "ólöglegar sendingar",
+    "leyfismál"
+   ],
+   "pdf_page_start": 116,
+   "pdf_page_end": 116,
+   "printed_page_start": 116,
+   "confidence": "high",
+   "notes": "Undir fyrirsögninni „Félag radíóamatöra“; titillinn saminn fyrir skrána."
+  },
+  {
+   "title": "Bandarískir amatörar",
+   "title_inferred": false,
+   "type": "dx",
+   "summary": "Bandarískir amatörar hafa fengið nýtt band, 27,185–27,455 Mr/sek, og biðja um hlustun þar; skýrt að kallmerki eins og W1VE/9 merkir hreyfanlega stöð í 9. kallsvæði.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [
+    "W1VE"
+   ],
+   "tags": [
+    "Bandaríkin",
+    "11 m",
+    "kallmerki",
+    "hreyfanleg stöð"
+   ],
+   "pdf_page_start": 116,
+   "pdf_page_end": 116,
+   "printed_page_start": 116,
+   "confidence": "high",
+   "notes": "Kallmerkið er prentað „WIVE“ (W1VE). Sama klausa var endurprentuð í 8. tbl. 1947."
+  },
+  {
+   "title": "Q-skammstafanir: svör",
+   "title_inferred": false,
+   "type": "námskeið",
+   "summary": "Svörin við Q-skammstöfununum (QRA–QUM) sem birtust sem spurningar í síðasta blaði; skýrt að spurningarmerki á eftir skammstöfun gerir hana að spurningu.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "Q-kóðar",
+    "skammstafanir",
+    "morse"
+   ],
+   "pdf_page_start": 116,
+   "pdf_page_end": 119,
+   "printed_page_start": 116,
+   "confidence": "high",
+   "notes": "Listinn er á bls. 116–117 og 119 (bls. 118 er annað efni); ekki skráður orð fyrir orð."
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "issue": "1946-u9-15",
+ "pages": [
+  346,
+  351
+ ],
+ "issue_meta": {
+  "date_text": "9. árg., 15. tbl., 9. september 1946",
+  "month": 9,
+  "editors": [],
+  "note": "Fyrsta efnið um félagið í Útvarpstíðindum: ritstjórar blaðsins bjóða félaginu tvær síður í hverju blaði."
+ },
+ "officials": [
+  {
+   "name": "Einar Pálsson",
+   "callsign": null,
+   "role": "formaður",
+   "role_text": "formaður",
+   "year": 1946,
+   "year_end": null,
+   "source": "grein",
+   "page": 346
+  }
+ ],
+ "review": [],
+ "terms": [
+  {
+   "term": "radioamatör",
+   "variants": [
+    "radio-amatör",
+    "radíóamatör"
+   ],
+   "en": [
+    "radio amateur"
+   ],
+   "kind": "tökuorð",
+   "meaning": "Áhugamaður um radíófjarskipti sem gerir tilraunir með eigin sendi- og viðtæki; þýtt sem næst „útvarpsáhugamaður“.",
+   "quote": "en radioamatör þýðir sem næst útvarpsáhugamaður",
+   "page": 346,
+   "check": false
+  },
+  {
+   "term": "útvarpsáhugamaður",
+   "variants": [],
+   "en": [
+    "radio amateur"
+   ],
+   "kind": "annað",
+   "meaning": "Íslensk þýðing á orðinu radioamatör, notuð þegar félagið var stofnað 1946.",
+   "quote": "Íslenzkir ÚTVARPSÁHUGAMENN stofna með sér félag",
+   "page": 346,
+   "check": false
+  },
+  {
+   "term": "radioáhugamaður",
+   "variants": [
+    "radio-áhugamaður"
+   ],
+   "en": [
+    "radio amateur",
+    "radio enthusiast"
+   ],
+   "kind": "annað",
+   "meaning": "Maður sem hefur áhuga á radíótækni og fjarskiptum; annað heiti á radíóamatör.",
+   "quote": "Hér á landi hefur það opinbera, því miður, litið starfsemi radioáhugamanna óhýru auga",
+   "page": 347,
+   "check": false
+  },
+  {
+   "term": "stuttbylgja",
+   "variants": [
+    "stuttbylgjur"
+   ],
+   "en": [
+    "short wave"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Radíóbylgjur undir um 200 metrum að lengd (yfir um 1,5 MHz), sem amatörar tóku fyrstir að nota til langdrægra sambanda.",
+   "quote": "Það var vegna tilrauna amatöranna, að kostir stuttbylgnanna urðu svo fljótt þekktir",
+   "page": 347,
+   "check": false
+  },
+  {
+   "term": "bylgjusvið",
+   "variants": [],
+   "en": [
+    "frequency band",
+    "wave band"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Afmarkað svið bylgjulengda (tíðna) sem tiltekinni notkun er úthlutað.",
+   "quote": "Yfirvöldin gátu ekki hugsað sér þá í friði á bylgjusviðum",
+   "page": 346,
+   "check": false
+  },
+  {
+   "term": "radiotækni",
+   "variants": [
+    "radíótækni"
+   ],
+   "en": [
+    "radio engineering",
+    "radio technology"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Tækni og fræði sem snúa að radíósendum, viðtækjum og fjarskiptum.",
+   "quote": "eitt af aðalskilyrðunum fyrir því, að geta orðið dugandi í radiotækni",
+   "page": 347,
+   "check": false
+  },
+  {
+   "term": "radioviðskipti",
+   "variants": [
+    "radíóviðskipti"
+   ],
+   "en": [
+    "radio communication"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Fjarskipti um radíó milli stöðva, t.d. milli amatöra.",
+   "quote": "að auka þekkingu félagsmanna á radiotækni og radioviðskiptum",
+   "page": 350,
+   "check": true
+  },
+  {
+   "term": "radiomaður",
+   "variants": [
+    "radiomenn"
+   ],
+   "en": [
+    "radio man",
+    "radio engineer"
+   ],
+   "kind": "annað",
+   "meaning": "Maður sem starfar við eða fæst við radíótækni.",
+   "quote": "Það mun vera álit flestra radiomanna",
+   "page": 347,
+   "check": false
+  },
+  {
+   "term": "dundur",
+   "variants": [],
+   "en": [],
+   "kind": "slangur",
+   "meaning": "Haft hér í gæsalöppum um fikt og tilraunir áhugamanna við radíótæki.",
+   "quote": "síðan hafa alltaf fengizt við þetta „dundur“ áhugamenn",
+   "page": 347,
+   "check": true
+  },
+  {
+   "term": "Alþjóðasamband radioamatöra",
+   "variants": [
+    "The International Amateur Radio Union",
+    "IARU"
+   ],
+   "en": [
+    "International Amateur Radio Union"
+   ],
+   "kind": "stofnun",
+   "meaning": "Alþjóðasamtök landsfélaga radíóamatöra (IARU), stofnuð 1925.",
+   "quote": "Alþjóðasamband radioamatöra (The International Amateur Radio Union) sem stofnað var til þess að sameina félög radioamatöra",
+   "page": 350,
+   "check": false
+  },
+  {
+   "term": "Íslenzkir Radioamatörar",
+   "variants": [
+    "Íslenzkir radioamatörar",
+    "Félag radio-amatöra"
+   ],
+   "en": [
+    "Icelandic Radio Amateurs",
+    "ÍRA"
+   ],
+   "kind": "stofnun",
+   "meaning": "Félag íslenskra radíóamatöra (ÍRA), stofnað 1946.",
+   "quote": "nú, þegar félagið „Íslenzkir Radioamatörar“ er stofnað, er kominn aðili, sem gætir hagsmuna þeirra",
+   "page": 350,
+   "check": false
+  }
+ ],
+ "articles": [
+  {
+   "title": "Íslenzkir útvarpsáhugamenn stofna með sér félag",
+   "title_inferred": false,
+   "type": "félagsstarf",
+   "summary": "Grein Einars Pálssonar símaverkfræðings, formanns nýstofnaðs Félags radíóamatöra, rituð að beiðni ritstjóra Útvarpstíðinda. Rakin saga radíóamatöra frá Marconi, tilraunir Friðbjörns Aðalsteinssonar og Þorsteins Gíslasonar á Seyðisfirði 1913 og stefnuskrá félagsins; stofnfélagar voru 140 og 30 bættust við á hálfum mánuði.",
+   "authors": [
+    {
+     "name": "Einar Pálsson",
+     "callsign": null,
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [
+    {
+     "name": "Friðbjörn Aðalsteinsson",
+     "callsign": null
+    },
+    {
+     "name": "Þorsteinn Gíslason",
+     "callsign": null
+    },
+    {
+     "name": "Marconi",
+     "callsign": null
+    }
+   ],
+   "callsigns": [],
+   "tags": [
+    "stofnun ÍRA",
+    "saga",
+    "Seyðisfjörður",
+    "IARU",
+    "leyfismál"
+   ],
+   "pdf_page_start": 346,
+   "pdf_page_end": 351,
+   "printed_page_start": 346,
+   "confidence": "high",
+   "notes": "Greinin er á bls. 346–347 og 350–351 (bls. 348–349 eru annað efni). Inngangur ritstjóra Útvarpstíðinda fylgir. Mynd af Einari á bls. 347."
+  }
+ ]
+}

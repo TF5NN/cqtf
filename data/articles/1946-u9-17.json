@@ -1,0 +1,430 @@
+{
+ "issue": "1946-u9-17",
+ "pages": [
+  388,
+  396
+ ],
+ "issue_meta": {
+  "date_text": "9. árg., 17. tbl., 7. október 1946",
+  "month": 10,
+  "editors": [],
+  "note": ""
+ },
+ "officials": [],
+ "review": [
+  {
+   "page": 395,
+   "kind": "óvíst",
+   "text": "„Alþjóðamál radioamatöra“ er undirritað „E. P.“ og skráð á Einar Pálsson, formann félagsins; nafnið kemur ekki fram í blaðinu sjálfu."
+  }
+ ],
+ "terms": [
+  {
+   "term": "Félag radioamatöra",
+   "variants": [
+    "Félag radíóamatöra"
+   ],
+   "en": [
+    "Radio Amateurs' Society"
+   ],
+   "kind": "stofnun",
+   "meaning": "Heiti á félagi íslenskra radíóamatöra (ÍRA) og þætti þess í Útvarpstíðindum 1946–1947.",
+   "quote": "Í þessu blaði hefst nýr þáttur, greinaflokkur Félags radioamatöra.",
+   "page": 388,
+   "check": false
+  },
+  {
+   "term": "fara í loftið",
+   "variants": [
+    "í loftið"
+   ],
+   "en": [
+    "go on the air"
+   ],
+   "kind": "slangur",
+   "meaning": "Byrja að senda út á sendistöð.",
+   "quote": "Þar til að leyfi er fengið, má enginn „fara í loftið“.",
+   "page": 394,
+   "check": false
+  },
+  {
+   "term": "CQ'ari",
+   "variants": [],
+   "en": [],
+   "kind": "slangur",
+   "meaning": "Sá sem kallar CQ (almennt kall), hér um mann sem sendir án leyfis.",
+   "quote": "það þarf ekki nema einn ólöglegan „CQ'ara“ í loftið",
+   "page": 394,
+   "check": true
+  },
+  {
+   "term": "OM",
+   "variants": [
+    "old man",
+    "OM's"
+   ],
+   "en": [
+    "old man"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "„Old man“: ávarp radíóamatöra hver til annars; þýtt sem „gamli skeggur“.",
+   "quote": "OM eða „old man“ er skammstöfun, sem þýðir „radioamatör“ eða „gamli skeggur“.",
+   "page": 396,
+   "check": false
+  },
+  {
+   "term": "gamli skeggur",
+   "variants": [],
+   "en": [
+    "old man"
+   ],
+   "kind": "slangur",
+   "meaning": "Íslensk þýðing á OM, ávarpi radíóamatöra.",
+   "quote": "Gott kvöld, „gamli skeggur“, merki þín eru sæmilega læsileg",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "73",
+   "variants": [
+    "vy 73"
+   ],
+   "en": [
+    "best regards"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Kveðja radíóamatöra („beztu kveðjur“); „vy 73“ = mjög góðar kveðjur.",
+   "quote": "vy 73 es 88.",
+   "page": 396,
+   "check": false
+  },
+  {
+   "term": "88",
+   "variants": [
+    "vy es 88"
+   ],
+   "en": [
+    "love and kisses"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Kveðja radíóamatöra: ást og kossar.",
+   "quote": "„vy es 88“, sem þýðir „beztu kveðjur, ást og kossar“",
+   "page": 396,
+   "check": false
+  },
+  {
+   "term": "RST",
+   "variants": [],
+   "en": [
+    "readability, strength, tone"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Einkunnakerfi fyrir merki: læsileiki (1–5), styrkur (1–9) og tónn (1–9).",
+   "quote": "GE OM — UR SIGS ERE RST 459 — SUM QRM",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "QRM",
+   "variants": [],
+   "en": [
+    "man-made interference"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Q-kóði: truflanir frá öðrum stöðvum.",
+   "quote": "GE OM — UR SIGS ERE RST 459 — SUM QRM",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "QRK",
+   "variants": [],
+   "en": [
+    "readability"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Q-kóði: læsileiki merkja; „PSE QRK“ = segðu mér hvernig þú heyrir í mér.",
+   "quote": "ANT ½ WL VF — PSE QRK — K.",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "alþjóðamál radioamatöra",
+   "variants": [
+    "amatörmálið"
+   ],
+   "en": [
+    "amateur radio jargon"
+   ],
+   "kind": "slangur",
+   "meaning": "Skammstafanir og stutt orðfæri sem radíóamatörar nota sín á milli óháð tungumáli.",
+   "quote": "Alþjóðamál radioamatöra",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "sveifluvaki",
+   "variants": [
+    "sveifluvaka"
+   ],
+   "en": [
+    "oscillator"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Rásin í sendi sem býr til hátíðnisveifluna.",
+   "quote": "Sendirinn minn er krystalstýrður sveifluvaki með magnara, orka 10 watt.",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "krystalstýrður",
+   "variants": [],
+   "en": [
+    "crystal-controlled"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Um sendi sem fær stöðuga tíðni frá kvartskristalli.",
+   "quote": "Sendirinn minn er krystalstýrður sveifluvaki með magnara",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "spennufæddur",
+   "variants": [
+    "spennufætt"
+   ],
+   "en": [
+    "voltage-fed"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Um loftnet sem er fætt í spennuhámarki (t.d. í enda hálfbylgjuloftnets).",
+   "quote": "Loftnetið er hálf bylgjulengd, spennufætt.",
+   "page": 395,
+   "check": true
+  },
+  {
+   "term": "morsmerki",
+   "variants": [
+    "morsemerki"
+   ],
+   "en": [
+    "Morse code signal"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Merki morsestafrófsins, send með stuttum og löngum tónum.",
+   "quote": "Skammstafanir eru nauðsynlegar þegar viðskiptin fara fram með morsmerkjum",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "band",
+   "variants": [
+    "böndin"
+   ],
+   "en": [
+    "band"
+   ],
+   "kind": "tökuorð",
+   "meaning": "Tíðnisvið sem amatörum er úthlutað, t.d. 20 m bandið.",
+   "quote": "hefur „OZ“ amatörum nú verið leyft að nota 20 m. og 40 m. „böndin“",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "talstöð",
+   "variants": [],
+   "en": [
+    "phone station",
+    "radiotelephone station"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Sendistöð fyrir tal (ekki morse).",
+   "quote": "Talstöðvar eru leyfðar á þessum tíðnum",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "plata",
+   "variants": [
+    "plötu"
+   ],
+   "en": [
+    "plate",
+    "anode"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Forskaut í rafeindalampa; „orka inn á plötu“ = aflið sem lokastigið fær.",
+   "quote": "Hámarks orka má nú vera 50 watt inn á plötu",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "hreyfanleg stöð",
+   "variants": [],
+   "en": [
+    "mobile station"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Sendistöð í farartæki eða á ferð.",
+   "quote": "eru hreyfanlegar (mobile) stöðvar leyfðar í 5 metra „bandinu“",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "refaveiðar",
+   "variants": [
+    "Rævejagt"
+   ],
+   "en": [
+    "fox hunting",
+    "radio direction finding"
+   ],
+   "kind": "slangur",
+   "meaning": "Leikur þar sem leitað er að földum sendi með miðunartækjum.",
+   "quote": "t. d. refaveiðar (Rævejagt), en þar er mjög vinsæll leikur hér",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "E. D. R.",
+   "variants": [
+    "Experimenterende Danske Radioamatörer"
+   ],
+   "en": [
+    "EDR"
+   ],
+   "kind": "stofnun",
+   "meaning": "Experimenterende Danske Radioamatører, landsfélag danskra radíóamatöra.",
+   "quote": "E. D. R. (Experimenterende Danske Radioamatörer) leyfir sér hér með að senda félaginu",
+   "page": 395,
+   "check": false
+  },
+  {
+   "term": "DX",
+   "variants": [],
+   "en": [
+    "DX",
+    "long distance"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Fjarlæg sambönd og fréttir af fjarlægum stöðvum; hér fyrirsögn fréttadálks.",
+   "quote": "DX.",
+   "page": 395,
+   "check": false
+  }
+ ],
+ "articles": [
+  {
+   "title": "Nýr þáttur: greinaflokkur Félags radioamatöra",
+   "title_inferred": true,
+   "type": "tilkynning",
+   "summary": "Ritstjóri Útvarpstíðinda kynnir nýjan þátt Félags radíóamatöra í blaðinu; félagið fái sem svarar einni síðu í hverju hefti fyrst um sinn.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "Útvarpstíðindi",
+    "ÍRA"
+   ],
+   "pdf_page_start": 388,
+   "pdf_page_end": 388,
+   "printed_page_start": 388,
+   "confidence": "high",
+   "notes": "Undirritað „V. S. V.“ (ritstjóri Útvarpstíðinda); höfundur ekki skráður."
+  },
+  {
+   "title": "Frá íslenzkum radioamatörum",
+   "title_inferred": false,
+   "type": "félagsstarf",
+   "summary": "Fyrsti félagspistill radíóamatöra í Útvarpstíðindum: stjórnin sér um efnið þar til ritstjóri verður kosinn á aðalfundi. Póst- og símamálastjórnin hefur tekið leyfismálinu vel og aflar reglna erlendis frá; enginn má fara í loftið fyrr en leyfi fæst.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "leyfismál",
+    "Póst- og símamálastjórn",
+    "ÍRA",
+    "ólöglegar sendingar"
+   ],
+   "pdf_page_start": 394,
+   "pdf_page_end": 395,
+   "printed_page_start": 394,
+   "confidence": "high",
+   "notes": "Skopmynd á bls. 394: „Þegar amatörinn stalst í loftið“."
+  },
+  {
+   "title": "Alþjóðamál radioamatöra",
+   "title_inferred": false,
+   "type": "námskeið",
+   "summary": "Skýrt hvernig amatörar nota skammstafanir í morsviðskiptum, með dæmi um heila setningu á mæltu máli og sömu skilaboð á skammstöfunum (GE OM, RST 459, QRM, PSE QRK). Boðað að helstu reglur og skammstafanir verði birtar síðar.",
+   "authors": [
+    {
+     "name": "Einar Pálsson",
+     "callsign": null,
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "skammstafanir",
+    "Q-kóðar",
+    "CW",
+    "morse"
+   ],
+   "pdf_page_start": 395,
+   "pdf_page_end": 395,
+   "printed_page_start": 395,
+   "confidence": "high",
+   "notes": "Undirritað „E. P.“; Einar Pálsson var formaður félagsins (sbr. 15. tbl. 1946)."
+  },
+  {
+   "title": "DX: Fréttir frá „O.Z.“",
+   "title_inferred": false,
+   "type": "reglur",
+   "summary": "Fyrstu fréttirnar sem danska félagið E.D.R. sendir íslenska félaginu: danskir amatörar fá 20 m og 40 m böndin að hluta, 80 m eru enn bönnuð, hámarksorka hækkuð í 50 W á plötu og hreyfanlegar stöðvar leyfðar á 5 m (t.d. til refaveiða).",
+   "authors": [
+    {
+     "name": null,
+     "callsign": "OZ5MK",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [],
+   "callsigns": [
+    "OZ5MK"
+   ],
+   "tags": [
+    "Danmörk",
+    "EDR",
+    "tíðnisvið",
+    "refaveiðar",
+    "DX"
+   ],
+   "pdf_page_start": 395,
+   "pdf_page_end": 395,
+   "printed_page_start": 395,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "Bréf",
+   "title_inferred": false,
+   "type": "félagsstarf",
+   "summary": "Formaður þakkar bréf utan af landi frá mönnum sem vilja ganga í félagið og segir inntökuskilyrðið fyrst og fremst áhuga á radíótækni. Skýrðar skammstafanirnar OM og „vy es 88“.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "inntaka",
+    "skammstafanir",
+    "OM"
+   ],
+   "pdf_page_start": 396,
+   "pdf_page_end": 396,
+   "printed_page_start": 396,
+   "confidence": "high",
+   "notes": "Undirritað „Form.“ (formaður félagsins, þá Einar Pálsson); höfundur ekki skráður."
+  }
+ ]
+}

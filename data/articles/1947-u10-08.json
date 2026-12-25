@@ -1,0 +1,175 @@
+{
+ "issue": "1947-u10-08",
+ "pages": [
+  176,
+  177
+ ],
+ "issue_meta": {
+  "date_text": "10. árg., 8. tbl., 5. maí 1947",
+  "month": 5,
+  "editors": [],
+  "note": ""
+ },
+ "officials": [],
+ "review": [
+  {
+   "page": 176,
+   "kind": "annað",
+   "text": "Hverjir kenndu á námskeiðinu vorið 1947 (sbr. 9. tbl. 1947, þar sem einn kennarinn var fjarverandi)? Aðeins Ingólfur Matthíasson er nefndur."
+  }
+ ],
+ "terms": [
+  {
+   "term": "hlustunaramatör",
+   "variants": [],
+   "en": [
+    "short-wave listener",
+    "SWL"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Áhugamaður sem hlustar á amatörsendingar án þess að senda.",
+   "quote": "æskilegt væri að hlustunaramatörum fjölgaði",
+   "page": 176,
+   "check": false
+  },
+  {
+   "term": "sendilampi",
+   "variants": [
+    "sendilampar"
+   ],
+   "en": [
+    "transmitting valve"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Rafeindalampi gerður fyrir sendi.",
+   "quote": "eru það helzt sendilampar, spennar og krystallar, sem panta þarf",
+   "page": 177,
+   "check": false
+  },
+  {
+   "term": "spennir",
+   "variants": [
+    "spennar"
+   ],
+   "en": [
+    "transformer"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Rafbúnaður sem breytir spennu riðstraums.",
+   "quote": "eru það helzt sendilampar, spennar og krystallar, sem panta þarf",
+   "page": 177,
+   "check": false
+  },
+  {
+   "term": "krystall",
+   "variants": [
+    "krystallar"
+   ],
+   "en": [
+    "crystal"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Kvartskristall sem stýrir tíðni sendis.",
+   "quote": "eru það helzt sendilampar, spennar og krystallar, sem panta þarf",
+   "page": 177,
+   "check": false
+  },
+  {
+   "term": "stuttbylgjutæki",
+   "variants": [],
+   "en": [
+    "short-wave set"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Viðtæki (eða sendir) fyrir stuttbylgjur.",
+   "quote": "lýsingar á einföldum og ódýrum stuttbylgjutækjum birtust hér í blaðinu",
+   "page": 176,
+   "check": false
+  },
+  {
+   "term": "M rið/sek.",
+   "variants": [
+    "M rið/sek"
+   ],
+   "en": [
+    "Mc/s",
+    "MHz"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Megarið á sekúndu = MHz.",
+   "quote": "má oft heyra til hans að kvöldinu á 14 M rið/sek. bandinu",
+   "page": 177,
+   "check": false
+  },
+  {
+   "term": "leyfisflokkur",
+   "variants": [
+    "flokkur"
+   ],
+   "en": [
+    "licence class"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Flokkur amatörleyfis með tilteknum réttindum (afli, tíðnum).",
+   "quote": "Leyfi þeirra skiptast í þrjá flokka með mismunandi réttindum",
+   "page": 177,
+   "check": false
+  }
+ ],
+ "articles": [
+  {
+   "title": "Innlendar fréttir: frá starfsemi Í.R.A.",
+   "title_inferred": false,
+   "type": "félagsstarf",
+   "summary": "Frá fundi Í.R.A. 13. apríl 1947: félagsmenn rúmlega 200, leitað að húsnæði, námskeið fyrir próf (Ingólfur Matthíasson), ráðlagðar bækur og QST, félagið útvegar efni (pósthólf 1080). Aðeins einn íslenskur amatör er tekinn til starfa: TF3EA (Einar Pálsson) á 14 Mc.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": "Ingólfur Matthíasson",
+     "callsign": null
+    },
+    {
+     "name": "Einar Pálsson",
+     "callsign": "TF3EA"
+    }
+   ],
+   "callsigns": [
+    "TF3EA"
+   ],
+   "tags": [
+    "félagsfundur",
+    "námskeið",
+    "félagsaðstaða",
+    "bækur",
+    "TF3EA"
+   ],
+   "pdf_page_start": 176,
+   "pdf_page_end": 177,
+   "printed_page_start": 176,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "Erlendar fréttir",
+   "title_inferred": false,
+   "type": "dx",
+   "summary": "Tékkneskir amatörar starfa aftur með forskeytin OK1–OK3 og þrjá leyfisflokka (100, 50 og 15 W); endurtekin klausan um nýtt band bandarískra amatöra og merkinguna W1VE/9.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [
+    "W1VE"
+   ],
+   "tags": [
+    "Tékkóslóvakía",
+    "Bandaríkin",
+    "leyfisflokkar",
+    "kallmerki"
+   ],
+   "pdf_page_start": 177,
+   "pdf_page_end": 177,
+   "printed_page_start": 177,
+   "confidence": "high",
+   "notes": "Klausan um bandaríska amatöra er nær orðrétt sú sama og í 5. tbl. 1947; kallmerkið prentað „WIVE“."
+  }
+ ]
+}

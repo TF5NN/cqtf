@@ -1,0 +1,178 @@
+{
+  "issue": "1971-d8-02",
+  "pages": [1, 8],
+  "issue_meta": {
+    "date_text": "8. árg., 2. tbl. 1971, desember",
+    "month": 12,
+    "editors": [{"name": "Sigurbjörn Þ. Bjarnason", "callsign": "TF3SB"}],
+    "note": "Bls. 7 er eingöngu teikningar (rásir og prentplötur) við greinina um refaviðtæki og QRP 2 m sendi á bls. 8."
+  },
+  "officials": [
+    {"name": "Sigurbjörn Þ. Bjarnason", "callsign": "TF3SB", "role": "ritstjóri", "role_text": "ritstjóri og ábyrgðarmaður", "year": 1971, "year_end": null, "source": "haus", "page": 1},
+    {"name": null, "callsign": "TF3AW", "role": "formaður", "role_text": "formaður", "year": 1971, "year_end": null, "source": "grein", "page": 1},
+    {"name": "Einar Pálsson", "callsign": "TF3EA", "role": "formaður", "role_text": "fyrsti formaður félagsins", "year": 1946, "year_end": null, "source": "grein", "page": 8}
+  ],
+  "review": [
+    {
+      "page": 1,
+      "kind": "óvíst",
+      "text": "Gamalt kallmerki prentað „TFSSV“; líklega TF5SV."
+    },
+    {
+      "page": null,
+      "kind": "óvíst",
+      "text": "Einar Pálsson, TF3EA, er skráður fyrsti formaður félagsins árið 1946. Ártalið er ekki prentað heldur reiknað út frá „félagið er 25 ára á þessu ári“. Hvenær var ÍRA stofnað og hver var fyrsti formaðurinn?"
+    }
+  ],
+  "articles": [
+    {
+      "title": "Frá formanni",
+      "title_inferred": false,
+      "type": "leiðari",
+      "summary": "Formaður minnir á 25 ára afmæli félagsins í ágúst 1971 og telur upp nýja og endurkomna leyfishafa. Í fyrsta sinn samkvæmt reglugerðinni frá 1970 hefur útlendingur, G. Rudolf DJ5QJ frá Berlín, fengið leyfi hér. Bandaríkin hafa hafnað samningi um gagnkvæm leyfi og ARRL tekur í sama streng; málið er í athugun hjá stjórn.",
+      "authors": [{"name": null, "callsign": "TF3AW", "role": "höfundur"}],
+      "mentioned": [
+        {"name": null, "callsign": "TF3EB"},
+        {"name": null, "callsign": "TF3HP"},
+        {"name": null, "callsign": "TF3PT"},
+        {"name": null, "callsign": "TF3RF"},
+        {"name": "Sigurbjörn Þ. Bjarnason", "callsign": "TF3SB"},
+        {"name": null, "callsign": "TF3SU"},
+        {"name": "G. Rudolf", "callsign": "DJ5QJ"}
+      ],
+      "callsigns": ["TF3AW", "TF3EB", "TF3HP", "TF3PT", "TF3RF", "TF3SB", "TF3SU", "TF5SV", "DJ5QJ"],
+      "tags": ["gagnkvæm leyfi", "leyfi", "reglugerð", "ARRL", "afmæli", "nýir leyfishafar"],
+      "pdf_page_start": 1,
+      "pdf_page_end": 2,
+      "printed_page_start": null,
+      "confidence": "medium",
+      "notes": "Undirritað \"73 de 3AW\"; nafn formanns kemur ekki fram í þessu blaði. Fyrra kallmerki TF3SU prentað \"TFSSV\", líklega TF5SV."
+    },
+    {
+      "title": "Morse og radíófræði námskeið",
+      "title_inferred": false,
+      "type": "námskeið",
+      "summary": "Stjórn ÍRA kannar þörf á námskeiðum í morse og radíófræði veturinn 1971–72, en þau féllu niður síðasta vetur vegna lítillar þátttöku. Óvíst er hvort TF3HS og TF3YL geti kennt morse og óskar stjórnin eftir sjálfboðaliðum, m.a. til kennslu í radíófræði með nýliðaleyfi að markmiði.",
+      "authors": [{"name": null, "callsign": "TF3HP", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Haddi", "callsign": "TF3HS"},
+        {"name": "Sigrún", "callsign": "TF3YL"}
+      ],
+      "callsigns": ["TF3HP", "TF3HS", "TF3YL"],
+      "tags": ["námskeið", "morse", "radíófræði", "nýliðaleyfi"],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
+      "printed_page_start": 2,
+      "confidence": "high",
+      "notes": "Undirritað \"73 de 3HP\"."
+    },
+    {
+      "title": "Íslenzkir útvarpsáhugamenn stofna með sér félag",
+      "title_inferred": false,
+      "type": "saga",
+      "summary": "Endurbirt grein Einars Pálssonar TF3EA, fyrsta formanns ÍRA, úr Útvarpstíðindum frá stofnun félagsins. Rakin er saga radíóamatöra frá tilraunum Marconis, getið tilrauna Friðbjörns Aðalsteinssonar og Þorsteins Gíslasonar á Seyðisfirði 1913 og kynnt stefnuskrá nýja félagsins, sem hafði þá 140 stofnfélaga.",
+      "authors": [{"name": "Einar Pálsson", "callsign": "TF3EA", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Marconi", "callsign": null},
+        {"name": "Friðbjörn Aðalsteinsson", "callsign": null},
+        {"name": "Þorsteinn Gíslason", "callsign": null}
+      ],
+      "callsigns": ["TF3EA"],
+      "tags": ["saga ÍRA", "stofnun", "Útvarpstíðindi", "Seyðisfjörður", "IARU"],
+      "pdf_page_start": 3,
+      "pdf_page_end": 5,
+      "printed_page_start": 3,
+      "confidence": "high",
+      "notes": "Endurprentun; upprunalegt ártal greinarinnar í Útvarpstíðindum kemur ekki fram."
+    },
+    {
+      "title": "Amatörheimsókn",
+      "title_inferred": false,
+      "type": "frásögn",
+      "summary": "Darlieen A. Souligny WA6FSC frá Kaliforníu kom til Íslands í lok hnattferðar sinnar og gisti í Keflavík hjá Harry Kendall WA5ZGR og Unni konu hans. TF3HS og TF3YL héldu henni veislu 30. nóvember 1971 með íslenskum amatörum og fóru með hana austur fyrir fjall; hún fór heim 3. desember.",
+      "authors": [{"name": "Sigurbjörn Þ. Bjarnason", "callsign": "TF3SB", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Darlieen A. Souligny", "callsign": "WA6FSC"},
+        {"name": "Hussein Jórdaníukonungur", "callsign": "JY1"},
+        {"name": "Harry Kendall", "callsign": "WA5ZGR"},
+        {"name": "Unnur", "callsign": null},
+        {"name": "Haddi", "callsign": "TF3HS"},
+        {"name": "Sigrún", "callsign": "TF3YL"}
+      ],
+      "callsigns": ["TF3SB", "WA6FSC", "JY1", "WA5ZGR", "TF3HS", "TF3YL"],
+      "tags": ["heimsókn", "erlendir gestir", "hnattferð", "Keflavík"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 5,
+      "confidence": "high",
+      "notes": "Undirritað \"3SB\". Nafn konu Harrys í texta \"Unni\" (þgf.), nefnifall líklega Unnur."
+    },
+    {
+      "title": "Ástralía",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Townsville Radio Club á Airlie Beach í Queensland hlustar eftir TF-stöðvum frá 1. desember á 21,328 MHz kl. 10:00–10:15 og 21:00–21:15 GMT.",
+      "authors": [],
+      "mentioned": [{"name": null, "callsign": "TF3EB"}],
+      "callsigns": ["TF3EB", "VK4LZ"],
+      "tags": ["Ástralía", "15 m", "skeds", "DX"],
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "printed_page_start": 5,
+      "confidence": "medium",
+      "notes": "Stutt tilkynning sem endar á \"VK4LZ / TF3EB\"; óljóst hvort það er sendandi/höfundur eða tengiliðir."
+    },
+    {
+      "title": "QSL félag: QSL bureau fyrir TF",
+      "title_inferred": false,
+      "type": "dx",
+      "summary": "Nokkrir félagar í ÍRA hafa stofnað sérstakt QSL-félag utan ÍRA til að annast QSL-þjónustu, svo aðeins notendur greiði fyrir hana. Öllum leyfishöfum og hlusturum er heimil innganga, árgjald er 500 kr., kort send sjóleiðis a.m.k. tvisvar á ári og hver félagi fær hólf í QSL-skápnum. Tíu hafa þegar gengið í félagið.",
+      "authors": [{"name": "Sigrún", "callsign": "TF3YL", "role": "höfundur"}],
+      "mentioned": [],
+      "callsigns": ["TF3YL"],
+      "tags": ["QSL", "QSL-þjónusta", "QSL-stofa", "árgjald"],
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "printed_page_start": 6,
+      "confidence": "high",
+      "notes": "Undirritað \"TF3YL QSL manager\"; nafnið Sigrún úr greininni Amatörheimsókn í sama blaði."
+    },
+    {
+      "title": "Frá ritstjóra: heimsókn til Einars Pálssonar TF3EA",
+      "title_inferred": true,
+      "type": "viðtal",
+      "summary": "Ritstjóri og Guðjón Einarsson heimsóttu Einar Pálsson TF3EA, fyrsta formann ÍRA, til að fræðast um upphaf félagsins. Einar er frumkvöðull í VHF á Íslandi, hefur vikuleg meteor scatter-sambönd á 2 m og 70 cm við G3CCH nálægt Grimsby og lengsta innanlandssamband á 70 cm frá Dyrhólaey til Reykjavíkur við TF3SF.",
+      "authors": [{"name": "Sigurbjörn Þ. Bjarnason", "callsign": "TF3SB", "role": "höfundur"}],
+      "mentioned": [
+        {"name": "Guðjón Einarsson", "callsign": null},
+        {"name": "Einar Pálsson", "callsign": "TF3EA"},
+        {"name": null, "callsign": "G3CCH"},
+        {"name": null, "callsign": "TF3SF"},
+        {"name": "Skafti", "callsign": "VE4SK"},
+        {"name": "Skipp", "callsign": "WA0WOB"}
+      ],
+      "callsigns": ["TF3SB", "TF3EA", "G3CCH", "TF3SF", "VE4SK", "WA0WOB"],
+      "tags": ["VHF", "meteor scatter", "2 m", "70 cm", "saga ÍRA", "Vestur-Íslendingar"],
+      "pdf_page_start": 8,
+      "pdf_page_end": 8,
+      "printed_page_start": 8,
+      "confidence": "high",
+      "notes": "Prentaður titill er aðeins \"Frá ritstjóra\"; undirritað \"3SB\". Leiðrétt úr „WA0OB“ skv. AI-rannsókn 25.12.2026 (V-751)."
+    },
+    {
+      "title": "Refaviðtæki og QRP 2 m sendir",
+      "title_inferred": false,
+      "type": "tækni",
+      "summary": "Lýsing á refaviðtæki eftir SM5BZR (úr QTC) með ferrítloftneti og 50 cm stefnuvír, og QRP-sendi fyrir 2 m (úr OZ) með tengingum fyrir CW, AM og FM ásamt bylgjumæli til stillingar. Teikningar og prentplötur eru á bls. 7.",
+      "authors": [{"name": "Sigurbjörn Þ. Bjarnason", "callsign": "TF3SB", "role": "höfundur"}],
+      "mentioned": [{"name": null, "callsign": "SM5BZR"}],
+      "callsigns": ["TF3SB", "SM5BZR"],
+      "tags": ["smíði", "refaveiðar", "viðtæki", "sendir", "2 m", "QRP"],
+      "pdf_page_start": 8,
+      "pdf_page_end": 8,
+      "printed_page_start": 8,
+      "confidence": "high",
+      "notes": "Teikningarnar (myndir 1–9) eru á bls. 7 (fyrri síðu) og fylgja þessari grein. Undirritað \"3SB\"."
+    }
+  ]
+}

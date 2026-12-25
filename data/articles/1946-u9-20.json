@@ -1,0 +1,70 @@
+{
+ "issue": "1946-u9-20",
+ "pages": [
+  472,
+  473
+ ],
+ "issue_meta": {
+  "date_text": "9. árg., 20. tbl., 18. nóvember 1946",
+  "month": 11,
+  "editors": [],
+  "note": ""
+ },
+ "officials": [],
+ "review": [],
+ "terms": [
+  {
+   "term": "stálband",
+   "variants": [],
+   "en": [
+    "steel tape",
+    "wire recording"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Upptökuband úr stáli sem útvarpið notaði til að taka upp og senda efni.",
+   "quote": "Ég vildi gjarnan að stálbandið reyndist vel",
+   "page": 472,
+   "check": true
+  },
+  {
+   "term": "lofttruflanir",
+   "variants": [],
+   "en": [
+    "static",
+    "atmospherics"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Truflanir í viðtöku af völdum rafmagns í lofthjúpnum.",
+   "quote": "höfum við kennt bandinu en ekki lofttruflunum um",
+   "page": 472,
+   "check": false
+  }
+ ],
+ "articles": [
+  {
+   "title": "Radioamatörar og fleira",
+   "title_inferred": false,
+   "type": "annað",
+   "summary": "Lesendabréf í „Röddum hlustenda“: H. A. segist hlakka til að heyra meira frá radíóamatörum og segir vanta íslenskar bækur um áhugamál þeirra; ræðir líka útvarpsefni og stálbandið.",
+   "authors": [
+    {
+     "name": "H. A.",
+     "callsign": null,
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "lesendabréf",
+    "Útvarpstíðindi",
+    "bækur"
+   ],
+   "pdf_page_start": 472,
+   "pdf_page_end": 472,
+   "printed_page_start": 472,
+   "confidence": "high",
+   "notes": "Hluti af dálkinum „Raddir hlustenda“; mest af bréfinu fjallar um útvarpsdagskrána."
+  }
+ ]
+}

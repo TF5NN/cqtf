@@ -1,0 +1,619 @@
+{
+ "issue": "1980-c2-01",
+ "pages": [
+  1,
+  4
+ ],
+ "issue_meta": {
+  "date_text": "2. árg. 1. tbl. 1980, janúar",
+  "month": 1,
+  "editors": [
+   {
+    "name": "Kristinn Andersen",
+    "callsign": "TF3KX"
+   }
+  ],
+  "note": "Bls. 4 eru auglýsingar og haus (aðeins sem mynd). Bls. 3 er ranglega merkt „-2-“."
+ },
+ "officials": [
+  {
+   "name": "Kristinn Andersen",
+   "callsign": "TF3KX",
+   "role": "ritstjóri",
+   "role_text": "ritstjóri og ábyrgðarmaður",
+   "year": 1980,
+   "year_end": null,
+   "source": "haus",
+   "page": 4
+  },
+  {
+   "name": "Gísli Ófeigsson",
+   "callsign": null,
+   "role": "gjaldkeri",
+   "role_text": "gjaldkeri",
+   "year": 1980,
+   "year_end": null,
+   "source": "grein",
+   "page": 3
+  }
+ ],
+ "review": [
+  {
+   "page": 1,
+   "kind": "óvíst",
+   "text": "DXCC-listar 1980 (1.–4. tbl.): TF3AMN, TF3AHN og TF3AKN leiðrétt í TF3ANN, TF3HM í TF3HN og TP3KX í TF3KX, með samanburði við eldri lista. Athugið: N eða T aftast í íslensku kallmerki táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo kallmerkið gæti hafa verið rétt prentað og leiðréttingin röng."
+  }
+ ],
+ "articles": [
+  {
+   "title": "Gleðilegt ár",
+   "title_inferred": false,
+   "type": "leiðari",
+   "summary": "Stutt nýárskveðja ritstjóra sem afsakar rýrt fréttabréf vegna áramóta og prófanna og óskar eftir meira efni frá lesendum.",
+   "authors": [
+    {
+     "name": "Kristinn Andersen",
+     "callsign": "TF3KX",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [],
+   "callsigns": [
+    "TF3KX"
+   ],
+   "tags": [
+    "nýár",
+    "fréttabréfið"
+   ],
+   "pdf_page_start": 1,
+   "pdf_page_end": 1,
+   "printed_page_start": 1,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "DXCC-staðan",
+   "title_inferred": false,
+   "type": "dx",
+   "summary": "Staðfest DXCC-lönd félagsmanna: TF3CW 204, TF3YH 201, TF3SG 160, TF3DC/TF5DC 152, TF3JB 147, TF3US 118, TF3-035 116, TF3AC 105, TF3HN 62, TF3UA 56 og fleiri, niður í TF3ANN og klúbbstöðina TF5AKU með 1.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": null,
+     "callsign": "TF3CW"
+    },
+    {
+     "name": null,
+     "callsign": "TF3YH"
+    },
+    {
+     "name": "Sveinn",
+     "callsign": "TF3SG"
+    },
+    {
+     "name": null,
+     "callsign": "TF3JB"
+    },
+    {
+     "name": null,
+     "callsign": "TF3US"
+    },
+    {
+     "name": null,
+     "callsign": "TF3DC"
+    },
+    {
+     "name": null,
+     "callsign": "TF3AC"
+    },
+    {
+     "name": null,
+     "callsign": "TF3HN"
+    },
+    {
+     "name": null,
+     "callsign": "TF3UA"
+    },
+    {
+     "name": null,
+     "callsign": "TF3BS"
+    },
+    {
+     "name": null,
+     "callsign": "TF3GCN"
+    },
+    {
+     "name": null,
+     "callsign": "TF3KX"
+    },
+    {
+     "name": null,
+     "callsign": "TF3SO"
+    },
+    {
+     "name": null,
+     "callsign": "TF3KCN"
+    },
+    {
+     "name": null,
+     "callsign": "TF3ANN"
+    }
+   ],
+   "callsigns": [
+    "TF3CW",
+    "TF3YH",
+    "TF3SG",
+    "TF3JB",
+    "TF3-035",
+    "TF3US",
+    "TF3DC",
+    "TF5DC",
+    "TF3AC",
+    "TF3HN",
+    "TF3UA",
+    "TF3BS",
+    "TF3GCN",
+    "TF3KX",
+    "TF3SO",
+    "TF3KCN",
+    "TF3-033",
+    "TF3ANN",
+    "TF5AKU"
+   ],
+   "tags": [
+    "DXCC",
+    "QSL",
+    "listi"
+   ],
+   "pdf_page_start": 1,
+   "pdf_page_end": 1,
+   "printed_page_start": 1,
+   "confidence": "medium",
+   "notes": "Kallmerkið „TF3IJ“ (41 land) óvíst (l/I) og sleppt; í 10. tbl. 1979 prentað TF3LJ. „TF3S0“ leiðrétt í TF3SO. Hlustaranúmer prentuð „TF3035“ og „TF3033“."
+  },
+  {
+   "title": "TF3SG á 6 metrum",
+   "title_inferred": true,
+   "type": "dx",
+   "summary": "Sveinn, TF3SG, fékk í desember 1979 bráðabirgðaleyfi til sendinga á 6 m, sem hingað til hefur verið lokað íslenskum amatörum. Fyrsta sambandið náðist 15.–16. des. við AC1D í Massachusetts, sem efaðist um að TF3SG væri ekki „pírati“; síðan hafa fleiri DX-sambönd náðst, einnig á SSB.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": "Sveinn",
+     "callsign": "TF3SG"
+    },
+    {
+     "name": null,
+     "callsign": "AC1D"
+    }
+   ],
+   "callsigns": [
+    "TF3SG",
+    "AC1D"
+   ],
+   "tags": [
+    "6 m",
+    "50 MHz",
+    "bráðabirgðaleyfi",
+    "DX"
+   ],
+   "pdf_page_start": 1,
+   "pdf_page_end": 1,
+   "printed_page_start": 1,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "WARC-1979 ráðstefnan",
+   "title_inferred": true,
+   "type": "reglur",
+   "summary": "Niðurstöður WARC-79 fyrir radíóamatöra: öllum böndum haldið og þrjú ný bönd bætast við (10,100–10,150, 18,068–18,168 og 24,890–24,990 MHz), 1,810–1,850 MHz nýtt band í svæði 1 og útvarpsstöðvum bannað á 7,000–7,100 MHz. Tíðnitaflan gengur í gildi 1. janúar 1982; ný bönd ofan 40 GHz og ályktun um neyðarfjarskipti.",
+   "authors": [
+    {
+     "name": null,
+     "callsign": "TF3KB",
+     "role": "höfundur"
+    }
+   ],
+   "mentioned": [],
+   "callsigns": [
+    "TF3KB"
+   ],
+   "tags": [
+    "WARC-79",
+    "tíðnisvið",
+    "10 MHz",
+    "18 MHz",
+    "24 MHz",
+    "160 m",
+    "IARU"
+   ],
+   "pdf_page_start": 2,
+   "pdf_page_end": 2,
+   "printed_page_start": 2,
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "title": "Innheimta félagsgjalda",
+   "title_inferred": true,
+   "type": "félagsstarf",
+   "summary": "Á félagsfundi kom fram að um áramót hefðu aðeins um 60% útistandandi félagsgjalda (7000 kr.) innheimst, einkum vantar gjöld félaga úti á landi. Gjaldkerinn, Gísli Ófeigsson, hvetur menn til að gera skil.",
+   "authors": [],
+   "mentioned": [
+    {
+     "name": "Gísli Ófeigsson",
+     "callsign": null
+    }
+   ],
+   "callsigns": [],
+   "tags": [
+    "félagsgjöld",
+    "fjármál",
+    "félagsfundur"
+   ],
+   "pdf_page_start": 3,
+   "pdf_page_end": 3,
+   "printed_page_start": null,
+   "confidence": "high",
+   "notes": "Síðan er ranglega merkt „-2-“."
+  },
+  {
+   "title": "Prófmál",
+   "title_inferred": false,
+   "type": "námskeið",
+   "summary": "P&S svaraði ekki beiðni ÍRA frá nóvember um A- og C-próf, svo nýtt bréf var sent þar sem óskað er eftir prófum 25. janúar 1980 og leyfi til nýliðaprófs 26. janúar í félagsheimilinu.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "próf",
+    "nýliðapróf",
+    "Póst- og símamálastofnun"
+   ],
+   "pdf_page_start": 3,
+   "pdf_page_end": 3,
+   "printed_page_start": null,
+   "confidence": "high",
+   "notes": "Undirritað „Stjórn Í.R.A.“"
+  },
+  {
+   "title": "Fundarboð",
+   "title_inferred": false,
+   "type": "tilkynning",
+   "summary": "Boðað er til hringborðsfundar 21. janúar 1980 um gagnkvæm leyfismál Bandaríkjamanna og Íslendinga, félagsfundar 28. janúar um neyðarfjarskipti og breytingar á félagssamþykktum, og aðalfundar ÍRA sunnudaginn 3. febrúar 1980 að Dugguvogi 1B.",
+   "authors": [],
+   "mentioned": [],
+   "callsigns": [],
+   "tags": [
+    "fundarboð",
+    "aðalfundur",
+    "félagsfundur",
+    "gagnkvæm leyfi",
+    "neyðarfjarskipti"
+   ],
+   "pdf_page_start": 3,
+   "pdf_page_end": 3,
+   "printed_page_start": null,
+   "confidence": "high",
+   "notes": "Undirritað „Stjórn Í.R.A.“"
+  }
+ ],
+ "terms": [
+  {
+   "term": "73",
+   "variants": [],
+   "en": [
+    "best regards"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Kveðja radíóamatöra, notuð í lok bréfa, pistla og sambanda.",
+   "quote": "73 de TF3KX",
+   "page": 1,
+   "check": false
+  },
+  {
+   "term": "de",
+   "variants": [],
+   "en": [
+    "from"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "„Frá“; notað á undan kallmerki sendanda, upprunnið í morsi.",
+   "quote": "73 de TF3KX",
+   "page": 1,
+   "check": false
+  },
+  {
+   "term": "DXCC",
+   "variants": [
+    "DXCC staðan"
+   ],
+   "en": [
+    "DX Century Club"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Viðurkenning fyrir sambönd við mörg lönd; „DXCC-staðan“ er listi yfir fjölda landa sem hver félagi hefur náð.",
+   "quote": "DXCC staðan: TF3CW 204, TF3YH 201, TF3SG 160",
+   "page": 1,
+   "check": false
+  },
+  {
+   "term": "samband",
+   "variants": [],
+   "en": [
+    "contact",
+    "QSO"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Fjarskipti tveggja stöðva, eitt QSO.",
+   "quote": "fyrsta sambandinu náði hann svo helgina 15.-16. des. við AC1D",
+   "page": 1,
+   "check": false
+  },
+  {
+   "term": "pírati",
+   "variants": [
+    "pírat"
+   ],
+   "en": [
+    "pirate",
+    "unlicensed station"
+   ],
+   "kind": "slangur",
+   "meaning": "Stöð sem sendir án leyfis.",
+   "quote": "vantrúaður á að TF3SG væri ekki „pírat”",
+   "page": 1,
+   "check": false
+  },
+  {
+   "term": "RST",
+   "variants": [],
+   "en": [
+    "RST report",
+    "readability, strength, tone"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Merkjaskýrsla: læsileiki, styrkur og tónn, gefin sem þriggja stafa tala.",
+   "quote": "ekki fékk hann nema 519 í RST",
+   "page": 1,
+   "check": false
+  },
+  {
+   "term": "DX",
+   "variants": [
+    "DX-a"
+   ],
+   "en": [
+    "DX",
+    "distant station"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Fjarlæg stöð eða land; hér í fleirtölu um fjarlægar stöðvar sem náðst hefur í.",
+   "quote": "Síðan hefur náðst í aðra DX-a, einnig á SSB",
+   "page": 1,
+   "check": false
+  },
+  {
+   "term": "SSB",
+   "variants": [],
+   "en": [
+    "single sideband"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Einhliðarbandsmótun, algeng talmótun á stuttbylgju.",
+   "quote": "hefur náðst í aðra DX-a, einnig á SSB",
+   "page": 1,
+   "check": false
+  },
+  {
+   "term": "6 metrarnir",
+   "variants": [],
+   "en": [
+    "the 6 m band"
+   ],
+   "kind": "slangur",
+   "meaning": "50 MHz bandið, í ákveðinni fleirtölu; það hafði verið lokað íslenskum amatörum.",
+   "quote": "TF3SG hefur að undanförnu staðið fyrir fjarskiptum héðan á 6 metrunum.",
+   "page": 1,
+   "check": false
+  },
+  {
+   "term": "bráðabirgðaleyfi",
+   "variants": [],
+   "en": [
+    "temporary licence"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Leyfi til sendinga til skamms tíma, hér á 6 m bandinu.",
+   "quote": "mun Sveinn hafa fengið bráðabirgðaleyfi til sendinga þarna",
+   "page": 1,
+   "check": false
+  },
+  {
+   "term": "WARC",
+   "variants": [
+    "WARC-1979"
+   ],
+   "en": [
+    "World Administrative Radio Conference"
+   ],
+   "kind": "skammstöfun",
+   "meaning": "Alþjóðleg ráðstefna ITU um úthlutun tíðna; WARC-1979 bætti við amatörböndum.",
+   "quote": "WARC-1979 ráðstefnan hefur nú lokið störfum.",
+   "page": 2,
+   "check": false
+  },
+  {
+   "term": "neðanmálsgrein",
+   "variants": [],
+   "en": [
+    "footnote (to the frequency allocation table)"
+   ],
+   "kind": "annað",
+   "meaning": "Sérákvæði við alþjóðlegu tíðnitöfluna, t.d. sérúthlutun til einstakra landa.",
+   "quote": "Mikil fjölgun varð á neðanmálsgreinum við tíðnitöfluna.",
+   "page": 2,
+   "check": false
+  },
+  {
+   "term": "tíðnitafla",
+   "variants": [],
+   "en": [
+    "table of frequency allocations"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Tafla sem skiptir tíðnisviðum milli þjónusta.",
+   "quote": "Tíðnitafla ráðstefnunnar gengur almennt í gildi eftir 2 ár",
+   "page": 2,
+   "check": false
+  },
+  {
+   "term": "band",
+   "variants": [],
+   "en": [
+    "band"
+   ],
+   "kind": "tökuorð",
+   "meaning": "Tíðnisvið, hér þau sem úthlutað er radíóamatörum.",
+   "quote": "Þrjú ný bönd hafa bætzt við á alheimsgrundvelli.",
+   "page": 2,
+   "check": false
+  },
+  {
+   "term": "fastastöð",
+   "variants": [],
+   "en": [
+    "fixed station"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Stöð í fastri þjónustu (punkt til punkts) sem deilir tíðnum með amatörum.",
+   "quote": "ásamt fastastöðvum, sem hafa forgangsrétt",
+   "page": 2,
+   "check": false
+  },
+  {
+   "term": "svæði 1",
+   "variants": [],
+   "en": [
+    "Region 1"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Svæði 1 í tíðniskiptingu ITU (Evrópa, Afríka o.fl.), sem Ísland tilheyrir.",
+   "quote": "Í svæði 1 (Region 1), sem Ísland er í, er 1,810 - 1,850 MHz nýtt band",
+   "page": 2,
+   "check": true
+  },
+  {
+   "term": "amatör",
+   "variants": [],
+   "en": [
+    "radio amateur"
+   ],
+   "kind": "tökuorð",
+   "meaning": "Radíóamatör, leyfishafi í áhugamannaþjónustu.",
+   "quote": "Ótti við að amatörar misstu einhver bönd reyndist ástæðulaus",
+   "page": 2,
+   "check": false
+  },
+  {
+   "term": "amatörtíðni",
+   "variants": [],
+   "en": [
+    "amateur frequency"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Tíðni sem úthlutað er radíóamatörum.",
+   "quote": "gerð var ályktun varðandi notkun amatörtíðna til neyðarfjarskipta",
+   "page": 2,
+   "check": false
+  },
+  {
+   "term": "neyðarfjarskipti",
+   "variants": [],
+   "en": [
+    "emergency communications"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Fjarskipti í neyð, þegar önnur samskipti bregðast.",
+   "quote": "gerð var ályktun varðandi notkun amatörtíðna til neyðarfjarskipta",
+   "page": 2,
+   "check": false
+  },
+  {
+   "term": "nýliðapróf",
+   "variants": [],
+   "en": [
+    "novice licence exam"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Próf fyrir nýliðaleyfi radíóamatöra.",
+   "quote": "farið fram á leyfi til að halda nýliðapróf laugardaginn 26. janúar",
+   "page": 3,
+   "check": false
+  },
+  {
+   "term": "A-próf",
+   "variants": [],
+   "en": [
+    "licence exam (class A)"
+   ],
+   "kind": "annað",
+   "meaning": "Próf fyrir A-leyfi radíóamatöra; textinn segir ekki hvað leyfisflokkurinn felur í sér.",
+   "quote": "beiðni félagsins um A- og C-próf",
+   "page": 3,
+   "check": true
+  },
+  {
+   "term": "C-próf",
+   "variants": [],
+   "en": [
+    "licence exam (class C)"
+   ],
+   "kind": "annað",
+   "meaning": "Próf fyrir C-leyfi radíóamatöra; textinn segir ekki hvað leyfisflokkurinn felur í sér.",
+   "quote": "beiðni félagsins um A- og C-próf",
+   "page": 3,
+   "check": true
+  },
+  {
+   "term": "P&S",
+   "variants": [
+    "P&s"
+   ],
+   "en": [
+    "Post and Telecom Administration"
+   ],
+   "kind": "stofnun",
+   "meaning": "Póst- og símamálastofnun, sem hélt próf radíóamatöra.",
+   "quote": "Af ótilgreindum ástæðum lét P&s hjá líða að svara beiðni félagsins um A- og C-próf",
+   "page": 3,
+   "check": true
+  },
+  {
+   "term": "gagnkvæm leyfismál",
+   "variants": [],
+   "en": [
+    "reciprocal licensing"
+   ],
+   "kind": "tækniorð",
+   "meaning": "Samningar um að radíóamatörar tveggja landa megi senda hvorir í annars landi.",
+   "quote": "Fundarefni er gagnkvæm leyfismál bandaríkjamanna og íslendinga",
+   "page": 3,
+   "check": true
+  },
+  {
+   "term": "Í.R.A.",
+   "variants": [],
+   "en": [
+    "ÍRA",
+    "Icelandic Radio Amateurs"
+   ],
+   "kind": "stofnun",
+   "meaning": "Íslenskir radíóamatörar, félag radíóamatöra á Íslandi.",
+   "quote": "Á nýafstöðnum félagsfundi í Í.R.A. bar innheimtu félagsgjalda nokkuð á góma.",
+   "page": 3,
+   "check": false
+  }
+ ]
+}
