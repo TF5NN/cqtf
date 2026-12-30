@@ -625,7 +625,7 @@
  "mentioned": [{"name": "Jónas Bjarnason", "callsign": "TF3JB"}, {"name": "Jón Björnsson", "callsign": "TF3PW"}, {"name": "Georg Kulp", "callsign": "TF3GZ"}, {"name": "Heimir Konráðsson", "callsign": "TF1EIN"}, {"name": "Sæmundur E. Þorsteinsson", "callsign": "TF3UA"}, {"name": "Guðmundur Sigurðsson", "callsign": "TF3GS"}, {"name": "Sigurbjörn Þór Bjarnason", "callsign": "TF3SB"}, {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS"}, {"name": "Ari Þórólfur Jóhannesson", "callsign": "TF1A"}, {"name": "Yngvi Harðarson", "callsign": "TF3Y"}, {"name": "Kristján Benediktsson", "callsign": "TF3KB"}, {"name": null, "callsign": "TF3EO"}],
  "callsigns": ["TF3DC", "TF3JB", "TF3PW", "TF3GZ", "TF1EIN", "TF3UA", "TF3GS", "TF3SB", "TF3VS", "TF1A", "TF3Y", "TF3KB", "TF3EO", "TF3IRA", "TF3WARD", "TF3W"],
  "tags": ["stjórnarfundur", "fundargerð", "starfsáætlun", "IARU", "félagsstöð", "félagsgjöld", "YOTA"],
- "pdf_page_start": 46, "pdf_page_end": 47, "printed_page_start": 46, "confidence": "high", "notes": ""},
+ "pdf_page_start": 46, "pdf_page_end": 47, "printed_page_start": 46, "confidence": "high", "notes": "Staðfest af TF3JB 30.12.2026 (V-1107): fundurinn var boðaður kl. 18:00 og hófst kl. 18:13."},
 {"title": "Helstu DX keppnir 2021; ágúst–október", "title_inferred": false, "type": "keppnir",
  "summary": "Tafla um helstu alþjóðlegar DX keppnir í ágúst til október 2021 með dagsetningum, tíma, mótun, böndum og skilaboðum. Meðal þeirra eru WAE, SARTG, All Asian, SAC, Oceania DX, WAG og CQ WW á RTTY og SSB.",
  "authors": [], "mentioned": [], "callsigns": [], "tags": ["keppni", "DX", "CQ WW", "SAC", "WAE", "dagatal"],

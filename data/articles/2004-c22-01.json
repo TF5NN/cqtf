@@ -128,7 +128,7 @@
       "pdf_page_end": 7,
       "printed_page_start": 7,
       "confidence": "medium",
-      "notes": "Upprunalega frá Tokyo International Radio Association."
+      "notes": "Upprunalega frá Tokyo International Radio Association. Staðfest af TF3JB 30.12.2026 (V-325): TF3VS þýddi."
     },
     {
       "title": "Hitt og þetta um kóaxkapla (lokagrein)",
@@ -219,14 +219,26 @@
       "type": "félagsstarf",
       "summary": "Myndasíða frá skemmtikvöldi ÍRA 24. janúar 2004.",
       "authors": [{"name": "Ársæll Óskarsson", "callsign": "TF3AO", "role": "ljósmyndir"}],
-      "mentioned": [],
-      "callsigns": ["TF3AO"],
+      "mentioned": [
+        {"name": "Stefán Arndal", "callsign": "TF3SA"},
+        {"name": "Ólafur Þ. Guðjónsson", "callsign": "TF3MX"},
+        {"name": "Guðlaugur K. Jónsson", "callsign": "TF8GX"},
+        {"name": "Ársæll Óskarsson", "callsign": "TF3AO"},
+        {"name": "Sigurður Smári Hreinsson", "callsign": "TF8SM"},
+        {"name": "Jón G. Bergsson", "callsign": "TF3JX"},
+        {"name": null, "callsign": "TF3JK"},
+        {"name": "Baldvin Þórarinsson", "callsign": null},
+        {"name": "Málfríður Haraldsdóttir", "callsign": "TF3FHT"},
+        {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
+        {"name": "Sveinn Bragi Sveinsson", "callsign": "TF3SNN"}
+      ],
+      "callsigns": ["TF3AO", "TF3SA", "TF3MX", "TF8GX", "TF8SM", "TF3JX", "TF3JK", "TF3FHT", "TF3HP", "TF3SNN"],
       "tags": ["skemmtikvöld", "ljósmyndir", "félagslíf"],
       "pdf_page_start": 16,
       "pdf_page_end": 16,
       "printed_page_start": 16,
       "confidence": "high",
-      "notes": ""
+      "notes": "Staðfest af TF3JB 30.12.2026 (V-327), fólk á myndunum: (1) TF3SA, TF3MX, TF8GX, TF3AO og TF8SM; (2) TF3JX, TF8GX, TF3JK, TF8SM og „TF3BG“ (líklega TF3GB, því Bjarni Gíslason TF3BG lést 1981; óstaðfest); (3) TF3-033, TF3FHT, TF3MX, TF3HP og TF3SNN."
     }
   ],
   "terms": [

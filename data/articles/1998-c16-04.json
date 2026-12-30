@@ -265,10 +265,7 @@
       "title_inferred": false,
       "type": "saga",
       "summary": "Endurbirt grein úr norska Amatørradio nr. 10, 1971, eftir LA7PC um heimsókn til Einars, TF3EA, handhafa leyfis nr. 1, sem stundaði loftsteinasambönd (meteor scatter) á 144 MHz við England, fyrst 6. maí 1970. Í eftirmála spyr LA0BX (TF5SJ) hvort Einari hafi tekist samband á 432 MHz og hvetur til greina um gamla tímann og VHF.",
-      "authors": [
-        {"name": null, "callsign": "LA7PC", "role": "höfundur"},
-        {"name": null, "callsign": "LA0BX", "role": "höfundur"}
-      ],
+      "authors": [{"name": null, "callsign": "LA7PC", "role": "höfundur"}, {"name": null, "callsign": "LA0BX", "role": "höfundur"}, {"name": "Sigfús Jónsson", "callsign": "LA0BX", "role": "þýðandi"}],
       "mentioned": [
         {"name": "Einar", "callsign": "TF3EA"},
         {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
@@ -281,7 +278,7 @@
       "pdf_page_end": 13,
       "printed_page_start": 12,
       "confidence": "medium",
-      "notes": "LA0BX (TF5SJ) skrifar eftirmálann; tvö kallmerki sama manns."
+      "notes": "LA0BX (TF5SJ) skrifar eftirmálann; tvö kallmerki sama manns. Staðfest af TF3JB 30.12.2026 (V-176): Sigfús, LA5SJ/LA0BX, þýddi greinina."
     },
     {
       "title": "Til sölu / Óskast",

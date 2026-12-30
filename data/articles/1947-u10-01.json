@@ -248,7 +248,7 @@
   },
   {
    "name": "Magnús Magnússon",
-   "callsign": null,
+   "callsign": "TF7MC",
    "role": "annað",
    "role_text": "fræðslunefnd",
    "year": 1946,
@@ -448,104 +448,32 @@
    "summary": "Frá aðalfundinum 21. nóvember 1946: Einar Pálsson kosinn formaður með lófataki, sex meðstjórnendur, endurskoðendur, ritstjóri síðu félagsins (Sigurður Halldórsson), ritnefnd, nefnd um hlustaraamatöra og fræðslunefnd. Samþykktar árnaðaróskir til fyrstu amatöranna, Friðbjörns Aðalsteinssonar og Þorsteins Gíslasonar.",
    "authors": [],
    "mentioned": [
-    {
-     "name": "Einar Pálsson",
-     "callsign": null
-    },
-    {
-     "name": "Eiríkur Hagan",
-     "callsign": null
-    },
-    {
-     "name": "Jón Sigurðsson",
-     "callsign": null
-    },
-    {
-     "name": "Stefán Björnsson",
-     "callsign": null
-    },
-    {
-     "name": "Ingólfur Matthíasson",
-     "callsign": null
-    },
-    {
-     "name": "Jóhann Gíslason",
-     "callsign": null
-    },
-    {
-     "name": "Magnús Jóhannesson",
-     "callsign": null
-    },
-    {
-     "name": "Ólafur Þorsteinsson",
-     "callsign": null
-    },
-    {
-     "name": "Árni Sigurðsson",
-     "callsign": null
-    },
-    {
-     "name": "Bogi Þorsteinsson",
-     "callsign": null
-    },
-    {
-     "name": "Sigurður Halldórsson",
-     "callsign": null
-    },
-    {
-     "name": "Ragnar Guðmundsson",
-     "callsign": null
-    },
-    {
-     "name": "Árni Egilsson",
-     "callsign": null
-    },
-    {
-     "name": "Sigurður Einarsson",
-     "callsign": null
-    },
-    {
-     "name": "Ásgeir Magnússon",
-     "callsign": null
-    },
-    {
-     "name": "Magnús Blöndal",
-     "callsign": null
-    },
-    {
-     "name": "Jón Magnússon",
-     "callsign": null
-    },
-    {
-     "name": "Þorkell Gunnarsson",
-     "callsign": null
-    },
-    {
-     "name": "Sverrir Bergmann",
-     "callsign": null
-    },
-    {
-     "name": "Sigurður Þorkelsson",
-     "callsign": null
-    },
-    {
-     "name": "Magnús Magnússon",
-     "callsign": null
-    },
-    {
-     "name": "Guðjón Tómasson",
-     "callsign": null
-    },
-    {
-     "name": "Friðbjörn Aðalsteinsson",
-     "callsign": null
-    },
-    {
-     "name": "Þorsteinn Gíslason",
-     "callsign": null
-    }
-   ],
-   "callsigns": [],
+        {"name": "Einar Pálsson", "callsign": null},
+        {"name": "Eiríkur Hagan", "callsign": null},
+        {"name": "Jón Sigurðsson", "callsign": null},
+        {"name": "Stefán Björnsson", "callsign": null},
+        {"name": "Ingólfur Matthíasson", "callsign": null},
+        {"name": "Jóhann Gíslason", "callsign": null},
+        {"name": "Magnús Jóhannesson", "callsign": null},
+        {"name": "Ólafur Þorsteinsson", "callsign": null},
+        {"name": "Árni Sigurðsson", "callsign": null},
+        {"name": "Bogi Þorsteinsson", "callsign": null},
+        {"name": "Sigurður Halldórsson", "callsign": null},
+        {"name": "Ragnar Guðmundsson", "callsign": null},
+        {"name": "Árni Egilsson", "callsign": null},
+        {"name": "Sigurður Einarsson", "callsign": null},
+        {"name": "Ásgeir Magnússon", "callsign": null},
+        {"name": "Magnús Blöndal", "callsign": null},
+        {"name": "Jón Magnússon", "callsign": null},
+        {"name": "Þorkell Gunnarsson", "callsign": null},
+        {"name": "Sverrir Bergmann", "callsign": null},
+        {"name": "Sigurður Þorkelsson", "callsign": null},
+        {"name": "Magnús Magnússon", "callsign": "TF7MC"},
+        {"name": "Guðjón Tómasson", "callsign": null},
+        {"name": "Friðbjörn Aðalsteinsson", "callsign": null},
+        {"name": "Þorsteinn Gíslason", "callsign": null}
+      ],
+   "callsigns": ["TF7MC"],
    "tags": [
     "aðalfundur",
     "stjórn",
@@ -557,7 +485,7 @@
    "pdf_page_end": 11,
    "printed_page_start": 10,
    "confidence": "high",
-   "notes": "Ritstjórinn biður lesendur um greinar og fyrirspurnir (Sigurður Halldórsson, Víðimel 35). „Ragnar Guðmundss.“ prentað stytt."
+   "notes": "Ritstjórinn biður lesendur um greinar og fyrirspurnir (Sigurður Halldórsson, Víðimel 35). „Ragnar Guðmundss.“ prentað stytt. Staðfest af TF3JB 30.12.2026 (V-586): Magnús Magnússon í fræðslunefnd er sá sem síðar fékk TF7MC."
   }
  ]
 }

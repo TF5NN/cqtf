@@ -1,10 +1,10 @@
 # QA report – CQ TF index
 
-Generated 2026-12-30T12:34Z
+Generated 2026-12-30T21:08Z
 
 - Issues done: 188 / 188
 - Articles: 4109
-- People: 3317 (2524 with a callsign)
+- People: 3315 (2524 with a callsign)
 
 ## Callsigns with more than one first name (reissued callsign or error?)
 
@@ -217,47 +217,47 @@ Generated 2026-12-30T12:34Z
 
 - 1953 formaður: Ásgeir Magnússon / Árni Egilsson
 - 1976 formaður: Jón Þóroddur Jónsson / Kristján Benediktsson
-- 1978 formaður: Axel Sölvason / Jón Þóroddur Jónsson
 - 1978 gjaldkeri: Björgúlfur Bachmann / Sæmundur E. Þorsteinsson
+- 1978 formaður: Axel Sölvason / Jón Þóroddur Jónsson
 - 1979 formaður: Axel Sölvason / Kristján Benediktsson
-- 1980 ritari: Sigurður R. Jakobsson / Jónas Bjarnason
-- 1980 varaformaður: Sigurður R. Jakobsson / Jónas Bjarnason
 - 1980 gjaldkeri: Helgi V. Karlsson / Gísli G. Ófeigsson
-- 1981 varaformaður: Sigurður R. Jakobsson / Helgi V. Karlsson
+- 1980 varaformaður: Sigurður R. Jakobsson / Jónas Bjarnason
+- 1980 ritari: Sigurður R. Jakobsson / Jónas Bjarnason
 - 1981 gjaldkeri: Helgi V. Karlsson / Yngvi Harðarson
-- 1983 varaformaður: Guðjón Einarsson / Steingrímur Sigfússon
+- 1981 varaformaður: Sigurður R. Jakobsson / Helgi V. Karlsson
 - 1983 gjaldkeri: Ómar Frits Erikson / Óskar Sverrisson
+- 1983 varaformaður: Guðjón Einarsson / Steingrímur Sigfússon
 - 1991 formaður: Bjarni Sverrisson / Kristján Benediktsson
 - 1995 formaður: Kjartan H. Bjarnason / Sæmundur E. Þorsteinsson
+- 1996 varaformaður: Haraldur Þórðarson / Sveinbjörn Jónsson
 - 1996 formaður: Haraldur Þórðarson / Sveinn Guðmundsson
 - 1996 ritari: Ársæll Óskarsson / Benedikt Sveinsson
-- 1996 varaformaður: Haraldur Þórðarson / Sveinbjörn Jónsson
 - 1997 varaformaður: Haraldur Þórðarson / Sveinbjörn Jónsson
-- 1998 ritari: Ársæll Óskarsson / Vilhjálmur Í. Sigurjónsson
 - 1998 varaformaður: Heimir S. Jónsson / Sveinbjörn Jónsson
+- 1998 ritari: Ársæll Óskarsson / Vilhjálmur Í. Sigurjónsson
 - 2000 varaformaður: Bjarni Sverrisson / Heimir S. Jónsson
-- 2001 varaformaður: Bjarni Sverrisson / Sveinbjörn Jónsson
 - 2001 gjaldkeri: Ársæll Óskarsson / Guðjón H. Egilsson
+- 2001 varaformaður: Bjarni Sverrisson / Sveinbjörn Jónsson
 - 2003 ritari: Benedikt Guðnason / Vilhjálmur Í. Sigurjónsson
-- 2004 ritari: Bjarni Sverrisson / Benedikt Guðnason
 - 2004 varaformaður: Þór Þórisson / Sveinbjörn Jónsson
+- 2004 ritari: Bjarni Sverrisson / Benedikt Guðnason
 - 2005 ritari: Bjarni Sverrisson / Benedikt Guðnason
 - 2006 ritari: Bjarni Sverrisson / Hrafnkell Eiríksson
 - 2007 formaður: Haraldur Þórðarson / Hrafnkell Eiríksson
 - 2007 ritari: Georg Magnússon / Hrafnkell Eiríksson
-- 2008 ritari: Georg Magnússon / Guðmundur Löve
 - 2008 varaformaður: Þór Þórisson / Guðmundur Sveinsson
-- 2009 formaður: Hrafnkell Eiríksson / Jónas Bjarnason
+- 2008 ritari: Georg Magnússon / Guðmundur Löve
 - 2009 gjaldkeri: Ársæll Óskarsson / Erling Guðnason
-- 2010 ritari: Guðmundur Löve / Sæmundur E. Þorsteinsson
-- 2010 varaformaður: Erling Guðnason / Guðmundur Sveinsson
+- 2009 formaður: Hrafnkell Eiríksson / Jónas Bjarnason
 - 2010 gjaldkeri: Erling Guðnason / Gísli G. Ófeigsson
+- 2010 varaformaður: Erling Guðnason / Guðmundur Sveinsson
+- 2010 ritari: Guðmundur Löve / Sæmundur E. Þorsteinsson
 - 2011 varaformaður: Kjartan H. Bjarnason / Erling Guðnason
-- 2012 varaformaður: Andrés Þórarinsson / Kjartan H. Bjarnason
 - 2012 gjaldkeri: Kjartan H. Bjarnason / Gísli G. Ófeigsson
+- 2012 varaformaður: Andrés Þórarinsson / Kjartan H. Bjarnason
+- 2013 gjaldkeri: Kjartan H. Bjarnason / Benedikt Sveinsson / Guðmundur Sveinsson
 - 2013 formaður: Jónas Bjarnason / Guðmundur Sveinsson
 - 2013 ritari: Sigurbjörn Þór Bjarnason / Sæmundur E. Þorsteinsson
-- 2013 gjaldkeri: Kjartan H. Bjarnason / Benedikt Sveinsson / Guðmundur Sveinsson
 - 2014 formaður: Haraldur Þórðarson / Guðmundur Sveinsson
 - 2015 formaður: Haraldur Þórðarson / Jón Þóroddur Jónsson
 - 2018 formaður: Jón Þóroddur Jónsson / Jónas Bjarnason
@@ -266,8 +266,8 @@ Generated 2026-12-30T12:34Z
 - 2020 ritari: Georg Magnússon / Guðmundur Sigurðsson / Georg Kulp
 - 2021 ritari: Guðmundur Sigurðsson / Georg Kulp
 - 2022 varaformaður: Georg Magnússon / Óskar Sverrisson
-- 2023 ritari: Guðmundur Sigurðsson / Georg Kulp
 - 2023 varaformaður: Georg Magnússon / Andrés Þórarinsson
+- 2023 ritari: Guðmundur Sigurðsson / Georg Kulp
 - 2026 ritari: Georg Kulp / Njáll H. Hilmarsson
 
 ## Medium/low-confidence articles
@@ -392,7 +392,7 @@ Generated 2026-12-30T12:34Z
 - 1998-c16-01 p.15 [m] Afsláttur til radíóamatöra: Undir „Úr ýmsum áttum“; undirritað TF5BW, sem gæti átt við allan dálkinn.
 - 1998-c16-02 p.7 [m] Félagatal ÍRA 1998: Fylgirit sem kippa má úr blaðinu. Á bls. 8 eru dálkar sundurlausir í textalaginu; pörun nafna og kallmerkja fylgir röðinni. Þórhallur Pálsson, TF5TP, er merktur „Silent Key“ meðal heiðursfélaga. Hlustendanúmer (TF3-033 o.fl.) eru aðeins í callsigns. Birgir Baldursson er einnig OZ1LVD og Bjarki Brynjarsson LA0GD.
 - 1998-c16-03 p.6 [m] Dræm þátttaka í TF-útileikunum 1997: 
-- 1998-c16-04 p.12 [m] Heimsókn hjá TF3EA í Reykjavík: LA0BX (TF5SJ) skrifar eftirmálann; tvö kallmerki sama manns.
+- 1998-c16-04 p.12 [m] Heimsókn hjá TF3EA í Reykjavík: LA0BX (TF5SJ) skrifar eftirmálann; tvö kallmerki sama manns. Staðfest af TF3JB 30.12.2026 (V-176): Sigfús, LA5SJ/LA0BX, þýddi greinina.
 - 1998-c16-05 p.10 [m] Ræðan sem ekki var flutt í hófi Landssímans þann 24.11.1998: Textalagið er í rugli vegna mynda; lesið af síðumynd. Myndir: frá hófi Landssímans og stjórn ÍRA við afhendingu Collins-tækjanna (TF3TXT).
 - 1999-c17-01 p.4 [m] Reikningar ÍRA fyrir árið 1998: Taflan er sundurlaus í textalaginu; tölur fyrir 1998 lesnar úr dálkaröð.
 - 1999-c17-02 p.2 [m] Skýrsla formanns á aðalfundi ÍRA 28.02.99: Upphaf texta á bls. 2 er í ruglaðri röð vegna myndar. „Bjarni“ og „Halldór“ sem settu upp 5 banda stangarloftnet eru aðeins nefndir með fornafni. Mynd frá aðalfundinum tók TF3GB. Nöfn TF3UA fyllt út úr félagatali.
@@ -417,7 +417,7 @@ Generated 2026-12-30T12:34Z
 - 2000-c18-04 p.14 [m] Hugleiðingar um áhugamálið: Textalag blandað við framhald Frá ritstjóra á sömu síðu.
 - 2000-c18-04 p.15 [m] Chip Margelli aðstoðaði við viðgerð klúbbstöðvarinnar: Fyrsta frétt dálksins „Úr ýmsum áttum“; netfang Janet er kl7mf@dxer.com.
 - 2000-c18-04 p.16 [m] Uppsetning á endurvarpa í Bláfjöllum 99: Aðeins myndir, enginn meginmálstexti.
-- 2000-c18-05 p.4 [m] Fundargerðir stjórnarfunda: Textalag ruglað milli dálka. Andlát tveggja félaga (fundur 2.11.) er skráð sem sérstök færsla.
+- 2000-c18-05 p.4 [m] Fundargerðir stjórnarfunda: Textalag ruglað milli dálka. Andlát tveggja félaga (fundur 2.11.) er skráð sem sérstök færsla. Staðfest af TF3JB 30.12.2026 (V-243): nefndin undirbjó fundinn sem haldinn var í Borgarnesi 2005.
 - 2000-c18-05 p.14 [m] Í þá gömlu góðu daga: Ekki fullljóst af texta hvort Joel sé sjálfur K8PSV, greinarhöfundur í QST; skráð saman.
 - 2001-c19-01 p.10 [m] Er þetta skemmtilegt áhugamál?: 
 - 2001-c19-01 p.15 [m] Úr ýmsum áttum: Liðirnir 50 MHz Beacon, Söfnun fyrir endurvarpa, Bill Orr og Miðbæjarradíó flutt eru skráðir sérstaklega.
@@ -445,7 +445,7 @@ Generated 2026-12-30T12:34Z
 - 2003-c21-05 p.15 [m] Úr ýmsum áttum: Dálkurinn er merktur TF5BW en fréttin undirrituð „73 de TF3KB“ (Kristján); ritstjóri biðst afsökunar á að hún birtist ekki í síðasta blaði.
 - 2003-c21-05 p.15 [m] 50 ára sjakkur eða þar um bil: Skýringartexti á bls. 15, myndir á bls. 16.
 - 2004-c22-01 p.4 [m] Prófað SSTV: Framhald á bls. 14 ásamt athugasemd ritstjóra um að greinin hafi lengi beðið birtingar. Textalagið á bls. 4 er í ruglaðri dálkaröð.
-- 2004-c22-01 p.7 [m] Turninn: Upprunalega frá Tokyo International Radio Association.
+- 2004-c22-01 p.7 [m] Turninn: Upprunalega frá Tokyo International Radio Association. Staðfest af TF3JB 30.12.2026 (V-325): TF3VS þýddi.
 - 2004-c22-01 p.15 [m] DX DX segðu mér hver virkastur á Íslandi er: Hluti af dálkinum Úr ýmsum áttum.
 - 2004-c22-02 p.13 [m] Dippe dutter: „Formaðurinn okkar“ fyllt út sem Haraldur Þórðarson TF3HP. TFY er gamla kallmerki loftskeytastöðvarinnar á Seyðisfirði.
 - 2004-c22-03 p.7 [m] Ársreikningur ÍRA 2003/2004: Tölur í textalagi ruglaðar.
@@ -513,10 +513,10 @@ Generated 2026-12-30T12:34Z
 - 2021-c35-04 p.18 [m] Góðir gestir í Skeljanesi: TF1SS, TF2000, TF2R, TF3IRA, TF3JAM, TF3W, TF4RRC og TF7X eru aðeins í kallmerkjalista, þar sem þau virðast vera félags- eða hópstöðvar. TF2JB er fyrra kallmerki TF3JB (sjá bls. 44). Leiðrétt úr „Jóhannes Zoëga“ skv. AI-rannsókn 25.12.2026 (V-1121).
 - 2021-c35-04 p.29 [m] Þegar hlutirnir ganga upp: Kallmerki Benedikts Sveinssonar (TF3T) er fyllt inn eftir „Benedikt, TF3T“ á bls. 22.
 - 2021-c35-04 p.48 [m] Besti árangur TF í CQWW SSB keppninni frá upphafi: Nöfn við kallmerki eru fyllt inn eftir öðrum síðum blaðsins. TF3SG árið 2013 er Guðmundur Sveinsson, handhafi frá 2006 (bls. 42). Leiðrétt úr „TF3RB“ skv. AI-rannsókn 25.12.2026 (V-1131).
-- 2022-c36-04 p.11 [m] IARU HF Championship keppnin 2022: Fréttir á bls. 11, 13 og 17. Fjöldi sambanda TF3HQ er ýmist sagður 162 eða 65, sjá review.
+- 2022-c36-04 p.11 [m] IARU HF Championship keppnin 2022: Fréttir á bls. 11, 13 og 17. Staðfest af TF3JB 30.12.2026 (V-1204): sambönd TF3HQ voru 162; 65 á bls. 17 er rangt.
 - 2022-c36-04 p.59 [m] DXCC skráning TF kallmerkja: Nöfn eru fyllt út eftir öðrum stöðum í blaðinu; TF3SV, TF5SV og TF3C eru sama skráning.
 - 2023-c37-01 p.42 [m] TF3AM í CQ WPX SSB keppninni 29.-30. mars 2008: Höfundur er ekki nafngreindur við textann; sjá athugasemd til yfirferðar.
-- 2023-c37-02 p.9 [m] WAE RTTY keppnin 2022, úrslit: Sæti og stig TF3PPN stangast á við hin sætin.
+- 2023-c37-02 p.9 [m] WAE RTTY keppnin 2022, úrslit: Staðfest af TF3JB 30.12.2026 (V-1257): sæti og stig eru rétt; þátttakan var í mismunandi keppnisflokkum.
 - 2023-c37-02 p.14 [m] DXCC skráning TF kallmerkja: Kallmerki önnur en TF3MH eru lesin úr smárri og óskýrri mynd af töflunni.
 - 2023-c37-03 p.23 [m] DXCC skráning TF kallmerkja: Kallmerkin eru lesin af mynd af töflunni. Nöfn eru fyllt inn úr sama blaði.
 - 2024-c38-01 p.11 [m] DXCC skráning TF kallmerkja: Kallmerkin í töflunni eru lesin af smárri mynd. Nöfn eru fyllt inn úr sama blaði þar sem þau koma fram.

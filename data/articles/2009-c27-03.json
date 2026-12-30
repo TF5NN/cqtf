@@ -226,20 +226,20 @@
       "title_inferred": false,
       "type": "leiðari",
       "summary": "Forsíðupistill eftir aðalfund 2009: fráfarandi formanni Hrafnkeli Eiríkssyni TF3HR þökkuð störf og nýjum formanni Jónasi Bjarnasyni TF2JB óskað velfarnaðar. Félagið sagt vel statt og stiklað á efni blaðsins.",
-      "authors": [],
+      "authors": [{"name": "Kristinn Andersen", "callsign": "TF3KX", "role": "höfundur"}],
       "mentioned": [
         {"name": "Hrafnkell Eiríksson", "callsign": "TF3HR"},
         {"name": "Jónas Bjarnason", "callsign": "TF2JB"},
         {"name": "Sigurður Harðarson", "callsign": "TF3WS"},
         {"name": "Sigurður Óskarsson", "callsign": "TF2WIN"}
       ],
-      "callsigns": ["TF3HR", "TF2JB", "TF3WS", "TF2WIN"],
+      "callsigns": ["TF3HR", "TF2JB", "TF3WS", "TF2WIN", "TF3KX"],
       "tags": ["aðalfundur", "stjórn", "CQ TF"],
       "pdf_page_start": 1,
       "pdf_page_end": 1,
       "printed_page_start": null,
       "confidence": "high",
-      "notes": "TF3WS nefndur „Siggi Harðar“ og TF2WIN „Siggi á Krossi“; full nöfn úr sama blaði."
+      "notes": "TF3WS nefndur „Siggi Harðar“ og TF2WIN „Siggi á Krossi“; full nöfn úr sama blaði. Staðfest af TF3JB 30.12.2026 (V-491): höfundur er TF3KX; pistillinn er óundirritaður."
     },
     {
       "title": "Ritstjóraspjall",
@@ -526,7 +526,7 @@
       "title_inferred": false,
       "type": "frásögn",
       "summary": "Fjarskiptaminjasafn, hluti Samgöngusafnsins að Skógum, var opnað 6. júní 2009 með fjarskiptatækjum sem Sigurður Harðarson TF3WS safnaði og gaf. Á annað hundrað manns voru viðstaddir, þ.á m. a.m.k. 15 radíóamatörar.",
-      "authors": [],
+      "authors": [{"name": "Jónas Bjarnason", "callsign": "TF2JB", "role": "höfundur"}],
       "mentioned": [
         {"name": "Sigurður Harðarson", "callsign": "TF3WS"},
         {"name": "Sverrir Magnússon", "callsign": null},
@@ -545,7 +545,7 @@
       "pdf_page_end": 20,
       "printed_page_start": 20,
       "confidence": "high",
-      "notes": "Höfundur ekki nafngreindur (sjá review)."
+      "notes": "Höfundur er ekki nafngreindur í blaðinu. Staðfest af TF3JB 30.12.2026 (V-497): höfundur er TF2JB."
     },
     {
       "title": "TF útileikarnir 2009",

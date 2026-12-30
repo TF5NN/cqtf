@@ -549,7 +549,7 @@
       ],
       "callsigns": ["TF3JB", "TF3SF", "TF3VS", "TF3SB", "TF3ZM", "4X4BX", "W0MCF", "CE3BF", "CN8EJ", "CO8BM", "CP5EK", "CR6AI", "CR4AH", "CT3AB", "CX1FY", "EA8BC", "EA9AP", "EK1AQ", "FA8BG", "FF8JC", "FP8AC", "HC2JR", "HH3VE", "JA3AF", "KG6HU", "KH6IJ", "KL7KV", "KP4CC", "KR6FB", "KW6AR", "KV4AA", "KZ5AP", "LU7EO", "MD7WE", "OA4AP", "OQ5BR", "PJ1UF", "OX3MG", "PZ1AL", "PY2NX", "TI2PZ", "UA9CL", "UF6AA", "UG6AB", "VE2NI", "VK4EL", "VO2AN", "VP1NW", "VP6CDI", "VP9OO", "VS7NG", "VS6AC", "W9UXO", "XE2NV", "YV5BJ", "ZC1CL", "ZD4AH", "ZS2CB", "ZL3GQ"],
       "tags": ["QSL", "saga", "DXCC", "20 m", "10 m", "CW", "AM"],
-      "pdf_page_start": 21, "pdf_page_end": 22, "printed_page_start": 21, "confidence": "high", "notes": "W0MCF er prentað W0MCF/C1 (Kína) í listanum. Leiðrétt úr „VS6NG“ skv. AI-rannsókn 25.12.2026 (V-891). Leiðrétt úr „VS7AC“ skv. AI-rannsókn 25.12.2026 (V-891)."
+      "pdf_page_start": 21, "pdf_page_end": 22, "printed_page_start": 21, "confidence": "high", "notes": "W0MCF er prentað W0MCF/C1 (Kína) í listanum. Leiðrétt úr „VS6NG“ skv. AI-rannsókn 25.12.2026 (V-891). Leiðrétt úr „VS7AC“ skv. AI-rannsókn 25.12.2026 (V-891). Staðfest af TF3JB 30.12.2026 (V-890): listinn á bls. 22 er réttur, þ.e. þrjú AM kort og eitt þeirra (XE2NV) á 20 metrum."
     },
     {
       "title": "Es'hail-2/P4A – OSCAR 100",

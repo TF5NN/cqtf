@@ -136,15 +136,15 @@
       "title_inferred": false,
       "type": "annað",
       "summary": "Gamansaga (aprílgabb) frá Tokyo: höfundur og japanskir vísindamenn smíða ofurleiðandi 160 staka yagi-loftnet á kísilflögu fyrir 10 m sem eyðileggur hverja stöðina á fætur annarri og brennir gat á vegg; verkefnið er afhent japanska varnarmálaráðuneytinu.",
-      "authors": [{"name": "Joe Speroni", "callsign": "AH0A", "role": "höfundur"}],
+      "authors": [{"name": "Joe Speroni", "callsign": "AH0A", "role": "höfundur"}, {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS", "role": "þýðandi"}],
       "mentioned": [{"name": "Ed Coan", "callsign": "AH7L"}, {"name": "Suzuki-San", "callsign": "JH1WWC"}, {"name": null, "callsign": "N2BA"}],
-      "callsigns": ["AH0A", "7J1AAA", "AH7L", "7J1AAE", "JH1WWC", "N2BA"],
+      "callsigns": ["AH0A", "7J1AAA", "AH7L", "7J1AAE", "JH1WWC", "N2BA", "TF3VS"],
       "tags": ["loftnet", "aprílgabb", "ofurleiðni", "10 m", "Japan", "TIARA"],
       "pdf_page_start": 8,
       "pdf_page_end": 9,
       "printed_page_start": 8,
       "confidence": "high",
-      "notes": "Dagsett 1. apríl 1997."
+      "notes": "Dagsett 1. apríl 1997. Staðfest af TF3JB 30.12.2026 (V-184): TF3VS þýddi."
     },
     {
       "title": "Námskeið til prófs amatöra vorið 1999",

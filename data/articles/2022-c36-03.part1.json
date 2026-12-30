@@ -230,7 +230,7 @@
    "mentioned": [{"name": "Georg Magnússon", "callsign": "TF2LL"}, {"name": "Hrafnkell Sigurðsson", "callsign": "TF8KY"}, {"name": "Ægir Þór Ólafsson", "callsign": "TF2CT"}, {"name": "Benedikt Sveinsson", "callsign": "TF3T"}, {"name": "Óðinn Þór Hallgrímsson", "callsign": "TF2MSN"}, {"name": "Vilhjálmur Í. Sigurjónsson", "callsign": "TF3VS"}, {"name": "Ársæll Óskarsson", "callsign": "TF3AO"}, {"name": "Óskar Sverrisson", "callsign": "TF3DC"}, {"name": "Jónas Bjarnason", "callsign": "TF3JB"}, {"name": null, "callsign": "TF3SG"}],
    "callsigns": ["TF2LL", "TF8KY", "TF2CT", "TF3T", "TF2MSN", "TF3VS", "TF3AO", "TF3DC", "TF3JB", "TF3SG", "TF3IRA"],
    "tags": ["keppni", "CQ WW", "SSB", "úrslit"],
-   "pdf_page_start": 10, "pdf_page_end": 10, "printed_page_start": 10, "confidence": "high", "notes": ""},
+   "pdf_page_start": 10, "pdf_page_end": 10, "printed_page_start": 10, "confidence": "high", "notes": "Staðfest af TF3JB 30.12.2026 (V-1179): sætistölur TF8KY víxluðust; rétt er 145. sæti í Evrópu og 148. í heiminum."},
   {"title": "Vísbending um virkni", "title_inferred": false, "type": "dx",
    "summary": "Yfirlit yfir TF kallmerki sem voru skráð á þyrpingu, með mótun og böndum, í þremur vikum vorið 2022: 20 kallmerki 30. mars til 5. apríl, 24 kallmerki 21.–27. apríl og 17 kallmerki 26. maí til 1. júní. Mest bar á FT8 og SSB.",
    "authors": [],

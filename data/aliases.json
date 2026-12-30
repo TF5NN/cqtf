@@ -50,7 +50,7 @@
   {"name": "Finnur Tómasson", "calls": ["TF1FT", "TF3FT", "TF3FTN", "TF4FT"], "src": "V-266; V-1454, V-1514 (TF1FT frá 2025)"},
   {"name": "Konráð Þórisson", "calls": ["TF3KE", "TF3KET"], "src": "V-268"},
   {"name": "Níels J. Kristjánsson", "calls": ["TF3NJ", "VE6NJK"], "src": "V-269, V-300"},
-  {"name": "Sigfús Jónsson", "calls": ["TF5SJ", "LA0BX", "SA4BTD"], "src": "V-254, V-270; V-619"},
+  {"name": "Sigfús Jónsson", "calls": ["TF5SJ", "LA0BX", "SA4BTD", "LA5SJ"], "src": "V-254, V-270; V-619; V-176 (TF3JB: LA5SJ)"},
   {"name": "Þorvaldur Sveinbjörnsson", "calls": ["TF3TS", "N1TF", "WA1ZNO"], "src": "V-271"},
   {"name": "Valtýr Einarsson", "calls": ["TF1VG", "TF3VG", "TF3VGT"], "src": "V-272"},
   {"name": "Haraldur H. Þráinsson", "calls": ["TF3TR", "TF3TRT"], "src": "V-299"},

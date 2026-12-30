@@ -138,7 +138,7 @@
    "tags": ["stjórnarfundur", "QSL", "IOTA", "endurvarpar", "6 m", "námskeið"],
    "pdf_page_start": 5, "pdf_page_end": 6, "printed_page_start": 5,
    "confidence": "high",
-   "notes": "Fyrsta fundargerðin rituð af TF3AOT, hinar tvær af TF3VST. Í fundargerð 1. apríl stendur að fundi hafi verið slitið kl. 11:00 (líklega 23:00). Smáauglýsing TF5BW (MFJ 1278B) á bls. 6 ekki skráð sérstaklega."
+   "notes": "Fyrsta fundargerðin rituð af TF3AOT, hinar tvær af TF3VST. Í fundargerð 1. apríl stendur að fundi hafi verið slitið kl. 11:00 (líklega 23:00). Smáauglýsing TF5BW (MFJ 1278B) á bls. 6 ekki skráð sérstaklega. Staðfest af TF3JB 30.12.2026 (V-166): endurvarpanefndin starfaði óformlega."
   },
   {
    "title": "Félagatal ÍRA 1998",
@@ -447,7 +447,7 @@
    "title_inferred": false,
    "type": "reglur",
    "summary": "Þýtt svar Fredericks O. Maia, W5YI, úr lesendabréfadálki CQ (des. 1997) um baráttuna fyrir afnámi morsekunnáttu sem skilyrðis fyrir amatörleyfi: tillaga Nýja-Sjálands á WRC-95, afstaða IARU og ARRL, afnám morse á sjó (GMDSS) og spá um ákvörðun á WRC-99.",
-   "authors": [{"name": "Frederick O. Maia", "callsign": "W5YI", "role": "höfundur"}],
+   "authors": [{"name": "Frederick O. Maia", "callsign": "W5YI", "role": "höfundur"}, {"name": "Haraldur Þórðarson", "callsign": "TF3HP", "role": "þýðandi"}],
    "mentioned": [
     {"name": "Óskar Sverrisson", "callsign": "TF3DC"},
     {"name": "Haraldur Þórðarson", "callsign": "TF3HP"}
@@ -456,7 +456,7 @@
    "tags": ["morse", "CW", "WRC-99", "IARU", "reglugerð", "leyfi"],
    "pdf_page_start": 15, "pdf_page_end": 15, "printed_page_start": 15,
    "confidence": "high",
-   "notes": "Greinin heldur áfram á bls. 6 („Verður hætt við frh.“). TF3HP skrifar inngang; greinina fékk hann frá TF3DC."
+   "notes": "Greinin heldur áfram á bls. 6 („Verður hætt við frh.“). TF3HP skrifar inngang; greinina fékk hann frá TF3DC. Staðfest af TF3JB 30.12.2026 (V-171): TF3HP þýddi greinina."
   },
   {
    "title": "Amatörradíósafn",

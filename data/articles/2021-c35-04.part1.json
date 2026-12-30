@@ -372,7 +372,7 @@
  "authors": [{"name": "Jónas Bjarnason", "callsign": "TF3JB", "role": "höfundur"}],
  "mentioned": [{"name": "Andrea", "callsign": "IK0PUL"}, {"name": "Oddur Helgason", "callsign": null}],
  "callsigns": ["TF3JB", "IK0PUL"], "tags": ["gestir", "Skeljanes", "QSL", "DXCC"],
- "pdf_page_start": 19, "pdf_page_end": 20, "printed_page_start": 19, "confidence": "high", "notes": ""},
+ "pdf_page_start": 19, "pdf_page_end": 20, "printed_page_start": 19, "confidence": "high", "notes": "Staðfest af TF3JB 30.12.2026 (V-1118): 17. ágúst var þriðjudagur; „mánudaginn“ er prentvilla."},
 {"title": "Fundur stjórnar og prófnefndar 17. ágúst", "title_inferred": false, "type": "námskeið",
  "summary": "Á síðari fundi stjórnar ÍRA og prófnefndar 17. ágúst 2021 voru stærstu undirbúningsatriði fyrir netnámskeið í október til desember afgreidd. Eftir var að velja milli Zoom, Microsoft Teams og Google Meet og menn voru sammála um að uppfæra þyrfti námsefnið.",
  "authors": [{"name": "Jónas Bjarnason", "callsign": "TF3JB", "role": "höfundur"}],

@@ -197,13 +197,13 @@
         {"name": "Joseph H. Taylor, Jr.", "callsign": "K1JT"},
         {"name": "Bjarni Sverrisson", "callsign": "TF3GB"}
       ],
-      "callsigns": ["TF3JB", "VK9NK", "DP1POL", "K1JT", "TF3GB", "4O4T", "E74UK", "EW6AS", "GJ0KYZ", "HB9CIC", "LX1HD", "OK2AP", "PC2J", "SV5DKL", "R1BDX", "IK2RLM", "9A1KG", "EA2DT", "F6DYY", "GM1OXB", "HB9LCW", "LY2SL", "OM8LA", "S52D", "SY9CGZ", "UA2FBN", "ZB2IF", "CT1APP", "EA6Y", "G1MHU", "MU0FAL", "IK8HIS", "LZ1LZ", "ON5JT", "SM7SPG", "T77C", "YO7CJB", "CU2DX", "EI2GLB", "GD3YUM", "MW0CRI", "IS0YHV", "OE3GCU", "OY1R", "SP9BGS", "YT3H", "DG2GTG", "ES2HV", "MI0JZZ", "HA0NAR", "LA1CO", "OH1NDA", "OZ1HFG", "SV1CNS", "TK4LS", "Z35T", "CO8LY", "J79WTA", "TI2CC", "HU1DL", "TO7D", "AI4FR", "V31MA", "FM5AN", "KL7J", "V47JA", "HI8DL", "NP3V", "VE2BR", "J69DS", "XP3A", "KM3T", "4J3DJ", "A45XR", "TA2XX", "4L1R", "BH1TSU", "UK9AX", "4Z5ML", "7Z1OO", "UN7LZ", "5B60AIF", "JH3EDG", "9K2HQ", "OD5ZZ", "5T5PA", "EA8W", "7X0AD", "TU5PCT", "9G2HO", "ZS1J", "C5FUD", "CN8KG", "9Z4Y", "PZ5RA", "CE2SV", "YV1SW", "LU8EDA", "ZP9MCE", "EA7TN", "PY4EP"],
+      "callsigns": ["TF3JB", "VK9NK", "DP1POL", "K1JT", "TF3GB", "4O4T", "E74UK", "EW6AS", "GJ0KYZ", "HB9CIC", "LX1HD", "OK2AP", "PC2J", "SV5DKL", "R1BDX", "IK2RLM", "9A1KG", "EA2DT", "F6DYY", "GM1OXB", "HB9LCW", "LY2SL", "OM8LA", "S52D", "SY9CGZ", "UA2FBN", "ZB2IF", "CT1APP", "EA6Y", "G1MHU", "MU0FAL", "IK8HIS", "LZ1LZ", "ON5JT", "SM7SPG", "T77C", "YO7CJB", "CU2DX", "EI2GLB", "GD3YUM", "MW0CRI", "IS0YHV", "OE3GCU", "OY1R", "SP9BGS", "YT3H", "DG2GTG", "ES2HV", "MI0JZZ", "HA0NAR", "LA1CO", "OH1NDA", "OZ1HFG", "SV1CNS", "TK4LS", "Z35T", "CO8LY", "J79WTA", "TI2CC", "HU1DL", "TO7D", "AI4FR", "V31MA", "FM5AN", "KL7J", "V47JA", "HI8DL", "NP3V", "VE2BR", "J69DS", "XP3A", "KM3T", "4J3DJ", "A45XR", "TA2XX", "4L1R", "BH1TSU", "UK9AX", "4Z5ML", "7Z1OO", "UN7LZ", "5B60AIF", "JH3EDG", "9K2HQ", "OD5ZZ", "5T5PA", "EA8W", "7X0AD", "TU5PCT", "9G2HO", "ZS1J", "C5FUD", "CN8KG", "9Z4Y", "PZ5RA", "CE2SV", "YV1SW", "LU8EDA", "ZP9MCE", "EA7TN", "PY4EP", "4S7AB"],
       "tags": ["DXCC", "FT8", "bílloftnet", "Hamstick", "17 m", "30 m", "CQ svæði", "WSJT-X"],
       "pdf_page_start": 43,
       "pdf_page_end": 45,
       "printed_page_start": 43,
       "confidence": "high",
-      "notes": "Kallmerki stöðva í töflunum eru aðeins í „callsigns“. Fjögur þeirra voru prentuð með landsforskeyti: ZA/IK2RLM, HBØ/HB9LCW, VP5/KM3T og OA4/EA7TN."
+      "notes": "Kallmerki stöðva í töflunum eru aðeins í „callsigns“. Fjögur þeirra voru prentuð með landsforskeyti: ZA/IK2RLM, HBØ/HB9LCW, VP5/KM3T og OA4/EA7TN. Staðfest af TF3JB 30.12.2026 (V-993): 4S7AB vantar í prentaða listann. (4S7 er Srí Lanka, en talningin í blaðinu stemmir ekki í Evrópulistanum.)"
     },
     {
       "title": "Fyrirspurn frá DL2OM um veðrahvolfssambönd frá Íslandi á 144 MHz",

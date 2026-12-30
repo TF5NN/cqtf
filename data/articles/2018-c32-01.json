@@ -28,7 +28,7 @@
     {"name": "Jóhannes Hermannsson", "callsign": "TF3NE", "role": "meðstjórnandi", "role_text": "meðstjórnandi", "year": 2017, "year_end": 2018, "source": "aðalfundur", "page": 33},
     {"name": "Hrafnkell Sigurðsson", "callsign": "TF8KY", "role": "varamaður", "role_text": "varamaður", "year": 2017, "year_end": 2018, "source": "aðalfundur", "page": 33},
     {"name": "Egill Ibsen", "callsign": "TF3EO", "role": "varamaður", "role_text": "varamaður", "year": 2017, "year_end": 2018, "source": "aðalfundur", "page": 33},
-    {"name": "Óskar Sverrisson", "callsign": "TF3DC", "role": "stöðvarstjóri", "role_text": "sá um að halda stöð félagsins í loftinu", "year": 2017, "year_end": 2018, "source": "aðalfundur", "page": 33},
+    {"name": "Óskar Sverrisson", "callsign": "TF3DC", "role": "annað", "role_text": "sá um að halda stöð félagsins í loftinu (ekki formlega skipaður stöðvarstjóri)", "year": 2017, "year_end": 2018, "source": "aðalfundur", "page": 33},
     {"name": "Sæmundur Þorsteinsson", "callsign": "TF3UA", "role": "annað", "role_text": "formaður EMC-nefndar", "year": 2018, "year_end": null, "source": "aðalfundur", "page": 31},
     {"name": "Yngvi Harðarson", "callsign": "TF3Y", "role": "endurskoðandi", "role_text": "skoðunarmaður reikninga", "year": 2018, "year_end": null, "source": "aðalfundur", "page": 32},
     {"name": "Haukur Konráðsson", "callsign": "TF3HK", "role": "endurskoðandi", "role_text": "skoðunarmaður reikninga", "year": 2018, "year_end": null, "source": "aðalfundur", "page": 32},
@@ -588,7 +588,7 @@
       "pdf_page_end": 34,
       "printed_page_start": 33,
       "confidence": "high",
-      "notes": ""
+      "notes": "Staðfest af TF3JB 30.12.2026 (V-763): TF3DC var ekki formlega skipaður stöðvarstjóri TF3IRA."
     },
     {
       "title": "Kallmerki sem skráningarmerki á bílinn",

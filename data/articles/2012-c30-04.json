@@ -661,7 +661,7 @@
       "title": "Vita- og vitaskipahelgin 2012",
       "title_inferred": false,
       "type": "frásögn",
-      "summary": "Um 30 félagsmenn komu á vitahelgina við Garðskagavita 18.–19. ágúst 2012 í einmuna veðurblíðu. TF8IRA var starfrækt úr samkomutjaldi félagsins, mest á þremur stöðvum samtímis, og náðust tæplega 400 sambönd. Færanleg fjarskiptastöð TF3ML vakti mesta athygli. Sagt er frá undirbúningi, veitingum og gestum.",
+      "summary": "Um 30 félagsmenn komu á vitahelgina við Garðskagavita 18.–19. ágúst 2012 í einmuna veðurblíðu. TF8IRA var starfrækt úr samkomutjaldi félagsins, mest á þremur stöðvum samtímis, og náðust um 300 sambönd. Færanleg fjarskiptastöð TF3ML vakti mesta athygli. Sagt er frá undirbúningi, veitingum og gestum.",
       "authors": [{"name": "Jónas Bjarnason", "callsign": "TF3JB", "role": "höfundur"}],
       "mentioned": [
         {"name": "Ólafur B. Ólafsson", "callsign": "TF3ML"}, {"name": "Stefán Arndal", "callsign": "TF3SA"}, {"name": "Guðmundur Ingi Hjálmtýsson", "callsign": "TF3IG"}, {"name": "Gógó", "callsign": null},
@@ -673,7 +673,7 @@
       ],
       "callsigns": ["TF3JB", "TF8IRA", "TF3ML", "TF3SA", "TF3IG", "TF1JI", "TF3AO", "TF3HP", "TF3FIN", "TF3JA", "TF3-033", "TF3TNT", "TF3WO", "TF8GX", "TF8FP", "TF3-035", "TF3ARI", "TF3XON", "TF2MSN", "TF3MSN", "TF8SM", "TF8PB"],
       "tags": ["vitahelgi", "Garðskagi", "CW", "PSK31", "20 m", "17 m", "loftnet"],
-      "pdf_page_start": 22, "pdf_page_end": 24, "printed_page_start": 22, "confidence": "high", "notes": "Ljósmyndir eru einnig eftir höfund."
+      "pdf_page_start": 22, "pdf_page_end": 24, "printed_page_start": 22, "confidence": "high", "notes": "Ljósmyndir eru einnig eftir höfund. Staðfest af TF3JB 30.12.2026 (V-705): um 300 sambönd er rétt; „tæplega 400“ var ágiskun áður en talið var í dagbókinni."
     },
     {
       "title": "SYLRA ferð til Porvoo í Finnlandi 2011",

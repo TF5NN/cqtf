@@ -239,7 +239,7 @@
  "mentioned": [{"name": "Erling Guðnason", "callsign": "TF3E"}, {"name": "Stefán Sæmundsson", "callsign": null}, {"name": "Kristján Benediktsson", "callsign": "TF3KB"}, {"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX"}, {"name": "Ingi", "callsign": "TF3IG"}, {"name": "Sigurður Smári Hreinsson", "callsign": "TF8SM"}, {"name": "Jón", "callsign": "TF3ZA"}],
  "callsigns": ["TF1AM", "TF3E", "TF3EET", "TF3EE", "TF3KB", "TF3DX", "TF3IG", "TF8SM", "TF3ZA"],
  "tags": ["viðtal", "QO-100", "gervitungl", "CB", "Kenwood", "fjarskiptaaðstaða"],
- "pdf_page_start": 56, "pdf_page_end": 57, "printed_page_start": 56, "confidence": "high", "notes": "Jón TF3ZA er sonur Erlings. „Villi TF3DX“ og „Smári TF8SM“ eru fyllt út með fullum nöfnum úr sama blaði."},
+ "pdf_page_start": 56, "pdf_page_end": 57, "printed_page_start": 56, "confidence": "high", "notes": "Jón TF3ZA er sonur Erlings. „Villi TF3DX“ og „Smári TF8SM“ eru fyllt út með fullum nöfnum úr sama blaði. Staðfest af TF3JB 30.12.2026 (V-1295): Stefán Sæmundsson er ekki TF3SE heldur alnafni."},
 {"title": "Endurvarpar, stafvarpar og radíóvitar", "title_inferred": false, "type": "tækni",
  "summary": "Tafla yfir FM og DSTAR endurvarpa, stafvarpa og radíóvita starfsárið 2023/24 með tíðnum, tónum, staðsetningu, kallmerkjum, hnitum og eigendum. Í rekstri eru sex FM endurvarpar á VHF, tveir endurvarpar á UHF og níu stafvarpar eða internetgáttir.",
  "authors": [],

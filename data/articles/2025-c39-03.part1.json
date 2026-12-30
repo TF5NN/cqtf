@@ -392,7 +392,7 @@
  "summary": "Bandið opnaðist á 6 metrum 6. júní og náðu TF-stöðvar sambandi við stöðvar í 1.400–4.000 km fjarlægð. Fyrr í vikunni náðust sambönd við Suður-Ameríku, m.a. LW2EDM við Buenos Aires í nær 12.000 km fjarlægð. Um 20 TF-kallmerki hafa heyrst á bandinu, öll á FT8.",
  "authors": [], "mentioned": [{"name": null, "callsign": "EA7BD"}, {"name": null, "callsign": "LW2EDM"}],
  "callsigns": ["EA7BD", "LW2EDM"], "tags": ["6 m", "skilyrði", "FT8", "DX", "Suður-Ameríka"],
- "pdf_page_start": 20, "pdf_page_end": 20, "printed_page_start": 20, "confidence": "high", "notes": ""},
+ "pdf_page_start": 20, "pdf_page_end": 20, "printed_page_start": 20, "confidence": "high", "notes": "Staðfest af TF3JB 30.12.2026 (V-1481): 6. júní var föstudagur; „laugardaginn“ er prentvilla."},
 {"title": "Refaveiðar að fara í gang", "title_inferred": false, "type": "félagsstarf",
  "summary": "Gunnar B. Guðlaugsson hefur smíðað refasendi á UHF og ætlar að gera tilraunir með refaveiðar í sumar eftir langt hlé. Fyrstu refaveiðar ÍRA voru í október 1964 á 80 metrum. Bent er á grein Vilhjálms Þórs Kjartanssonar um refaveiðar í 1. tbl. CQ TF 1964.",
  "authors": [], "mentioned": [{"name": "Gunnar B. Guðlaugsson", "callsign": "TF5NN"}, {"name": "Vilhjálmur Þór Kjartansson", "callsign": "TF3DX"}],

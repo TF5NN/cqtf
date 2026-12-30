@@ -299,7 +299,7 @@
  "mentioned": [{"name": "Ólafur B. Ólafsson", "callsign": "TF3ML"}, {"name": "Óðinn Þór Hallgrímsson", "callsign": "TF2MSN"}, {"name": "Ólafur Örn Ólafsson", "callsign": "TF1OL"}, {"name": "Sigmundur Karlsson", "callsign": "TF3VE"}, {"name": "Björn Þór Sigurðsson", "callsign": "TF8TY"}],
  "callsigns": ["TF8KY", "TF3JB", "TF3ML", "TF2MSN", "TF1OL", "TF3VE", "TF8TY"],
  "tags": ["páskaleikar", "keppni", "reitakerfi", "leikjasíða", "VHF", "UHF"],
- "pdf_page_start": 9, "pdf_page_end": 11, "printed_page_start": 9, "confidence": "high", "notes": "Dagbókarliðir 4., 11. og 14. apríl. Heildarúrslit eru í grein á bls. 19–20."},
+ "pdf_page_start": 9, "pdf_page_end": 11, "printed_page_start": 9, "confidence": "high", "notes": "Dagbókarliðir 4., 11. og 14. apríl. Heildarúrslit eru í grein á bls. 19–20. Staðfest af TF3JB 30.12.2026 (V-981): 15 stöðvar tóku þátt en 16 voru skráðar."},
 {"title": "Ágæt skilyrði", "title_inferred": false, "type": "dx",
  "summary": "Ágæt skilyrði voru á 80 metrum um páskana 2020 og mikil virkni á innanlandstíðninni 3637 kHz, einkum á tali um helgar fyrir hádegi. Taldar eru upp stöðvar víða um land sem voru virkar 4. og 5. apríl.",
  "authors": [{"name": "Jónas Bjarnason", "callsign": "TF3JB", "role": "höfundur"}],

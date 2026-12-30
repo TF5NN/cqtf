@@ -464,14 +464,28 @@
       "type": "félagsstarf",
       "summary": "Myndasíður frá formlegri opnun nýs sjakks félagsstöðvarinnar TF3IRA í Skeljanesi 22. janúar 2009: gestir og nýja stöðvaraðstaðan.",
       "authors": [{"name": "Þór Þórisson", "callsign": "TF3GW", "role": "ljósmyndir"}],
-      "mentioned": [],
-      "callsigns": ["TF3GW", "TF3IRA"],
+      "mentioned": [
+        {"name": "Halldór Christensen", "callsign": "TF3GCN"},
+        {"name": "Stefán Arndal", "callsign": "TF3SA"},
+        {"name": "Ársæll Óskarsson", "callsign": "TF3AO"},
+        {"name": "Guðmundur Sveinsson", "callsign": "TF3SG"},
+        {"name": "Yngvi Harðarson", "callsign": "TF3Y"},
+        {"name": "Hrafnkell Eiríksson", "callsign": "TF3HR"},
+        {"name": "Jón Gunnar Harðarson", "callsign": "TF3PPN"},
+        {"name": "Sveinn Bragi Sveinsson", "callsign": "TF3SNN"},
+        {"name": "Haraldur Þórðarson", "callsign": "TF3HP"},
+        {"name": "Bjarni Sverrisson", "callsign": "TF3GB"},
+        {"name": "Málfríður Haraldsdóttir", "callsign": "TF3FHT"},
+        {"name": "Guðmundur Ingi Hjálmtýsson", "callsign": "TF3IGN"},
+        {"name": "Gísli G. Ófeigsson", "callsign": "TF3G"}
+      ],
+      "callsigns": ["TF3GW", "TF3IRA", "TF3GCN", "TF3SA", "TF3AO", "TF3SG", "TF3Y", "TF3HR", "TF3PPN", "TF3SNN", "TF3HP", "TF3GB", "TF3FHT", "TF3IGN", "TF3G"],
       "tags": ["félagsaðstaða", "Skeljanes", "félagsstöð", "myndir"],
       "pdf_page_start": 40,
       "pdf_page_end": 41,
       "printed_page_start": 40,
       "confidence": "high",
-      "notes": "Myndir án myndatexta; bls. 41 hefur ekkert textalag (skoðuð sem mynd)."
+      "notes": "Myndir án myndatexta; bls. 41 hefur ekkert textalag (skoðuð sem mynd). Staðfest af TF3JB 30.12.2026 (V-470), á myndunum: (1) TF3GCN og TF3SA; (2) TF3AO; (3) RF magnari; (4) TF3SG og TF3Y; (5) TF3HR, TF3PPN og TF3SNN; (6) TF3HP og TF3SA; (7) TF3GB; (8) TF3FHT; (9) TF3IG (líklega Guðmundur Ingi, þá TF3IGN); (10) TF3G; (11) TF3AO og TF3SNN; (12) TF3SNN."
     },
     {
       "title": "Fundargerðir stjórnar ÍRA",

@@ -302,7 +302,7 @@
      "authors": [{"name": "Jónas Bjarnason", "callsign": "TF3JB", "role": "höfundur"}],
      "mentioned": [{"name": "Jón G. Guðmundsson", "callsign": "TF3LM"}, {"name": "Ari Þórólfur Jóhannesson", "callsign": "TF1A"}, {"name": "Heimir Konráðsson", "callsign": "TF1EIN"}, {"name": "Óskar Sverrisson", "callsign": "TF3DC"}, {"name": "Sigurður Óskar Óskarsson", "callsign": "TF2WIN"}, {"name": "Arnþór Wilhelm Sigurðsson", "callsign": "TF3AWS"}],
      "callsigns": ["TF3JB", "TF3LM", "TF1A", "TF1EIN", "TF3DC", "TF2WIN", "TF3AWS"], "tags": ["erindi", "handstöðvar", "mælingar", "yfirsveiflur", "VHF", "UHF"],
-     "pdf_page_start": 12, "pdf_page_end": 12, "printed_page_start": 12, "confidence": "high", "notes": "Grein TF3LM um mælingarnar er á bls. 34–36."},
+     "pdf_page_start": 12, "pdf_page_end": 12, "printed_page_start": 12, "confidence": "high", "notes": "Grein TF3LM um mælingarnar er á bls. 34–36. Staðfest af TF3JB 30.12.2026 (V-833): prófaðar voru 10 handstöðvar og 2 bílstöðvar; talan 19 er prentvilla."},
     {"title": "CQ WW SSB keppnin", "title_inferred": false, "type": "keppnir",
      "summary": "Bráðabirgðaniðurstöður níu íslenskra kallmerkja í SSB hluta CQ WW DX keppninnar 27.–28. október 2018. TF2R (TF2LL og TF3AO) fékk 2.942.304 stig í fleirmenningsflokki, TF1AM 312.198 stig í einmenningsflokki og TF3T varð í 22. sæti í heiminum á 80 metrum.",
      "authors": [{"name": "Jónas Bjarnason", "callsign": "TF3JB", "role": "höfundur"}],

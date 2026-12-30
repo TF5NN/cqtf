@@ -401,10 +401,10 @@
  "callsigns": ["ZL2IFB", "G4IFB"], "tags": ["FT8", "LoTW", "leiðbeiningar"],
  "pdf_page_start": 28, "pdf_page_end": 28, "printed_page_start": 28, "confidence": "high", "notes": ""},
 {"title": "VHF/UHF leikar 2020", "title_inferred": false, "type": "keppnir",
- "summary": "Úrslit VHF/UHF leikanna 10.–12. júlí 2020. Virkar stöðvar voru 17 og samböndin 355. Ólafur Björn Ólafsson TF3ML sigraði með 62.628 stig, næstir urðu TF1OL og TF1JI. TF3ML og TF1JI settu Íslandsmet á 23 cm, 155 km á SSB. Lengstu sambönd eru talin upp eftir böndum.",
+ "summary": "Úrslit VHF/UHF leikanna 10.–12. júlí 2020. Virkar stöðvar voru 16 og samböndin 355. Ólafur Björn Ólafsson TF3ML sigraði með 62.628 stig, næstir urðu TF1OL og TF1JI. TF3ML og TF1JI settu Íslandsmet á 23 cm, 155 km á SSB. Lengstu sambönd eru talin upp eftir böndum.",
  "authors": [{"name": "Hrafnkell Sigurðsson", "callsign": "TF8KY", "role": "höfundur"}],
  "mentioned": [{"name": "Ólafur Björn Ólafsson", "callsign": "TF3ML"}, {"name": "Ólafur Örn Ólafsson", "callsign": "TF1OL"}, {"name": "Jón Ingvar Óskarsson", "callsign": "TF1JI"}, {"name": "Óðinn Þór Hallgrímsson", "callsign": "TF2MSN"}, {"name": "Eiður Magnússon", "callsign": "TF1EM"}, {"name": "Sigmundur Karlsson", "callsign": "TF3VE"}, {"name": "Björn Þór Hrafnkelsson", "callsign": "TF8TY"}, {"name": "Jón G. Guðmundsson", "callsign": "TF3LM"}, {"name": "Heimir Konráðsson", "callsign": "TF1EIN"}, {"name": "Lárus Baldursson", "callsign": "TF3LB"}, {"name": "Wilhelm Sigurðsson", "callsign": "TF3AWS"}, {"name": "Mathías Hagvaag", "callsign": "TF3MH"}, {"name": "Valtýr Einarsson", "callsign": "TF3VG"}, {"name": "Georg Kulp", "callsign": "TF3GZ"}, {"name": "Jónas Bjarnason", "callsign": "TF3JB"}, {"name": "Jón Þ. Jónsson", "callsign": "TF3JA"}, {"name": "Garðar Valberg Sveinsson", "callsign": "TF8YY"}],
  "callsigns": ["TF8KY", "TF3ML", "TF1OL", "TF1JI", "TF2MSN", "TF1EM", "TF3VE", "TF8TY", "TF3LM", "TF1EIN", "TF3LB", "TF3IRA", "TF3AWS", "TF3MH", "TF3VG", "TF3GZ", "TF3JB", "TF3JA", "TF8YY"], "tags": ["VHF/UHF leikar", "keppni", "úrslit", "Íslandsmet", "23 cm", "2 m", "70 cm"],
- "pdf_page_start": 29, "pdf_page_end": 31, "printed_page_start": 29, "confidence": "high", "notes": "Úrslitatafla á bls. 30 og myndir á bls. 31."}
+ "pdf_page_start": 29, "pdf_page_end": 31, "printed_page_start": 29, "confidence": "high", "notes": "Úrslitatafla á bls. 30 og myndir á bls. 31. Staðfest af TF3JB 30.12.2026 (V-1014): 16 stöðvar voru virkar en 17 voru skráðar til leiks; í blaðinu stendur 17."}
 ]
 }

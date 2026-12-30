@@ -75,6 +75,8 @@ point has a permanent ID (`V-001`, …) that never changes or gets reused.
   by `scripts/apply_svor_2026_12_14.py` (notes say "Samkvæmt AI-rannsókn … (óstaðfest af ÍRA)").
 - Answers from Jónas Bjarnason, TF3JB (formaður ÍRA), 2026-12-14: `data/svor/2026-12-14-TF3JB.txt`; the
   edits are marked "Staðfest af TF3JB" in the article notes.
+- His second round, 2026-12-30: `data/svor/2026-12-30-TF3JB.txt`, all 81 points then open (68 resolved, 13 left open),
+  applied by `scripts/apply_svor_2026_12_30.py`; notes say "Staðfest af TF3JB 30.12.2026".
 - The questions page has a "Sýna afgreidd" toggle that shows resolved points with the question, the answer
   and its source, plus a comment box so the club can confirm or correct the answer.
 

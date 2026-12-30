@@ -131,15 +131,15 @@
       "title_inferred": false,
       "type": "félagsstarf",
       "summary": "Stjórn ÍRA sæmdi Bjarna Sverrisson TF3GB silfurmerki félagsins fyrir áratuga störf, en hann hefur setið í stjórn í yfir 20 ár og verið QSL-stjóri um árabil. Merkið var afhent á fimmtudagsfundi 1. júlí 2006.",
-      "authors": [],
+      "authors": [{"name": "Hrafnkell Eiríksson", "callsign": "TF3HR", "role": "höfundur"}],
       "mentioned": [{"name": "Bjarni Sverrisson", "callsign": "TF3GB"}],
-      "callsigns": ["TF3GB"],
+      "callsigns": ["TF3GB", "TF3HR"],
       "tags": ["silfurmerki", "viðurkenning", "QSL"],
       "pdf_page_start": 9,
       "pdf_page_end": 9,
       "printed_page_start": 9,
       "confidence": "high",
-      "notes": ""
+      "notes": "Staðfest af TF3JB 30.12.2026 (V-384): höfundur er TF3HR; greinin er óundirrituð."
     },
     {
       "title": "Ný stjórn Í.R.A.",

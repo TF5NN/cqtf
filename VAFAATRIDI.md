@@ -2,7 +2,7 @@
 
 Hér er haldið utan um það sem kom upp við skráningu blaðanna og þarf að skoða: ólæsilegar síður, ósamræmi í blöðunum, ágiskanir um höfunda eða kallmerki, og leiðréttingar sem voru gerðar. Hvert atriði hefur fast auðkenni (t.d. **V-012**) sem breytist aldrei. Vísið í það þegar svarað er, t.d. „V-012: rétt kallmerki er TF3ATT“.
 
-Uppfært 2026-12-30. **79** atriði þarfnast upplýsinga, **0** koma úr samanburði milli blaða, **0** eru líklega nýr leyfisflokkur, **2** leiðréttingar bíða staðfestingar og **1577** eru afgreidd.
+Uppfært 2026-12-30. **13** atriði þarfnast upplýsinga, **0** koma úr samanburði milli blaða, **0** eru líklega nýr leyfisflokkur, **0** leiðréttingar bíða staðfestingar og **1645** eru afgreidd.
 
 Hlekkirnir opna PDF-skjalið á vef ÍRA á réttri síðu.
 
@@ -14,19 +14,20 @@ Hlekkirnir opna PDF-skjalið á vef ÍRA á réttri síðu.
 ### Útvarpstíðindi – 9. árg. 1946, 19. tbl
 
 - **V-585** · *óvíst* · [bls. 444](https://timarit.is/page/5214138)  
-  Greinin „Ég hitti einn vin úr loftinu“ er undirrituð „6H6“ (heiti á útvarpslampa). Hver skrifaði hana? Líklega sami félagsmaður og heimsótti félögin í Bretlandi, Danmörku og Noregi (sbr. 18. tbl. 1946).
+  Greinin „Ég hitti einn vin úr loftinu“ er undirrituð „6H6“ (heiti á útvarpslampa). Hver skrifaði hana? Líklega sami félagsmaður og heimsótti félögin í Bretlandi, Danmörku og Noregi (sbr. 18. tbl. 1946).  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Veit ekki.
 
 ### Útvarpstíðindi – 10. árg. 1947, 1. tbl
 
-- **V-586** · *óvíst* · [bls. 10](https://timarit.is/page/5214232)  
-  Magnús Magnússon í fræðslunefnd 1946: er hann sami maður og Magnús Magnússon TF7MC? Hér skráður án kallmerkis.
 - **V-589** · *annað* · [bls. 10](https://timarit.is/page/5214232)  
-  Hverjir í fyrstu stjórninni 1946 fengu síðar kallmerki, og hver? Einar Pálsson fékk TF3EA 1947; hinir eru skráðir án kallmerkis.
+  Hverjir í fyrstu stjórninni 1946 fengu síðar kallmerki, og hver? Einar Pálsson fékk TF3EA 1947; hinir eru skráðir án kallmerkis.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Veit ekki.
 
 ### Útvarpstíðindi – 10. árg. 1947, 8. tbl
 
 - **V-595** · *annað* · [bls. 176](https://timarit.is/page/5214398)  
-  Hverjir kenndu á námskeiðinu vorið 1947 (sbr. 9. tbl. 1947, þar sem einn kennarinn var fjarverandi)? Aðeins Ingólfur Matthíasson er nefndur.
+  Hverjir kenndu á námskeiðinu vorið 1947 (sbr. 9. tbl. 1947, þar sem einn kennarinn var fjarverandi)? Aðeins Ingólfur Matthíasson er nefndur.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Veit ekki.
 
 ### CQ TF de IRA – 18. árg. 1983, 1. tbl
 
@@ -40,292 +41,50 @@ Hlekkirnir opna PDF-skjalið á vef ÍRA á réttri síðu.
   „Kallbók“ er skráð með litla vissu. Bls. 5 er ljósrit af TF-hluta kallbókarinnar 1992 (um 150 kallmerki með nöfnum og heimilisföngum) en skönnunin er svo gróf að hvorki nöfn né kallmerki verða lesin með vissu; listinn er því ekki skráður. Þarfnast handvirkrar yfirferðar eða betra eintaks.  
   **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (14.12.2026)):** Já, þetta er ólæsilegt. Spurning hvort má finna þetta á netinu. Ég er tlbúinn að rýna í listann...bara ekki í dag... Rétt eins og skráð er.
 
-### CQ TF – 16. árg. 1998, 1. tbl
-
-- **V-158** · *óvíst* · [bls. 3](https://www.ira.is/wp-content/uploads/2021/07/1998_01tbl.pdf#page=3)  
-  Í fundargerð 10. desember 1997 segist TF3AOT hafa tekið að sér starf "Beacon Coordinator" fyrir Ísland að beiðni IARU Region 1; ekki skráð sem embætti ÍRA. Á það heima í embættaskrá?
-
-### CQ TF – 16. árg. 1998, 2. tbl
-
-- **V-166** · *óvíst* · [bls. 5](https://www.ira.is/wp-content/uploads/2021/07/1998_02tbl.pdf#page=5)  
-  Stjórnarfundur 4. 3. 1998: TF3GW, TF3LJ og TF3HKT skulu skipaðir í endurvarpanefnd „séu þeir fáanlegir“; skráðir sem nefndarmenn 1998 en óvíst hvort þeir tóku sætið.
-- **V-171** · *óvíst* · [bls. 15](https://www.ira.is/wp-content/uploads/2021/07/1998_02tbl.pdf#page=15)  
-  Verður hætt við CW: greinin er þýdd úr CQ en þýðandi ekki nefndur; TF3HP skrifar innganginn og er líklega þýðandinn, en hann er aðeins skráður sem nefndur.
-
-### CQ TF – 16. árg. 1998, 4. tbl
-
-- **V-176** · *óvíst* · [bls. 13](https://www.ira.is/wp-content/uploads/2021/07/1998_04tbl.pdf#page=13)  
-  Greinin „Heimsókn hjá TF3EA“ er úr norska Amatørradio 1971 eftir LA7PC; eftirmálinn er undirritaður LA0BX (TF5SJ). Ekki er tekið fram hver þýddi greinina – var það LA0BX?
-
-### CQ TF – 17. árg. 1999, 1. tbl
-
-- **V-184** · *annað* · [bls. 8](https://www.ira.is/wp-content/uploads/2016/10/cqtf_17arg_1999_01tbl.pdf#page=8)  
-  Greinin „Loftnetið“ (bls. 8–9) er þýtt aprílgabb eftir Joe Speroni, AH0A, dagsett 1. apríl 1997; þýðandi er ekki nefndur.
-
 ### CQ TF – 17. árg. 1999, 3. tbl
 
 - **V-209** · *óvíst* · [bls. 4](https://www.ira.is/wp-content/uploads/2016/10/cqtf_17arg_1999_03tbl.pdf#page=4)  
-  Minningargreinin um Jón Sigurðsson TF3JS segir hann hafa verið kjörinn endurskoðandi ÍRA „fljótlega eftir inngöngu“ (1964) en ártalið er ekki gefið; það embætti er því ekki skráð. Hvaða ár var hann endurskoðandi?
-
-### CQ TF – 18. árg. 2000, 5. tbl
-
-- **V-243** · *óvíst* · [bls. 4](https://www.ira.is/wp-content/uploads/2016/10/cqtf_18arg_2000_05tbl.pdf#page=4)  
-  Fundargerð 2.11.2000: TF3AO, TF3LA og TF3LFT „hafa verið beðnir um að ganga í“ undirbúningsnefnd NRAU-formannafundar „og er ekki annað vitað en að svo verði“. Skráðir sem nefndarmenn; gengu þeir í nefndina?
-
-### CQ TF – 22. árg. 2004, 1. tbl
-
-- **V-325** · *óvíst* · [bls. 7](https://www.ira.is/wp-content/uploads/2016/10/cqtf_22arg_2004_01tbl.pdf#page=7)  
-  Turninn: gamansagan er eftir Andy Clark WA4PRF og undirrituð „73, de TF3VS“; TF3VS er skráður sem þýðandi en það er ekki sagt berum orðum.
-- **V-327** · *annað* · [bls. 16](https://www.ira.is/wp-content/uploads/2016/10/cqtf_22arg_2004_01tbl.pdf#page=16)  
-  Frá skemmtikvöldi ÍRA 24.01.04: myndasíða án myndatexta, enginn er nafngreindur. Geta félagar nafngreint fólkið á myndunum?
-
-### CQ TF – 23. árg. 2005, 1. tbl
-
-- **V-347** · *ósamræmi* · [bls. 7](https://www.ira.is/wp-content/uploads/2016/10/cqtf_23arg_2005_01tbl.pdf#page=7)  
-  Í greininni um Eggert Steinsen TF3AS segir að tillagan um heiðursfélaga hafi verið samþykkt á stjórnarfundi 03.01.2005, en í fundargerðinni (bls. 4) er fundurinn dagsettur 04.01.'05. Hvor dagsetningin er rétt?
-
-### CQ TF – 24. árg. 2006, 3. tbl
-
-- **V-384** · *óvíst* · [bls. 9](https://www.ira.is/wp-content/uploads/2016/10/cqtf_24arg_2006_03tbl.pdf#page=9)  
-  Greinin „TF3GB heiðraður“ er óundirrituð og stendur við hlið greinar Hrafnkels Eiríkssonar TF3HR um nýja stjórn; ekki ljóst hvort hann skrifaði hana líka. Enginn höfundur skráður.
-
-### CQ TF – 25. árg. 2007, 1. tbl
-
-- **V-416** · *ósamræmi* · [bls. 22](https://www.ira.is/wp-content/uploads/2016/10/cqtf_25arg_2007_01tbl.pdf#page=22)  
-  Í pöntunarlistanum í „Þankastriki“ vantar nr. 12 og Sveinn B. Sveinsson TF3SNN er bæði nr. 16 og 17; greinin talar um 18 sett en formaður (bls. 3) um 20 tæki. Hver var nr. 12 og hve mörg tæki voru pöntuð?
+  Minningargreinin um Jón Sigurðsson TF3JS segir hann hafa verið kjörinn endurskoðandi ÍRA „fljótlega eftir inngöngu“ (1964) en ártalið er ekki gefið; það embætti er því ekki skráð. Hvaða ár var hann endurskoðandi?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Veit ekki.
 
 ### CQ TF – 25. árg. 2007, 2. tbl
 
 - **V-424** · *ólæsilegt* · [bls. 21](https://www.ira.is/wp-content/uploads/2016/10/cqtf_25arg_2007_02tbl.pdf#page=21)  
-  Í greininni „Útgeislunarhorn og jónahvolfsspeglun“ eru formúlur, töflur og gröf (bls. 20–26) brengluð í textalaginu og ekki skráð nema í samantekt.
-
-### CQ TF – 27. árg. 2009, 1. tbl
-
-- **V-470** · *annað* · [bls. 40](https://www.ira.is/wp-content/uploads/2016/09/cqtf_27arg_2009_01tbl.pdf#page=40)  
-  Myndasíðurnar „Nýr sjakkur opnaður“ (bls. 40–41, myndir Þór Þórisson TF3GW) hafa engar myndatexta; hverjir eru á myndunum?
+  Í greininni „Útgeislunarhorn og jónahvolfsspeglun“ eru formúlur, töflur og gröf (bls. 20–26) brengluð í textalaginu og ekki skráð nema í samantekt.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Spyrja TF3GL. Veit ekki.
 
 ### CQ TF – 27. árg. 2009, 2. tbl
 
 - **V-476** · *ólæsilegt* · [bls. 18](https://www.ira.is/wp-content/uploads/2016/09/cqtf_27arg_2009_02tbl.pdf#page=18)  
-  Töflurnar í „Samanburður á loftnetum“ (bls. 18–21) eru sundurtættar í textalaginu; einungis yfirlit er skráð, ekki einstakar tölur.
-
-### CQ TF – 27. árg. 2009, 3. tbl
-
-- **V-491** · *annað* · [bls. 1](https://www.ira.is/wp-content/uploads/2016/09/cqtf_27arg_2009_03tbl.pdf#page=1)  
-  Forsíðupistillinn „Að loknum aðalfundi 2009“ er óundirritaður; líklega eftir ritstjórann en það kemur ekki fram.
-- **V-496** · *óvíst* · [bls. 19](https://www.ira.is/wp-content/uploads/2016/09/cqtf_27arg_2009_03tbl.pdf#page=19)  
-  „Gamalt og gott (QSL TF5C)“ er merkt „(Aðsent frá TF2JB)“; Jónas Bjarnason skráður höfundur.
-- **V-497** · *annað* · [bls. 20](https://www.ira.is/wp-content/uploads/2016/09/cqtf_27arg_2009_03tbl.pdf#page=20)  
-  Höfundur greinarinnar „Frá opnun fjarskiptaminjasafns að Skógum“ talar um „undirritaðan“ en nafn hans er hvergi prentað. Hver skrifaði greinina?
-
-### CQ TF – 28. árg. 2010, 3. tbl
-
-- **V-538** · *ósamræmi* · [bls. 8](https://www.ira.is/wp-content/uploads/2016/09/cqtf_28arg_2010_03tbl.pdf#page=8)  
-  Í töflunni í „Frá „pile-up“ keppni á aðalfundi ÍRA“ fær TF3KB flest stig (10) en í fundargerð aðalfundar (bls. 12) segir að TF2JB hafi staðið sig best og TF3KB er ekki nefndur. Hvort er rétt?
-
-### CQ TF – 28. árg. 2010, 4. tbl
-
-- **V-554** · *ósamræmi* · [bls. 7](https://www.ira.is/wp-content/uploads/2016/09/cqtf_28arg_2010_04tbl.pdf#page=7)  
-  Í yfirliti um félagsaðstöðuna (bls. 7) eru nýju Markus-stólarnir sagðir keyptir 19. ágúst í lið 9 en 18. ágúst í lið 10.d, og ljósritunarvélin tekin í notkun 7. ágúst í lið 9 en tengd 8. ágúst í lið 10.c.
-- **V-558** · *óvíst* · [bls. 11](https://www.ira.is/wp-content/uploads/2016/09/cqtf_28arg_2010_04tbl.pdf#page=11)  
-  Í EME-grein TF3CY er nefnt að hann hafi reynt samband við „W1GJ“; gæti verið prentvilla fyrir W7GJ eða W1JJ sem nefndir eru í sömu grein. Kallmerkið er skráð eins og prentað er.
-
-### CQ TF – 29. árg. 2011, 3. tbl
-
-- **V-602** · *ósamræmi* · [bls. 13](https://www.ira.is/wp-content/uploads/2016/09/cqtf_29arg_2011_03tbl.pdf#page=13)  
-  Piotr Brzozowski, TF3PLN, er sagður með lögheimili í 200 Kópavogi í prófalistanum á bls. 4 en í 221 Hafnarfirði í töflu nýrra kallmerkja á bls. 13.
-
-### CQ TF – 30. árg. 2012, 3. tbl
-
-- **V-681** · *ósamræmi* · [bls. 23](https://www.ira.is/wp-content/uploads/2016/09/cqtf_30arg_2012_03tbl.pdf#page=23)  
-  Tillaga TF3BJ um 23. grein er sögð felld með 13 atkvæðum gegn 4 á bls. 23, en með 11 gegn 4 á bls. 24. Hvor talan er rétt?
-
-### CQ TF – 30. árg. 2012, 4. tbl
-
-- **V-705** · *ósamræmi* · [bls. 37](https://www.ira.is/wp-content/uploads/2016/09/cqtf_30arg_2012_04tbl.pdf#page=37)  
-  Sambönd frá TF8IRA á vitahelginni eru sögð um 400 (bls. 11 og 23) en um 300 í fundargerð stjórnar á bls. 37. Hvor talan er rétt?
-
-### CQ TF – 32. árg. 2018, 1. tbl
-
-- **V-763** · *óvíst* · [bls. 33](https://www.ira.is/wp-content/uploads/2018/05/cqtf_32arg_2018_01tbl.pdf#page=33)  
-  Í skýrslu stjórnar segir að TF3DC hafi séð um að halda stöð félagsins í loftinu. Það er skráð sem stöðvarstjóri 2017–2018. Var hann formlega stöðvarstjóri TF3IRA?
+  Töflurnar í „Samanburður á loftnetum“ (bls. 18–21) eru sundurtættar í textalaginu; einungis yfirlit er skráð, ekki einstakar tölur.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Veit ekki.
 
 ### CQ TF – 32. árg. 2018, 2. tbl
 
 - **V-771** · *ósamræmi* · [bls. 6](https://www.ira.is/wp-content/uploads/2018/07/cqtf_32arg_2018_02tbl.pdf#page=6)  
-  Heimsókn OH2LAK í Skeljanes er dagsett 2. maí í fyrirsögn en „fimmtudagskvöldið 4. maí“ í texta og myndatexta. Fimmtudagurinn var 3. maí 2018. Hvaða dag var heimsóknin?
-- **V-779** · *ósamræmi* · [bls. 14](https://www.ira.is/wp-content/uploads/2018/07/cqtf_32arg_2018_02tbl.pdf#page=14)  
-  Í lista yfir stöðu TF stöðva í hnitakeppni ARRL er TF3DC í sæti 10599 á undan TF3PPN í sæti 10567. Önnur hvor talan virðist röng eða röðinni víxlað.
-
-### CQ TF – 33. árg. 2019, 1. tbl
-
-- **V-833** · *ósamræmi* · [bls. 12](https://www.ira.is/wp-content/uploads/2019/01/cqtf_33arg_2019_01tbl.pdf#page=12)  
-  Á bls. 12 segir að 19 handstöðvar og 2 bílstöðvar hafi verið mældar 1. september 2018, en í grein TF3LM (bls. 35) að tíu stöðvar hafi verið prófaðar, þar af tvær bílstöðvar. Hvor fjöldinn er réttur?
-
-### CQ TF – 33. árg. 2019, 2 tbl
-
-- **V-869** · *ósamræmi* · [bls. 16](https://www.ira.is/wp-content/uploads/2019/03/cqtf_33arg_2019_02tbl.pdf#page=16)  
-  Í lista yfir ARRL Grid Chase 2018 er TF3IRA nr. 7 með heimssæti 5412, en TF8V er nr. 6 með sæti 5781. Annaðhvort er röðin eða sætistalan röng (kannski 6412). Hvort er það?
-- **V-877** · *annað* · [bls. 33](https://www.ira.is/wp-content/uploads/2019/03/cqtf_33arg_2019_02tbl.pdf#page=33)  
-  Ritstjóri spyr hver sé óþekkti radíóamatörinn (þriðji frá vinstri) á mynd úr félagsaðstöðunni í Dugguvogi frá 1978–1986. Með honum eru TF3FG, TF3Y, TF3SB og Baldvin Þórarinsson. Þekkir einhver manninn?
-- **V-882** · *óvíst* · [bls. 38](https://www.ira.is/wp-content/uploads/2019/03/cqtf_33arg_2019_02tbl.pdf#page=38)  
-  Fróðleikspunktar um CQ TF eru ritaðir í fyrstu persónu („vil ég geta þess“) en enginn höfundur er nefndur. Hver skrifaði þá?
-
-### CQ TF – 33. árg. 2019, 3 tbl
-
-- **V-890** · *ósamræmi* · [bls. 21](https://www.ira.is/wp-content/uploads/2019/06/cqtf_33arg_2019_03tbl.pdf#page=21)  
-  Í texta um QSL kort TF3SF segir að 6 kort séu fyrir 10 metra, þar af 2 á AM, og hin 48 öll á morsi á 20 metrum. Í listanum á bls. 22 eru 3 AM kort og er eitt þeirra (XE2NV) skráð á 20 metrum. Hvort er rétt?
-
-### CQ TF – 34. árg. 2020, 1. tbl
-
-- **V-936** · *ósamræmi* · [bls. 32](https://www.ira.is/wp-content/uploads/2020/01/cqtf_34arg_2020_01tbl.pdf#page=32)  
-  Í greininni um TF útileikana 2019 er skráður fjöldi sambanda sagður 124 (bls. 31), en QSO dálkurinn í úrslitatöflunni á bls. 32 gefur samtals 127. Stigin (360) stemma. Hvor talan er rétt?
-
-### CQ TF – 34. árg. 2020, 3. tbl
-
-- **V-981** · *ósamræmi* · [bls. 11](https://www.ira.is/wp-content/uploads/2020/06/cqtf_34arg_2020_03tbl.pdf#page=11)  
-  Í tilkynningu TF8KY um páskaleikana eru 16 TF kallmerki sögð hafa tekið þátt, en á bls. 19 og í úrslitatöflu á bls. 20 eru stöðvarnar 15. Var eitt kallmerki skráð án stiga?
-- **V-993** · *ósamræmi* · [bls. 44](https://www.ira.is/wp-content/uploads/2020/06/cqtf_34arg_2020_03tbl.pdf#page=44)  
-  „DXCC á 70 dögum“: fyrirsögn listans yfir Evrópu segir 53 einingar en kallmerkin í listanum eru 52, svo að alls eru talin upp 99 kallmerki en ekki 100. Hvaða kallmerki vantar?
-
-### CQ TF – 34. árg. 2020, 4. tbl
-
-- **V-1014** · *ósamræmi* · [bls. 29](https://www.ira.is/wp-content/uploads/2020/09/cqtf_34arg_2020_04tbl.pdf#page=29)  
-  Í „VHF/UHF leikar 2020“ eru virkar stöðvar sagðar 17, en úrslitataflan á bls. 30 telur aðeins 16. Hvaða stöð vantar í töfluna?
-
-### CQ TF – 35. árg. 2021, 1. tbl
-
-- **V-1048** · *óvíst* · [bls. 26](https://www.ira.is/wp-content/uploads/2021/01/cqtf_35arg_2021_01tbl.pdf#page=26)  
-  Rammagreinin „TF6GI 1958“ er óundirrituð; TF3SB er þakkað fyrir upplýsingarnar. Enginn höfundur er skráður. Hver skrifaði hana?
-- **V-1050** · *óvíst* · [bls. 42](https://www.ira.is/wp-content/uploads/2021/01/cqtf_35arg_2021_01tbl.pdf#page=42)  
-  Greinin „Aukin þátttaka í keppnum 2020“ er óundirrituð. TF3JB er nefndur fyrir útreikningi í töflunni og ljósmynd, en ekki sem höfundur textans, svo enginn höfundur er skráður. Skrifaði Jónas Bjarnason TF3JB hana?
-
-### CQ TF – 35. árg. 2021, 2. tbl
-
-- **V-1057** · *óvíst* · [bls. 4](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=4)  
-  Í „Frá formanni“ segir að Vilhjálmur Þór Kjartansson TF3DX hafi hætt sem formaður prófnefndar 22. febrúar 2021 eftir 48 ár. Upphafsárið 1973 er reiknað út frá því. Er það rétt?
-- **V-1063** · *ósamræmi* · [bls. 15](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=15)  
-  Benedikt Sveinsson er með kallmerkið TF1T í myndatexta frá 4. mars en TF3T á bls. 10 og 12. Skráð er TF3T og TF1T haft í kallmerkjalista. Hafði hann bæði kallmerkin?
-- **V-1072** · *óvíst* · [bls. 27](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=27)  
-  Prófnefnd er sögð skipuð veturinn 1972/73 og Vilhjálmur Þór Kjartansson TF3DX formaður hennar síðan. Upphafsárið er skráð 1973. Er það rétt?
-- **V-1077** · *ósamræmi* · [bls. 28](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=28)  
-  Í fundargerð aðalfundar segir að 168 félagsmenn hafi greitt félagsgjöld árið 2020 en í fundargerð stjórnar 5. janúar 2021 (bls. 41) eru greidd félagsgjöld sögð 167. Hvor talan er rétt?
-
-### CQ TF – 35. árg. 2021, 3. tbl
-
-- **V-1107** · *ósamræmi* · [bls. 46](https://www.ira.is/wp-content/uploads/2021/07/CQTF2021-3.pdf#page=46)  
-  2. fundur stjórnar 6. maí 2021 er sagður haldinn kl. 18:00 í fyrirsögn en settur kl. 18:13 í texta. Sami tími, 18:13, er í fundargerð 1. fundar og gæti hafa afritast.
-
-### CQ TF – 35. árg. 2021, 4. tbl.
-
-- **V-1117** · *óvíst* · [bls. 18](https://www.ira.is/wp-content/uploads/2021/10/2021-4.pdf#page=18)  
-  Í lista EA3NA yfir nær 60 TF kallmerki er oftast ekkert nafn. Nöfn voru aðeins fyllt inn þar sem þau koma fyrir annars staðar í blaðinu, en sambönd listans ná aftur til 1959 og eldri handhafar geta átt í hlut.
-- **V-1118** · *ósamræmi* · [bls. 19](https://www.ira.is/wp-content/uploads/2021/10/2021-4.pdf#page=19)  
-  Í „IKØPUL í Skeljanesi“ segir „mánudaginn 17. ágúst“, en 17. ágúst 2021 var þriðjudagur. Hvor dagurinn er réttur?
-- **V-1137** · *ósamræmi* · [bls. 54](https://www.ira.is/wp-content/uploads/2021/10/2021-4.pdf#page=54)  
-  Fundur nr. 4 er sagður haldinn 31. ágúst kl. 18:00 en settur kl. 18:50 og honum slitið kl. 20:09 (bls. 55-56). Var fundurinn settur 18:50 vegna myndatöku eða er um prentvillu að ræða?
-
-### CQ TF – 36. árg. 2022, 1. tbl
-
-- **V-1156** · *óvíst* · [bls. 42](https://www.ira.is/wp-content/uploads/2022/01/2022-1.pdf#page=42)  
-  Mynd af Jóhanni Grétari Einarssyni TF6GE og Ómari Magnússyni TF3WK hjá TFY á Seyðisfirði er án dagsetningar og eignuð TF3WK, sem er sjálfur á myndinni. Hvenær var hún tekin og hver tók hana?
-
-### CQ TF – 36. árg. 2022, 2. tbl
-
-- **V-1167** · *óvíst* · [bls. 17](https://www.ira.is/wp-content/uploads/2022/04/CQTF-2022-2.pdf#page=17)  
-  Efnið um norðurljósadaga neðst á bls. 17 er án höfundar. Það byggir á erindi TF3CW og TF3Y 17.2.2011, en óljóst er hver tók það saman fyrir blaðið.
-- **V-1174** · *ósamræmi* · [bls. 41](https://www.ira.is/wp-content/uploads/2022/04/CQTF-2022-2.pdf#page=41)  
-  Í fundargerð stjórnar segir að 162 félagsgjöld hafi verið greidd fyrir 2021, en í fundargerð aðalfundar (bls. 19) að 170 félagsmenn hafi greitt. Hvor talan er rétt?
-
-### CQ TF – 36. árg. 2022, 3. tbl
-
-- **V-1179** · *ósamræmi* · [bls. 10](https://www.ira.is/wp-content/uploads/2022/07/CQTF-2022-3.pdf#page=10)  
-  Í úrslitum CQ WW DX SSB 2021 er TF8KY sagður í 148. sæti í Evrópu en 145. sæti í heiminum. Það gengur ekki upp, því heimssætið getur ekki verið betra en Evrópusætið. Hverjar eru réttu tölurnar?
-
-### CQ TF – 36. árg. 2022, 4. tb
-
-- **V-1204** · *ósamræmi* · [bls. 13](https://www.ira.is/wp-content/uploads/2022/10/CQTF-4-2022.pdf#page=13)  
-  Sambönd TF3HQ í IARU HF Championship keppninni 9. júlí 2022 eru sögð 162 á bls. 13 en 65 á bls. 17. Hvor talan er rétt?
-- **V-1225** · *ósamræmi* · [bls. 57](https://www.ira.is/wp-content/uploads/2022/10/CQTF-4-2022.pdf#page=57)  
-  Fundargerð 10. ágúst: næsti stjórnarfundur er sagður verða „fimmtudaginn 18. september“, en 18. september 2022 var sunnudagur. Hvaða dag var átt við?
-
-### CQ TF – 37. árg. 2023, 2. tbl
-
-- **V-1257** · *ósamræmi* · [bls. 9](https://www.ira.is/wp-content/uploads/2023/04/2023-2.pdf#page=9)  
-  Í úrslitum WAE RTTY 2022 er TF3PPN sagður með 68.928 punkta í 186. sæti en TF3IRA með aðeins 2.914 punkta í 183. sæti og TF2CT með 10.274 í 166. sæti. Er sæti eða stigatala TF3PPN misprentuð?
-- **V-1266** · *óvíst* · [bls. 32](https://www.ira.is/wp-content/uploads/2023/04/2023-2.pdf#page=32)  
-  Í „Þættir í þróun amatörradíós“ segir að Ólafur Axelsson TF3AW hafi verið formaður ÍRA þegar W1RU kom til landsins „skömmu eftir 1970“. Ártalið er ekki nefnt og embættið því ekki skráð. Hvaða ár var heimsóknin?
+  Heimsókn OH2LAK í Skeljanes er dagsett 2. maí í fyrirsögn en „fimmtudagskvöldið 4. maí“ í texta og myndatexta. Fimmtudagurinn var 3. maí 2018. Hvaða dag var heimsóknin?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, þarna er prentvilla í fyrirsögn. Á að vera 4. maí í báðum tilvikum. Rétt eins og skráð er.
 
 ### CQ TF – 37. árg. 2023, 3. tbl
 
 - **V-1285** · *óvíst* · [bls. 27](https://www.ira.is/wp-content/uploads/2023/06/2023-3.pdf#page=27)  
-  Í myndatexta um húsnæðissamning ÍRA í janúar 2003 er stöðvarstjóri ÍTR aðeins nefndur Jóhannes Óli. Hvert er fullt nafn hans?
+  Í myndatexta um húsnæðissamning ÍRA í janúar 2003 er stöðvarstjóri ÍTR aðeins nefndur Jóhannes Óli. Hvert er fullt nafn hans?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Veit ekki.
 - **V-1291** · *annað* · [bls. 50](https://www.ira.is/wp-content/uploads/2023/06/2023-3.pdf#page=50)  
-  Á mynd frá afmælisfagnaði ÍRA 1976 (Málfríður Haraldsdóttir TF3FHT, Jónas Bjarnason TF3JB, óþekkt, Ingrid XYL TF3SG …) er ein manneskja sögð óþekkt. Þekkir einhver hana?
-- **V-1295** · *óvíst* · [bls. 56](https://www.ira.is/wp-content/uploads/2023/06/2023-3.pdf#page=56)  
-  Í viðtali við TF3E er æskufélagi hans með CB stöð nefndur Stefán Sæmundsson án kallmerkis. Er það sami maður og Stefán Sæmundsson TF3SE sem nefndur er á bls. 49 og 50? Kallmerki er ekki skráð.
-
-### CQ TF – 37. árg. 2023, 4. tbl
-
-- **V-1331** · *ósamræmi* · [bls. 69](https://www.ira.is/wp-content/uploads/2023/09/CQTF2023-04.pdf#page=69)  
-  Benedikt Sveinsson, sem gaf turninn, er hér skráður TF1T en annars staðar í blaðinu TF3T. Skráð er TF3T og TF1T haft með í kallmerkjum. Er TF1T prentvilla eða annað kallmerki hans?
-
-### CQ TF – 38. árg. 2024, 2. tbl.
-
-- **V-1372** · *ósamræmi* · [bls. 40](https://www.ira.is/wp-content/uploads/2024/04/CQTF-2024-2.pdf#page=40)  
-  Í grein TF2LL segir að fylgni sé milli Icom IC-7610 og RF-KIT magnara, en RF-KIT vantar í töfluna yfir magnara á sömu síðu. Gleymdist að setja þá í töfluna?
-
-### CQ TF – 38. árg. 2024, 3. tbl.
-
-- **V-1379** · *ósamræmi* · [bls. 4](https://www.ira.is/wp-content/uploads/2024/07/CQTF-2024-3.pdf#page=4)  
-  Í formannspistli er IARU HF keppnin sögð 24 klst. löng en viðvera TF3CW þar 27 klst. Hver var viðveran?
-- **V-1391** · *ósamræmi* · [bls. 21](https://www.ira.is/wp-content/uploads/2024/07/CQTF-2024-3.pdf#page=21)  
-  Fjöldi sambanda í Páskaleikum 2024 er 741 á bls. 10 en 732 á bls. 21. Skráð kallmerki eru sögð 18 í texta en 19 í töflu 1 á bls. 21. Hvað er rétt?
+  Á mynd frá afmælisfagnaði ÍRA 1976 (Málfríður Haraldsdóttir TF3FHT, Jónas Bjarnason TF3JB, óþekkt, Ingrid XYL TF3SG …) er ein manneskja sögð óþekkt. Þekkir einhver hana?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Veit ekki.
 
 ### CQ TF – 38. árg. 2024, 4. tbl.
 
 - **V-1398** · *óvíst* · [bls. 6](https://www.ira.is/wp-content/uploads/2024/10/2024-4.pdf#page=6)  
-  Einar Pálsson, TF3EA er sagður fyrsti formaður ÍRA án ártals. Skráð er 1946, stofnár félagsins samkvæmt bls. 2. Hve lengi var hann formaður, og hvaða ár varð hann heiðursfélagi?
-- **V-1411** · *ósamræmi* · [bls. 21](https://www.ira.is/wp-content/uploads/2024/10/2024-4.pdf#page=21)  
-  Í úrslitatöflu Sumarleika 2024 vantar 21. sæti; taflan hleypur úr 20. (TF3Y) í 22. (TF3KB) svo að aðeins 23 stöðvar eru taldar. Hver var í 21. sæti?
-
-### CQ TF – 39. árg. 2025, 1.
-
-- **V-1424** · *ósamræmi* · [bls. 11](https://www.ira.is/wp-content/uploads/2025/01/CQTF-2025-1.pdf#page=11)  
-  Hér og á bls. 32 er talað um mánudaginn 13. október 2024, en á bls. 32 er 13. október líka sagður sunnudagur, sem er rétt. Var rætt við TF2LL um bilaða rótorinn 13. eða 14. október?
-- **V-1432** · *ósamræmi* · [bls. 27](https://www.ira.is/wp-content/uploads/2025/01/CQTF-2025-1.pdf#page=27)  
-  Í texta um opnunina 2. nóvember er lengsta samband sagt 5.848 km (Louisiana) og stysta 4.557 km (Virginia), en í töflunni eru 5.891 km til Mississippi og 4.166 km til Pennsylvania. Hvaða tölur eru réttar?
-- **V-1437** · *ósamræmi* · [bls. 32](https://www.ira.is/wp-content/uploads/2025/01/CQTF-2025-1.pdf#page=32)  
-  Í fundargerð segir að 31 félagsmaður eigi efni í 4. tbl. CQ TF 2024 en á bls. 9 eru þeir sagðir 29.
-
-### CQ TF – 39. árg. 2025, 3. tbl
-
-- **V-1481** · *ósamræmi* · [bls. 20](https://www.ira.is/wp-content/uploads/2025/07/CQTF-2025-3.pdf#page=20)  
-  „Opnanir á 50 MHz“: sagt er að opið hafi verið laugardaginn 6. júní, en 6. júní 2025 var föstudagur. Hvor dagurinn er réttur?
-
-### CQ TF – 39. árg. 2025, 4. tbl
-
-- **V-1518** · *ósamræmi* · [bls. 24](https://www.ira.is/wp-content/uploads/2025/10/CQTF-2025-4.pdf#page=24)  
-  Í töflu 1 yfir TF útileikana 2025 er TF3EK með 8487 punkta og margfaldara 5, sem gefur 42.435 stig, en prentað er 42.425. Hvor talan er rétt? Röðin breytist ekki.
-
-### CQ TF – 40. árg. 2026, 1.
-
-- **V-1533** · *ósamræmi* · [bls. 8](https://www.ira.is/wp-content/uploads/2026/01/CQTF-2026-1.pdf#page=8)  
-  Viðgerð á stóra turninum er sögð hafa lokið 18. september 2025 (bls. 8 og 26), en 13. september í fundargerð á bls. 55. Hvor dagurinn er réttur?
-- **V-1543** · *ósamræmi* · [bls. 23](https://www.ira.is/wp-content/uploads/2026/01/CQTF-2026-1.pdf#page=23)  
-  Meðal nýrra radíóamatöra á erindi TF3T er nefndur „Sveinbjörn Antonsson“, en á lista yfir þá sem stóðust prófið (bls. 20) eru Sveinbjörn Halldórsson og Þröstur Ingi Antonsson. Hvor þeirra var á staðnum?
-
-### CQ TF – 40. árg. 2026, 2. tbl.
-
-- **V-1568** · *ósamræmi* · [bls. 7](https://www.ira.is/wp-content/uploads/2026/04/CQTF-2026-2.pdf#page=7)  
-  Fyrirsögnin segir að TF5B hafi verið með 23.073 QSO árið 2025 en textinn segir 23.072. Hvor talan er rétt?
+  Einar Pálsson, TF3EA er sagður fyrsti formaður ÍRA án ártals. Skráð er 1946, stofnár félagsins samkvæmt bls. 2. Hve lengi var hann formaður, og hvaða ár varð hann heiðursfélagi?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Veit ekki.
 
 ### CQ TF – 40. árg. 2026, 3. tbl.
 
-- **V-1616** · *ósamræmi* · [bls. 12](https://www.ira.is/wp-content/uploads/2026/07/CQTF-2026-3.pdf#page=12)  
-  Benedikt Sveinsson er sagður TF1T í myndatexta á bls. 12 (og TF1T er í myndatexta á bls. 25), en TF3T á bls. 19, 25 og 26. Skráður sem TF3T. Er TF1T prentvilla eða annað kallmerki hans?
 - **V-1622** · *ósamræmi* · [bls. 22](https://www.ira.is/wp-content/uploads/2026/07/CQTF-2026-3.pdf#page=22)  
-  Kíttun loftsins er dagsett laugardaginn 14. júní, en 14. júní 2026 var sunnudagur. Hvorn daginn var unnið?
+  Kíttun loftsins er dagsett laugardaginn 14. júní, en 14. júní 2026 var sunnudagur. Hvorn daginn var unnið?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Á að standa laugardaginn 14. júní og sunnudaginn 15. júlí. Rétt eins og skráð er.
 
 ## Samanburður milli blaða
 
@@ -341,10 +100,6 @@ Sama nafn með kallmerkjum sem eru eins nema N eða T aftast. Líklega ekki vill
 
 Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu. Gott að einhver líti yfir.
 
-- **V-1246** · *leiðrétt* · [CQ TF – 37. árg. 2023, 1. tbl, bls. 44](https://www.ira.is/wp-content/uploads/2023/01/CQTF-2023-1.pdf#page=44)  
-  Í myndatexta frá jólakaffinu er Benedikt Sveinsson sagður TF1T. Leiðrétt í TF3T eins og annars staðar í blaðinu.
-- **V-1473** · *leiðrétt* · [CQ TF – 39. árg. 2025, 3. tbl, bls. 11](https://www.ira.is/wp-content/uploads/2025/07/CQTF-2025-3.pdf#page=11)  
-  Í myndatexta um kW magnarann er Benedikt Sveinsson skráður TF1T; leiðrétt í TF3T eins og í greininni sjálfri.
 
 ## Afgreitt
 
@@ -869,7 +624,7 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   **Svar (AI-rannsókn 14.12.2026 (óstaðfest af ÍRA)):** Staðfest — sami maður (Erling Guðnason), uppfærði úr nýliðaleyfi (TF3EEN) í tæknileyfi (TF3EET).  
   *(leyst)*
 - **V-133** · *annað*  
-  Halldór Christensen: TF3GC (1995-c13-01, 1997-c15-02, 1998-c16-02, 1998-c16-03, 1998-c16-04, 1999-c17-01, 1999-c17-02, 1999-c17-03, 1999-c17-04, 1999-c17-05, 2000-c18-01, 2000-c18-02, 2000-c18-03, 2000-c18-04, 2000-c18-05, 2001-c19-01, 2001-c19-02, 2001-c19-03, 2001-c19-04, 2002-c20-02, 2003-c21-02, 2003-c21-03, 2004-c22-02, 2005-c23-02, 2006-c24-02, 2007-c25-02, 2009-c27-03, 2009-c27-04, 2010-c28-02, 2010-c28-03, 2011-c29-01, 2011-c29-04); TF3GCN (1988-c6-03, 1989-c7-01). Munurinn er aðeins N eða T aftast, sem táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo þetta er líklega sami maður sem fékk nýtt leyfi. Í skránni eru kallmerkin nú aðskilin.  
+  Halldór Christensen: TF3GC (1995-c13-01, 1997-c15-02, 1998-c16-02, 1998-c16-03, 1998-c16-04, 1999-c17-01, 1999-c17-02, 1999-c17-03, 1999-c17-04, 1999-c17-05, 2000-c18-01, 2000-c18-02, 2000-c18-03, 2000-c18-04, 2000-c18-05, 2001-c19-01, 2001-c19-02, 2001-c19-03, 2001-c19-04, 2002-c20-02, 2003-c21-02, 2003-c21-03, 2004-c22-02, 2005-c23-02, 2006-c24-02, 2007-c25-02, 2009-c27-03, 2009-c27-04, 2010-c28-02, 2010-c28-03, 2011-c29-01, 2011-c29-04); TF3GCN (1988-c6-03, 1989-c7-01, 2009-c27-01). Munurinn er aðeins N eða T aftast, sem táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo þetta er líklega sami maður sem fékk nýtt leyfi. Í skránni eru kallmerkin nú aðskilin.  
   **Svar (AI-rannsókn 14.12.2026 (óstaðfest af ÍRA)):** Staðfest — sami maður (Halldór Christensen), uppfærði úr nýliðaleyfi (TF3GCN) í almennt leyfi (TF3GC).  
   *(leyst)*
 - **V-134** · *annað*  
@@ -941,11 +696,11 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   **Svar (AI-rannsókn 14.12.2026 (óstaðfest af ÍRA)):** Staðfest — sami maður (Friðrik Kristjánsson), uppfærði úr nýliðaleyfi (TF3FKN) í almennt leyfi (TF3FK).  
   *(leyst)*
 - **V-151** · *annað*  
-  Jón G. Bergsson: TF3JX (1997-c15-02, 1998-c16-02, 1999-c17-02, 2000-c18-02, 2001-c19-04, 2002-c20-02, 2003-c21-02, 2004-c22-02, 2005-c23-02, 2006-c24-02, 2007-c25-02); TF3JXN (1978-d14-01). Munurinn er aðeins N eða T aftast, sem táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo þetta er líklega sami maður sem fékk nýtt leyfi. Í skránni eru kallmerkin nú aðskilin.  
+  Jón G. Bergsson: TF3JX (1997-c15-02, 1998-c16-02, 1999-c17-02, 2000-c18-02, 2001-c19-04, 2002-c20-02, 2003-c21-02, 2004-c22-01, 2004-c22-02, 2005-c23-02, 2006-c24-02, 2007-c25-02); TF3JXN (1978-d14-01). Munurinn er aðeins N eða T aftast, sem táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo þetta er líklega sami maður sem fékk nýtt leyfi. Í skránni eru kallmerkin nú aðskilin.  
   **Svar (AI-rannsókn 14.12.2026 (óstaðfest af ÍRA)):** Staðfest — sami maður (Jón G. Bergsson), uppfærði úr nýliðaleyfi (TF3JXN) í almennt leyfi (TF3JX).  
   *(leyst)*
 - **V-152** · *ósamræmi*  
-  Sigurður Smári Hreinsson kemur fyrir með fleiri en einu kallmerki: TF3SM (2010-c28-04); TF8SM (1997-c15-02, 1998-c16-02, 1999-c17-02, 1999-c17-03, 2000-c18-02, 2000-c18-05, 2001-c19-03, 2009-c27-04, 2010-c28-02, 2010-c28-03, 2010-c28-04, 2011-c29-03, 2011-c29-04, 2012-c30-03, 2012-c30-04, 2013-c31-01, 2019-c33-01, 2019-c33-02, 2019-c33-03, 2019-c33-04, 2020-c34-02, 2020-c34-03, 2020-c34-04, 2021-c35-04, 2022-c36-01, 2022-c36-02, 2022-c36-03, 2022-c36-04, 2023-c37-02, 2023-c37-03, 2024-c38-02, 2025-c39-03, 2026-c40-03); TF8SMT (1995-c13-01). Prentvilla, eða skipti viðkomandi um kallmerki?  
+  Sigurður Smári Hreinsson kemur fyrir með fleiri en einu kallmerki: TF3SM (2010-c28-04); TF8SM (1997-c15-02, 1998-c16-02, 1999-c17-02, 1999-c17-03, 2000-c18-02, 2000-c18-05, 2001-c19-03, 2004-c22-01, 2009-c27-04, 2010-c28-02, 2010-c28-03, 2010-c28-04, 2011-c29-03, 2011-c29-04, 2012-c30-03, 2012-c30-04, 2013-c31-01, 2019-c33-01, 2019-c33-02, 2019-c33-03, 2019-c33-04, 2020-c34-02, 2020-c34-03, 2020-c34-04, 2021-c35-04, 2022-c36-01, 2022-c36-02, 2022-c36-03, 2022-c36-04, 2023-c37-02, 2023-c37-03, 2024-c38-02, 2025-c39-03, 2026-c40-03); TF8SMT (1995-c13-01). Prentvilla, eða skipti viðkomandi um kallmerki?  
   **Svar (AI-rannsókn 14.12.2026 (óstaðfest af ÍRA)):** Staðfest — sami maður (Sigurður Smári Hreinsson), uppfærði úr tæknileyfi (TF8SMT) í almennt leyfi (TF8SM).  
   *(leyst)*
 - **V-153** · *annað*  
@@ -967,6 +722,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-157** · *annað* · [CQ TF – 15. árg. 1997, 5. tbl, bls. 16](https://www.ira.is/wp-content/uploads/2021/07/1997_05tbl.pdf#page=16)  
   Á baksíðu ("Glæsilegur hópur amatöra en hverjir eru þetta?") er hópmynd frá starfrækslu TF30IRA í Þjórsárdal 1976; ritstjóri þekkir aðeins TF3JB, TF3UA og TF3KX. Hverjir eru hinir á myndinni?  
   **Svar (AI-rannsókn 15.12.2026 (óstaðfest af ÍRA)):** Svarað í næsta blaði (1998-c16-01, bls. 15) af TF3DC, TF3HP og TF3KX: Standandi frá vinstri: TF3BV Ívar Þórarinsson, (óþekktur), TF3HS Hallgrímur Steinarsson, TF3YL Sigrún Gísladóttir, TF3JB Jónas Bjarnason, TF3UA Sæmundur Þorsteinsson og TF3KX Kristinn Andersen. Fyrir framan: TF3SE Stefán Sæmundsson, TF3AX Axel Sölvason og fremst TF3KD Kristinn Daníelsson.  
+  *(leyst)*
+- **V-158** · *óvíst* · [CQ TF – 16. árg. 1998, 1. tbl, bls. 3](https://www.ira.is/wp-content/uploads/2021/07/1998_01tbl.pdf#page=3)  
+  Í fundargerð 10. desember 1997 segist TF3AOT hafa tekið að sér starf "Beacon Coordinator" fyrir Ísland að beiðni IARU Region 1; ekki skráð sem embætti ÍRA. Á það heima í embættaskrá?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, þetta er Ársæll Óskarsson, TF3AO. Hann sinnir verkeninu enn það dag í dag. Rétt eins og skráð er.  
   *(leyst)*
 - **V-159** · *ósamræmi* · [CQ TF – 16. árg. 1998, 1. tbl, bls. 4](https://www.ira.is/wp-content/uploads/2021/07/1998_01tbl.pdf#page=4)  
   Finnski gesturinn Jari er með kallmerkið OH1RB í myndatexta á bls. 4 en OH1EB á bls. 6 og 7 (grein "CQWW CW keppnin í nóv. 1997"). Skráð sem OH1EB; hvort er rétt?  
@@ -996,6 +755,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Fundargerð aðalfundar: „TF3GX lagði til að HF stöðvar félagsins yrðu seldar“, en á mætingarlista er TF8GX (Guðlaugur K. Jónsson). Skráð sem TF8GX; er það rétt?  
   **Svar (AI-rannsókn 15.12.2026 (óstaðfest af ÍRA)):** Já, rétt skráð sem TF8GX (Guðlaugur K. Jónsson): á mætingarlista aðalfundarins er TF8GX (ekki TF3GX) og í félagatölum 1998–2000 er Guðlaugur skráður TF8GX í Keflavík (þótt hann komi einnig fyrir síðar sem TF3GX, t.d. 2001 og 2012).  
   *(leyst)*
+- **V-166** · *óvíst* · [CQ TF – 16. árg. 1998, 2. tbl, bls. 5](https://www.ira.is/wp-content/uploads/2021/07/1998_02tbl.pdf#page=5)  
+  Stjórnarfundur 4. 3. 1998: TF3GW, TF3LJ og TF3HKT skulu skipaðir í endurvarpanefnd „séu þeir fáanlegir“; skráðir sem nefndarmenn 1998 en óvíst hvort þeir tóku sætið.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Jú, nefndin starfaði óformlega. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-167** · *leiðrétt* · [CQ TF – 16. árg. 1998, 2. tbl, bls. 7](https://www.ira.is/wp-content/uploads/2021/07/1998_02tbl.pdf#page=7)  
   Félagatal ÍRA: „Bergur Axselsson“ TF3BX leiðrétt í „Bergur Axelsson“ (sbr. fundargerð stjórnar á bls. 6).  
   **Svar (AI-rannsókn 15.12.2026 (óstaðfest af ÍRA)):** Rétt leiðrétt — Bergur Axelsson, TF3BX (áður TF3BXN, sbr. 1978-d14-01, 1998-c16-02 bls. 6 og 1999-c17-02).  
@@ -1012,6 +775,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   DX-Hornið: kallmerkin „FOFI“ og „FOMIZ“ eru prentuð svo (líklega FO0FI og FO0MIZ, núllið vantar) og eru ekki skráð.  
   **Svar (AI-rannsókn 15.12.2026 (óstaðfest af ÍRA)):** Já, núllið vantar — rétt kallmerki eru FO0FI (W6RJ/W6KR, Austral Islands apríl 1998) og FO0MIZ (JA1BK, Austral/Marquesas Islands apríl 1998).  
   *(leyst)*
+- **V-171** · *óvíst* · [CQ TF – 16. árg. 1998, 2. tbl, bls. 15](https://www.ira.is/wp-content/uploads/2021/07/1998_02tbl.pdf#page=15)  
+  Verður hætt við CW: greinin er þýdd úr CQ en þýðandi ekki nefndur; TF3HP skrifar innganginn og er líklega þýðandinn, en hann er aðeins skráður sem nefndur.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, Haraldur TF3HP þýddi greinina. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-172** · *óvíst* · [CQ TF – 16. árg. 1998, 3. tbl, bls. 6](https://www.ira.is/wp-content/uploads/2021/07/1998_03tbl.pdf#page=6)  
   Ýmislegt: klausan um dræma þátttöku í TF-útileikunum 1997 er ekki sérstaklega undirrituð („sendið mér línu“); líklega skrifuð af ritstjóranum TF5BW, sem undirritar næstu klausu, en höfundur er ekki skráður.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, klausan um TF-útileikana 1997 er eftir ritstjórann Brynjólf Jónsson, TF5BW. Sjónræn skoðun á PDF bls. 6 sýnir að efri klausan (um vitakeppni) er sérstaklega undirrituð „73 de TF3HP“, en þar á eftir kemur samfelldur hluti ritstjóra án skilalínu — fyrst klausan um útileikana (sem spyr hvort ástæða sé til að gefa út sérstakt blað af CQ TF og lýkur á „sendið mér línu og það mun byrtast í næsta blaði“) og beint þar undir skilafrestur næsta blaðs, undirritað „73 de Ritstj. TF5BW“.  
@@ -1027,6 +794,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-175** · *ósamræmi* · [CQ TF – 16. árg. 1998, 4. tbl, bls. 12](https://www.ira.is/wp-content/uploads/2021/07/1998_04tbl.pdf#page=12)  
   Efnisyfirlit á forsíðu nefnir greinina „Heimsókn hjá TF3RA í Reykjavík“ en fyrirsögnin á bls. 12 og textinn segja TF3EA (Einar); hér er notað TF3EA.  
   **Svar (AI-rannsókn 15.12.2026 (óstaðfest af ÍRA)):** Rétt — greinin fjallar um Einar Pálsson, TF3EA (leyfisbréf nr. 1, sbr. texta bls. 12); „TF3RA“ í efnisyfirliti á forsíðu er prentvilla.  
+  *(leyst)*
+- **V-176** · *óvíst* · [CQ TF – 16. árg. 1998, 4. tbl, bls. 13](https://www.ira.is/wp-content/uploads/2021/07/1998_04tbl.pdf#page=13)  
+  Greinin „Heimsókn hjá TF3EA“ er úr norska Amatørradio 1971 eftir LA7PC; eftirmálinn er undirritaður LA0BX (TF5SJ). Ekki er tekið fram hver þýddi greinina – var það LA0BX?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, sá sem þýddi var Sigfús LA5SJ / LA0BX. Rétt eins og skráð er.  
   *(leyst)*
 - **V-177** · *ósamræmi* · [CQ TF – 16. árg. 1998, 5. tbl](https://www.ira.is/wp-content/uploads/2016/10/cqtf_16arg_1998_01tbl.pdf)  
   Í issues.json vísar slóðin fyrir þetta hefti á skrána cqtf_16arg_1998_01tbl.pdf, en PDF-skráin sjálf er 5. tbl. 16. árg., desember 1998.  
@@ -1056,6 +827,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Í fundargerð stjórnarfundar 9. des. 1998 er kallmerki Sigurðar Lýðssonar prentað ófullgert „TF3__“. Hvert er kallmerki hans?  
   **Svar (AI-rannsókn 15.12.2026 (óstaðfest af ÍRA)):** Kallmerki Sigurðar Lýðssonar er TF3BA (staðfest í félagatölum 2001-c19-04 til 2007-c25-02 og í 2009-c27-03: „Sigurður Lýðsson, TF3BA“).  
   *(leyst)*
+- **V-184** · *annað* · [CQ TF – 17. árg. 1999, 1. tbl, bls. 8](https://www.ira.is/wp-content/uploads/2016/10/cqtf_17arg_1999_01tbl.pdf#page=8)  
+  Greinin „Loftnetið“ (bls. 8–9) er þýtt aprílgabb eftir Joe Speroni, AH0A, dagsett 1. apríl 1997; þýðandi er ekki nefndur.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Þýðandi var TF3VS. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-185** · *ósamræmi* · [CQ TF – 17. árg. 1999, 1. tbl, bls. 13](https://www.ira.is/wp-content/uploads/2016/10/cqtf_17arg_1999_01tbl.pdf#page=13)  
   Síðuhausinn á bls. 13 og 15 segir „CQ TF febrúar 1998“ en blaðið er frá febrúar 1999 (aðrar síður og forsíða); líklega prentvilla.  
   **Svar (AI-rannsókn 15.12.2026 (óstaðfest af ÍRA)):** Já, prentvilla/umbrotsmistök í síðuhaus bls. 13 og 15 („CQ TF febrúar 1998“ úr gömlu sniðmáti); blaðið er frá febrúar 1999.  
@@ -1081,7 +856,7 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   **Svar (AI-rannsókn 15.12.2026 (óstaðfest af ÍRA)):** Staðfest — sami maður (Bergur Axelsson), uppfærði úr nýliðaleyfi (TF3BXN) í almennt leyfi (TF3BX).  
   *(leyst)*
 - **V-191** · *annað*  
-  Guðlaugur K. Jónsson: TF8GX (1998-c16-02, 1999-c17-02, 1999-c17-03, 2000-c18-02, 2001-c19-01, 2001-c19-04, 2001-c19-05, 2002-c20-01, 2002-c20-02, 2002-c20-03, 2003-c21-02, 2004-c22-02, 2004-c22-05, 2005-c23-02, 2009-c27-03, 2009-c27-04, 2010-c28-04, 2011-c29-01, 2011-c29-02, 2011-c29-03, 2012-c30-01, 2018-c32-01, 2025-c39-02); TF8GXT (1997-c15-02). Munurinn er aðeins N eða T aftast, sem táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo þetta er líklega sami maður sem fékk nýtt leyfi. Í skránni eru kallmerkin nú aðskilin.  
+  Guðlaugur K. Jónsson: TF8GX (1998-c16-02, 1999-c17-02, 1999-c17-03, 2000-c18-02, 2001-c19-01, 2001-c19-04, 2001-c19-05, 2002-c20-01, 2002-c20-02, 2002-c20-03, 2003-c21-02, 2004-c22-01, 2004-c22-02, 2004-c22-05, 2005-c23-02, 2009-c27-03, 2009-c27-04, 2010-c28-04, 2011-c29-01, 2011-c29-02, 2011-c29-03, 2012-c30-01, 2018-c32-01, 2025-c39-02); TF8GXT (1997-c15-02). Munurinn er aðeins N eða T aftast, sem táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo þetta er líklega sami maður sem fékk nýtt leyfi. Í skránni eru kallmerkin nú aðskilin.  
   **Svar (AI-rannsókn 15.12.2026 (óstaðfest af ÍRA)):** Staðfest — sami maður (Guðlaugur K. Jónsson), uppfærði úr tæknileyfi (TF8GXT) í almennt leyfi (TF8GX, tók A-próf í ágúst 1997, sbr. 1997-c15-04 bls. 11).  
   *(leyst)*
 - **V-192** · *ósamræmi*  
@@ -1284,6 +1059,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Norski gesturinn LA2RR er nefndur „Ole Garpestad“ í þessu blaði en „Ole Garpested“ í 4. tbl. 2000. Hvor ritháttur er réttur?  
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** Ole Garpestad er réttur ritháttur (LA2RR, norski formaður NRAU og síðar forseti IARU Region 1 og varaforseti IARU; einnig rétt ritað „Ole Garpestad“ í CQ TF 1999, 4. og 5. tbl.). „Ole Garpested“ í 4. tbl. 2000 er prentvilla.  
   *(leyst)*
+- **V-243** · *óvíst* · [CQ TF – 18. árg. 2000, 5. tbl, bls. 4](https://www.ira.is/wp-content/uploads/2016/10/cqtf_18arg_2000_05tbl.pdf#page=4)  
+  Fundargerð 2.11.2000: TF3AO, TF3LA og TF3LFT „hafa verið beðnir um að ganga í“ undirbúningsnefnd NRAU-formannafundar „og er ekki annað vitað en að svo verði“. Skráðir sem nefndarmenn; gengu þeir í nefndina?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, þeir voru að undirbúa fundinn sem haldinn var í Borgarnesi 2005. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-244** · *óvíst* · [CQ TF – 18. árg. 2000, 5. tbl, bls. 12](https://www.ira.is/wp-content/uploads/2016/10/cqtf_18arg_2000_05tbl.pdf#page=12)  
   Í „JOTA 2000“ eru stjórnendur TF8JAM nefndir „Gulli, GX, Smári, SM og Óli, MLT“; Gulli er TF8GX og Óli talinn TF3MLT, en fullt kallmerki Smára kemur ekki fram. Hvert er kallmerki hans?  
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** Kallmerki Smára er TF8SM (Sigurður Smári Hreinsson, Garði; staðfest m.a. í félagatali CQ TF 2000, 2. tbl., bls. 7 og í CQ TF 2001, 1. tbl., bls. 10: „við Smári (TF8SM)“). Einnig staðfest að „Óli, MLT“ er Ólafur B. Ólafsson, TF3MLT (CQ TF 2000, 2. tbl. bls. 7 og 4. tbl. bls. 7).  
@@ -1389,7 +1168,7 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** Bæði tvö lönd og prentvilla (tengist V-300): Níels Jensen Kristjánsson (búsettur í Calgary, Alberta í Kanada, d. 2006/2007) bar bæði íslenska kallmerkið TF3NJ (frá 1996-c14-01) og kanadíska kallmerkið VE6NJK (Alberta = svæði 6, staðfest í 1997-c15-01, 1998-c16-05, 1999-c17-04 og 2001-c19-04). „VE3NJK“ á forsíðu 1998-c16-02 (bls. 1) er prentvilla (6→3) fyrir VE6NJK.  
   *(leyst)*
 - **V-270** · *ósamræmi*  
-  Sigfús Jónsson kemur fyrir með fleiri en einu kallmerki: LA0BX (1998-c16-03, 2000-c18-05, 2001-c19-02, 2001-c19-03, 2004-c22-01, 2006-c24-01, 2006-c24-02); TF5SJ (2000-c18-02, 2001-c19-01, 2001-c19-02, 2002-c20-04, 2003-c21-01, 2003-c21-02, 2003-c21-03, 2003-c21-04, 2004-c22-04, 2005-c23-02, 2005-c23-04, 2005-c23-05). Prentvilla, eða skipti viðkomandi um kallmerki?  
+  Sigfús Jónsson kemur fyrir með fleiri en einu kallmerki: LA0BX (1998-c16-03, 1998-c16-04, 2000-c18-05, 2001-c19-02, 2001-c19-03, 2004-c22-01, 2006-c24-01, 2006-c24-02); TF5SJ (2000-c18-02, 2001-c19-01, 2001-c19-02, 2002-c20-04, 2003-c21-01, 2003-c21-02, 2003-c21-03, 2003-c21-04, 2004-c22-04, 2005-c23-02, 2005-c23-04, 2005-c23-05). Prentvilla, eða skipti viðkomandi um kallmerki?  
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** Tvö raunveruleg kallmerki og ein prentvilla — Sigfús Jónsson bjó í Noregi með norska kallmerkið LA0BX og íslenska kallmerkið TF5SJ (staðfest í tugum blaða 1980–2011; TF5SJ í TF_kallmerki_2026). „TF5S/LA0BX“ við greinina „Elding“ í 2001-c19-01 bls. 13 er prentvilla fyrir TF5SJ/LA0BX (J féll niður; TF5S var kallmerki Stefáns Þórhallssonar á Norðurlandi, sbr. 1998-c16-04 og V-194).  
   *(leyst)*
 - **V-271** · *ósamræmi*  
@@ -1513,7 +1292,7 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** Prentvilla (J→K) í 2001-c19-04 bls. 6 („Níels J. Kristjánsson TF3NK/VE6NJK“). Rétt íslenskt kallmerki Níelsar J. Kristjánssonar (sami maður og í V-269, d. 2006/2007) var alla tíð TF3NJ (frá 1996-c14-01 til minningarorða í 2008-c26-02 bls. 10; TF3NK birtist aldrei annars staðar).  
   *(leyst)*
 - **V-301** · *annað*  
-  Ólafur Þ. Guðjónsson: TF3MX (2002-c20-02, 2003-c21-02, 2004-c22-02, 2005-c23-02, 2006-c24-02, 2007-c25-02); TF3MXN (2001-c19-04). Munurinn er aðeins N eða T aftast, sem táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo þetta er líklega sami maður sem fékk nýtt leyfi. Í skránni eru kallmerkin nú aðskilin.  
+  Ólafur Þ. Guðjónsson: TF3MX (2002-c20-02, 2003-c21-02, 2004-c22-01, 2004-c22-02, 2005-c23-02, 2006-c24-02, 2007-c25-02); TF3MXN (2001-c19-04). Munurinn er aðeins N eða T aftast, sem táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo þetta er líklega sami maður sem fékk nýtt leyfi. Í skránni eru kallmerkin nú aðskilin.  
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** Staðfest — sami maður (Ólafur Þ. Guðjónsson, Ánalandi 6, 108 Reykjavík, s. 568 1517, olafur.g@isl.is í báðum félagatölum), hafði nýliðaleyfið TF3MXN (frá a.m.k. 1982, sbr. 1982-d17-01, og enn í 2001-c19-04) og uppfærði í almennt leyfi (TF3MX) fyrir félagatal 2002-c20-02 bls. 10.  
   *(leyst)*
 - **V-302** · *annað*  
@@ -1608,9 +1387,17 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Frá formanni: „Villi TF3VS“ er skráður sem Vilhjálmur Í. Sigurjónsson út frá nafni hans með TF3VS á bls. 9 í sama blaði.  
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** Já, „Villi TF3VS“ er Vilhjálmur Í. Sigurjónsson (sbr. félagatöl 2000–2005, 3. og 4. tbl. 2002 og bls. 9 í sama blaði).  
   *(leyst)*
+- **V-325** · *óvíst* · [CQ TF – 22. árg. 2004, 1. tbl, bls. 7](https://www.ira.is/wp-content/uploads/2016/10/cqtf_22arg_2004_01tbl.pdf#page=7)  
+  Turninn: gamansagan er eftir Andy Clark WA4PRF og undirrituð „73, de TF3VS“; TF3VS er skráður sem þýðandi en það er ekki sagt berum orðum.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, TF3VS var þýðandi Rétt eins og skráð er.  
+  *(leyst)*
 - **V-326** · *óvíst* · [CQ TF – 22. árg. 2004, 1. tbl, bls. 15](https://www.ira.is/wp-content/uploads/2016/10/cqtf_22arg_2004_01tbl.pdf#page=15)  
   Úr ýmsum áttum: DX-hlutinn (virkustu TF-kallmerkin á DX Summit) er undirritaður „73 de LA0BX sigfus@start.no“ og LA0BX skráður höfundur hans. Hver er LA0BX?  
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** LA0BX er Sigfús Jónsson, TF5SJ/LA0BX, búsettur í Noregi (sbr. 3. tbl. 1998, 2. tbl. 2000, 4. tbl. 2002 bls. 15 með sama netfangi `sigfus@start.no`, og 1. tbl. 2005 þar sem hann birtir framhald sömu DX-Summit-samantektar).  
+  *(leyst)*
+- **V-327** · *annað* · [CQ TF – 22. árg. 2004, 1. tbl, bls. 16](https://www.ira.is/wp-content/uploads/2016/10/cqtf_22arg_2004_01tbl.pdf#page=16)  
+  Frá skemmtikvöldi ÍRA 24.01.04: myndasíða án myndatexta, enginn er nafngreindur. Geta félagar nafngreint fólkið á myndunum?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** (1) TF3SA, TF3MX, TF8GX, TF3AO og TF8SM. / (2) TF3JX, TF8GX, TF3JK, TF8SM og TF3BG. / (3) TF3-Ø33, TF3FHT, TF3MX, TF3HP og TF3SNN. Rétt eins og skráð er.  
   *(leyst)*
 - **V-328** · *leiðrétt* · [CQ TF – 22. árg. 2004, 2. tbl, bls. 2](https://www.ira.is/wp-content/uploads/2016/10/cqtf_22arg_2004_02tbl.pdf#page=2)  
   Í haus blaðsins er varaformaður prentaður „Sveinbjörn Jónsson TF8VET“; í 1. tbl. 2004 og félagatalinu (bls. 8) er hann TF3VET, svo skráð er TF3VET.  
@@ -1687,6 +1474,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-346** · *ósamræmi* · [CQ TF – 23. árg. 2005, 1. tbl, bls. 4](https://www.ira.is/wp-content/uploads/2016/10/cqtf_23arg_2005_01tbl.pdf#page=4)  
   Í fundargerð stjórnarfundar 2. des. 2004 er TF1VG talinn meðal fundarmanna; í stjórnarlista er Valtýr Einarsson með TF3VG. Er TF1VG annað kallmerki Valtýs eða prentvilla?  
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** TF1VG var nýtt kallmerki Valtýs Einarssonar eftir flutning frá Reykjavík (TF3VG) til Hveragerðis (Borgarhrauni 5, 810 Hveragerði, kallsvæði 1), sbr. félagatöl 2005–2007 (2. tbl. 2005 bls. 9) og aðalfundargerð í 3. tbl. 2005. Ekki prentvilla — stjórnarlistinn í haus blaðsins var óuppfærður.  
+  *(leyst)*
+- **V-347** · *ósamræmi* · [CQ TF – 23. árg. 2005, 1. tbl, bls. 7](https://www.ira.is/wp-content/uploads/2016/10/cqtf_23arg_2005_01tbl.pdf#page=7)  
+  Í greininni um Eggert Steinsen TF3AS segir að tillagan um heiðursfélaga hafi verið samþykkt á stjórnarfundi 03.01.2005, en í fundargerðinni (bls. 4) er fundurinn dagsettur 04.01.'05. Hvor dagsetningin er rétt?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** 4. janúar er rétt dagsetning. Rétt eins og skráð er.  
   *(leyst)*
 - **V-348** · *óvíst* · [CQ TF – 23. árg. 2005, 1. tbl, bls. 15](https://www.ira.is/wp-content/uploads/2016/10/cqtf_23arg_2005_01tbl.pdf#page=15)  
   Í greininni „Radíóskátar“ er vísað á „Konráð“; hann er skráður sem Konráð Þórisson TF3KE út frá JOTA-greininni í sama blaði. Er það rétt?  
@@ -1832,6 +1623,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Í lista yfir mætta á aðalfund 2006 er kallmerkið TF3SSN; meðstjórnandinn heitir TF3SNN. Er um prentvillu að ræða eða annan mann? Skráð eins og prentað.  
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** Prentvilla fyrir TF3SNN (Sveinn Bragi Sveinsson). Kallmerkið TF3SSN var ekki til; misritunin TF3SSN um Svein Braga kemur nokkrum sinnum fyrir í CQ TF (m.a. 21. árg. 3. tbl. 2003, 23. árg. 3. tbl. 2005 og 25. árg. 3. tbl. 2007), en öll félagatöl ÍRA 2003–2007 og stjórnarlistar staðfesta TF3SNN.  
   *(leyst)*
+- **V-384** · *óvíst* · [CQ TF – 24. árg. 2006, 3. tbl, bls. 9](https://www.ira.is/wp-content/uploads/2016/10/cqtf_24arg_2006_03tbl.pdf#page=9)  
+  Greinin „TF3GB heiðraður“ er óundirrituð og stendur við hlið greinar Hrafnkels Eiríkssonar TF3HR um nýja stjórn; ekki ljóst hvort hann skrifaði hana líka. Enginn höfundur skráður.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** TF3HR. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-385** · *leiðrétt* · [CQ TF – 24. árg. 2006, 3. tbl, bls. 9](https://www.ira.is/wp-content/uploads/2016/10/cqtf_24arg_2006_03tbl.pdf#page=9)  
   Höfundur greinarinnar „Ný stjórn Í.R.A.“ er prentaður „Hrafnkell Eyríksson“ en annars staðar í blaðinu Eiríksson; skráð sem Hrafnkell Eiríksson.  
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest (Hrafnkell Eyríksson → Hrafnkell Eiríksson): staðfest í texta sömu bls. 9 („TF3HR Hrafnkell Eiríksson“) og í haus á bls. 2.  
@@ -1955,6 +1750,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-415** · *leiðrétt* · [CQ TF – 25. árg. 2007, 1. tbl, bls. 22](https://www.ira.is/wp-content/uploads/2016/10/cqtf_25arg_2007_01tbl.pdf#page=22)  
   Í haus „Þankastriks“ er höfundur prentaður „Andrés Þórarinnsson“ en neðar á sömu síðu „Andrés Þórarinsson“; skráð sem Andrés Þórarinsson (TF3AM).  
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest (Andrés Þórarinnsson → Andrés Þórarinsson, TF3AM): rétt stafsett neðar á sömu bls. 22 og í félagatölum CQ TF.  
+  *(leyst)*
+- **V-416** · *ósamræmi* · [CQ TF – 25. árg. 2007, 1. tbl, bls. 22](https://www.ira.is/wp-content/uploads/2016/10/cqtf_25arg_2007_01tbl.pdf#page=22)  
+  Í pöntunarlistanum í „Þankastriki“ vantar nr. 12 og Sveinn B. Sveinsson TF3SNN er bæði nr. 16 og 17; greinin talar um 18 sett en formaður (bls. 3) um 20 tæki. Hver var nr. 12 og hve mörg tæki voru pöntuð?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** nr. 12 gekk úr skaftinu. 18 tæki voru pöntuð. Rétt eins og skráð er.  
   *(leyst)*
 - **V-417** · *annað*  
   Oddur Vilhjálmsson: TF3VO (2007-c25-01, 2010-c28-04, 2019-c33-01, 2019-c33-02, 2026-c40-02, 2026-c40-04); TF3VON (2003-c21-02). Munurinn er aðeins N eða T aftast, sem táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo þetta er líklega sami maður sem fékk nýtt leyfi. Í skránni eru kallmerkin nú aðskilin.  
@@ -2164,6 +1963,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Í „Árangur TF-stöðva í CQWW DX-keppnunum“ segir textinn að TF3IRA hafi náð 10.606.304 punktum í CW-keppninni 1997, en í töflu 5 stendur 10.358.889.  
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** 10.358.889 í töflu 5 er rétt lokastaða fyrir TF3IRA í CQ WW CW 1997 (Multi-Multi, 10.210 QSO, 134 svæði, 445 lönd; staðfest einnig í CQ TF 32. árg. 2. og 3. tbl. 2018). Talan „10.606.304“ í meginmáli á bls. 38 er prentvilla sem virðist stafa af samruna við töluna 3.606.304 úr efstu línu töflu 5 (TF3IRA 1988).  
   *(leyst)*
+- **V-470** · *annað* · [CQ TF – 27. árg. 2009, 1. tbl, bls. 40](https://www.ira.is/wp-content/uploads/2016/09/cqtf_27arg_2009_01tbl.pdf#page=40)  
+  Myndasíðurnar „Nýr sjakkur opnaður“ (bls. 40–41, myndir Þór Þórisson TF3GW) hafa engar myndatexta; hverjir eru á myndunum?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** (1) TF3GCN og TF3SA. / (2) TF3AO. / (3) RF magnari. / (4) TF3SG og TF3Y. / (5) TF3HR, TF3PPN og TF3SNN. / (6) TF3HP og TF3SA. / (7) TF3GB. / (8) TF3FHT. / (9) TF3IG. / (10) TF3G. / (11) TF3AO og TF3SNN. / (12) TF3SNN. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-471** · *ósamræmi* · [CQ TF – 27. árg. 2009, 2. tbl, bls. 1](https://www.ira.is/wp-content/uploads/2016/09/cqtf_27arg_2009_02tbl.pdf#page=1)  
   Á forsíðu stendur „2. tbl., 45. árg., apríl 2009“ en skráin merkir blaðið 27. árgang. Hvor árgangstalan er rétt?  
   **Svar (AI-rannsókn 17.12.2026 (óstaðfest af ÍRA)):** Sama skýring og við V-461: 27. árgangur (á ira.is) er samfelld talning útgefinna árganga frá endurræsingu 1979, en 45. árgangur (á forsíðum 2009) var ný talning tekin upp í 1. tbl. 2009 miðað við upphafsár CQ TF 1964 (2009 − 1964 = 45) og notuð á forsíðum 2009–2019 (45.–51. árg.).  
@@ -2240,6 +2043,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Á forsíðu stendur „3. tbl., 45. árg., júní 2009“ en blaðið er skráð sem 27. árg. 2009, 3. tbl. Hvor árgangstalan er rétt?  
   **Svar (AI-rannsókn 19.12.2026 (óstaðfest af ÍRA)):** Bæði árgangsnúmerin byggja á ólíkum talningarkerfum (sbr. V-461 og V-471): 27. árgangur (á ira.is) er samfelld talning útgefinna árganga frá endurræsingu CQ TF 1979 (1. árg. 1979 ... 27. árg. 2009, að frátöldum hléárum 1981–1982, 1984 og 1987), en 45. árgangur á forsíðum 2009 var ný almanaksárstalning frá upphafsári CQ TF 1964 (2009 − 1964 = 45) sem tekin var upp í 1. tbl. 2009 og hélst á forsíðum 2009–2019 (45.–51. árg.).  
   *(leyst)*
+- **V-491** · *annað* · [CQ TF – 27. árg. 2009, 3. tbl, bls. 1](https://www.ira.is/wp-content/uploads/2016/09/cqtf_27arg_2009_03tbl.pdf#page=1)  
+  Forsíðupistillinn „Að loknum aðalfundi 2009“ er óundirritaður; líklega eftir ritstjórann en það kemur ekki fram.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, eftir TF3KX. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-492** · *ósamræmi* · [CQ TF – 27. árg. 2009, 3. tbl, bls. 2](https://www.ira.is/wp-content/uploads/2016/09/cqtf_27arg_2009_03tbl.pdf#page=2)  
   Í stjórnarlistanum á bls. 2 heitir varamaðurinn TF1JI „Ingvar Óskarsson“ en á forsíðu og í fundargerð aðalfundar „Jón Ingvar Óskarsson“; notað er Jón Ingvar Óskarsson.  
   **Svar (AI-rannsókn 19.12.2026 (óstaðfest af ÍRA)):** Jón Ingvar Óskarsson er rétt fullt nafn TF1JI (staðfest á forsíðu og í aðalfundargerð sama blaðs, í félagatölum og stjórnarlistum CQ TF 1983–2026, og lagfært í „Jón Ingvar Óskarsson“ í næstu blöðum, 2009-c27-04 bls. 2 og 2010-c28-01 bls. 2). „Ingvar Óskarsson“ á bls. 2 sleppir einfaldlega fyrra eiginnafninu.  
@@ -2255,6 +2062,14 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-495** · *óvíst* · [CQ TF – 27. árg. 2009, 3. tbl, bls. 17](https://www.ira.is/wp-content/uploads/2016/09/cqtf_27arg_2009_03tbl.pdf#page=17)  
   Í embættismannalista stjórnarfundar 01/2009 stendur „Endurvarpar: TF3GS (TF3GW)“; báðir skráðir sem umsjónarmenn endurvarpa. Hver gegndi embættinu í raun?  
   **Svar (AI-rannsókn 19.12.2026 (óstaðfest af ÍRA)):** Guðmundur Sigurðsson, TF3GS, var að taka við umsjón endurvarpamála af fráfarandi umsjónarmanni Þór Þórissyni, TF3GW (sem stendur því í sviga og aðstoðaði áfram). Þetta staðfestist í 2008-c26-02 bls. 7 og 2008-c26-04 bls. 7 („TF3GS mun taka við endurvarpamálum af TF3GW ásamt Sigga Harðar [TF3WS] og fleirum“), en TF3GW aðstoðaði áfram við TF3RPA í júlí 2009 (2009-c27-04 bls. 49) og TF3RPC í janúar 2010 (2010-c28-02 bls. 4). Í embættismannatöflu 1. júní 2010 (2010-c28-03 bls. 4) eru Guðmundur Sigurðsson (TF3GS) og Sigurður Harðarson (TF3WS) skráðir umsjónarmenn endurvarpa.  
+  *(leyst)*
+- **V-496** · *óvíst* · [CQ TF – 27. árg. 2009, 3. tbl, bls. 19](https://www.ira.is/wp-content/uploads/2016/09/cqtf_27arg_2009_03tbl.pdf#page=19)  
+  „Gamalt og gott (QSL TF5C)“ er merkt „(Aðsent frá TF2JB)“; Jónas Bjarnason skráður höfundur.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, frá TF2JB. Rétt eins og skráð er.  
+  *(leyst)*
+- **V-497** · *annað* · [CQ TF – 27. árg. 2009, 3. tbl, bls. 20](https://www.ira.is/wp-content/uploads/2016/09/cqtf_27arg_2009_03tbl.pdf#page=20)  
+  Höfundur greinarinnar „Frá opnun fjarskiptaminjasafns að Skógum“ talar um „undirritaðan“ en nafn hans er hvergi prentað. Hver skrifaði greinina?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** TF2JB. Rétt eins og skráð er.  
   *(leyst)*
 - **V-498** · *ósamræmi* · [CQ TF – 27. árg. 2009, 3. tbl, bls. 22](https://www.ira.is/wp-content/uploads/2016/09/cqtf_27arg_2009_03tbl.pdf#page=22)  
   Í reglum TF-útileikanna segir í 1. og 4. lið að 40/30/20/17/15/12/10 metrar reiknist sem eitt band en í 8. lið (lokaárangur) aðeins 40/20/15/10 metrar.  
@@ -2416,6 +2231,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Í töflu yfir embættismenn er PFS tengiliður skráður „Jónas Bjarnason, TF3JB“ (leyfisbréf nr. 80) en annars staðar í blaðinu er hann TF2JB með sama leyfisbréfsnúmer; skráð sem TF2JB. Er TF3JB prentvilla eða eldra kallmerki hans?  
   **Svar (AI-rannsókn 19.12.2026 (óstaðfest af ÍRA)):** Eldra kallmerki sem slæddist inn af vana (sbr. V-478 og V-523). Jónas Bjarnason (leyfisbréf nr. 80) bar áður TF3JB í Reykjavík, notaði TF2JB árin 2007–2012 meðan hann bjó á Hvanneyri (kallsvæði 2, sbr. 2010-c28-02 bls. 33 „TF3JB (nú TF2JB)“) og tók aftur upp TF3JB síðla árs 2012. Virkt kallmerki hans í júlí 2010 var TF2JB.  
   *(leyst)*
+- **V-538** · *ósamræmi* · [CQ TF – 28. árg. 2010, 3. tbl, bls. 8](https://www.ira.is/wp-content/uploads/2016/09/cqtf_28arg_2010_03tbl.pdf#page=8)  
+  Í töflunni í „Frá „pile-up“ keppni á aðalfundi ÍRA“ fær TF3KB flest stig (10) en í fundargerð aðalfundar (bls. 12) segir að TF2JB hafi staðið sig best og TF3KB er ekki nefndur. Hvort er rétt?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Átt er við að KB stóð sig best í heild, en JB stóð sig best hvað varðar viðtöku á kallmerkjum á SSB. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-539** · *óvíst* · [CQ TF – 28. árg. 2010, 3. tbl, bls. 9](https://www.ira.is/wp-content/uploads/2016/09/cqtf_28arg_2010_03tbl.pdf#page=9)  
   Aðalfundargerðin segir aðeins að Eggert Steinsen, TF3AS, heiðursfélagi, hafi látist á starfstímabilinu 2009–2010; árið 2009 er sett sem ár heiðursfélagaaðildar í embættaskrá án nánari heimildar.  
   **Svar (AI-rannsókn 19.12.2026 (óstaðfest af ÍRA)):** Leiðrétting þörf í embættaskrá! Eggert Steinsen, TF3AS, var kjörinn heiðursfélagi ÍRA í janúar 2005 (einróma stjórnarsamþykkt í janúar 2005 og formlega sæmdur gullmerki félagsins vorið 2005; staðfest í 2005-c23-01 bls. 4 og 7, 2005-c23-02 bls. 3 og 2005-c23-03 bls. 4), ekki árið 2009. Hann lést í janúar 2010 (2010-c28-01 bls. 1).  
@@ -2461,11 +2280,11 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   **Svar (AI-rannsókn 19.12.2026 (óstaðfest af ÍRA)):** Ekki prentvilla — sami maður (Georg Kulp), leyfisuppfærsla og kallmerkjaskipti: bar nýliðakallmerkið TF3MSN (2006–2009) og fékk TF3GZ eftir að hafa staðist G-próf 23. janúar 2010 (staðfest orðrétt í 2010-c28-02 bls. 4: „Georg Kúlp (áður TF3MSN); nú TF3GZ“). (Ath. að í 1977-d13-01 tilheyrði TF3MSN áður öðrum manni, Guðmundi H. Ágústssyni/Ákasyni.)  
   *(leyst)*
 - **V-550** · *ósamræmi*  
-  Gísli G. Ófeigsson kemur fyrir með fleiri en einu kallmerki: TF3G (2010-c28-02, 2010-c28-03, 2010-c28-04, 2011-c29-01, 2011-c29-02, 2011-c29-03, 2011-c29-04, 2012-c30-01, 2012-c30-02, 2012-c30-03, 2013-c31-01, 2019-c33-04, 2020-c34-04, 2021-c35-01, 2024-c38-01, 2024-c38-02, 2024-c38-03, 2026-c40-02, 2026-c40-03); TF3US (1997-c15-02, 1998-c16-02, 1999-c17-02, 2000-c18-02, 2001-c19-04, 2002-c20-02, 2003-c21-02, 2006-c24-02, 2007-c25-02, 2009-c27-01). Prentvilla, eða skipti viðkomandi um kallmerki?  
+  Gísli G. Ófeigsson kemur fyrir með fleiri en einu kallmerki: TF3G (2009-c27-01, 2010-c28-02, 2010-c28-03, 2010-c28-04, 2011-c29-01, 2011-c29-02, 2011-c29-03, 2011-c29-04, 2012-c30-01, 2012-c30-02, 2012-c30-03, 2013-c31-01, 2019-c33-04, 2020-c34-04, 2021-c35-01, 2024-c38-01, 2024-c38-02, 2024-c38-03, 2026-c40-02, 2026-c40-03); TF3US (1997-c15-02, 1998-c16-02, 1999-c17-02, 2000-c18-02, 2001-c19-04, 2002-c20-02, 2003-c21-02, 2006-c24-02, 2007-c25-02, 2009-c27-01). Prentvilla, eða skipti viðkomandi um kallmerki?  
   **Svar (AI-rannsókn 19.12.2026 (óstaðfest af ÍRA)):** Ekki prentvilla — sami maður (Gísli G. Ófeigsson), úthlutun einsstafskallmerkis: bar TF3US frá 1978 (1978-d14-01 bls. 4) til 2009 þegar hann fékk einsstafskallmerkið TF3G (meðmæli stjórnar í 2009-c27-01 bls. 42; staðfest orðrétt í 2009-c27-04 bls. 46 „Gísli, TF3G (áður TF3US)“ og 2010-c28-02 bls. 33 „Gísli Ófeigsson, TF3US (nú TF3G)“). (Ath. varðandi aliases.json: TF3G má ekki tengja almennt við Einar Pálsson TF3EA heldur einungis við 1935-kortið, sbr. V-545.)  
   *(leyst)*
 - **V-551** · *annað*  
-  Guðmundur Ingi Hjálmtýsson: TF3IG (2010-c28-02, 2010-c28-04, 2011-c29-04, 2012-c30-04, 2013-c31-01, 2013-c31-02, 2018-c32-01, 2019-c33-01, 2019-c33-02, 2019-c33-03, 2020-c34-01, 2020-c34-02, 2022-c36-01, 2022-c36-03, 2024-c38-02, 2026-c40-02); TF3IGN (2006-c24-04, 2009-c27-04, 2010-c28-01). Munurinn er aðeins N eða T aftast, sem táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo þetta er líklega sami maður sem fékk nýtt leyfi. Í skránni eru kallmerkin nú aðskilin.  
+  Guðmundur Ingi Hjálmtýsson: TF3IG (2010-c28-02, 2010-c28-04, 2011-c29-04, 2012-c30-04, 2013-c31-01, 2013-c31-02, 2018-c32-01, 2019-c33-01, 2019-c33-02, 2019-c33-03, 2020-c34-01, 2020-c34-02, 2022-c36-01, 2022-c36-03, 2024-c38-02, 2026-c40-02); TF3IGN (2006-c24-04, 2009-c27-01, 2009-c27-04, 2010-c28-01). Munurinn er aðeins N eða T aftast, sem táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo þetta er líklega sami maður sem fékk nýtt leyfi. Í skránni eru kallmerkin nú aðskilin.  
   **Svar (AI-rannsókn 19.12.2026 (óstaðfest af ÍRA)):** Staðfest — sami maður (Guðmundur Ingi Hjálmtýsson), leyfisuppfærsla: bar N-kallmerkið TF3IGN (2006–2009) og uppfærði í G-kallmerkið TF3IG eftir að hafa staðist G-próf 23. janúar 2010 (staðfest orðrétt í 2010-c28-02 bls. 4: „Guðmundur I. Hjálmtýsson (áður TF3IGN); nú TF3IG“).  
   *(leyst)*
 - **V-552** · *ósamræmi*  
@@ -2475,6 +2294,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-553** · *ósamræmi* · [CQ TF – 28. árg. 2010, 4. tbl, bls. 1](https://www.ira.is/wp-content/uploads/2016/09/cqtf_28arg_2010_04tbl.pdf#page=1)  
   Á forsíðu stendur „4. tbl., 46. árgangur“ en skráin (ira.is) telur þetta 28. árgang 2010. Hvort er rétt árgangsnúmer?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Sama skýring og við V-461, V-511, V-527 og V-536: bæði árgangsnúmerin byggja á ólíkum talningarkerfum. 28. árgangur (á ira.is) telur útgefna árganga frá endurræsingu CQ TF 1979, en 46. árgangur á forsíðum 2010 (sbr. bls. 1: „4. tbl., 46. árgangur“) er almanaksárstalning frá upphafsári 1964 (2010 − 1964 = 46).  
+  *(leyst)*
+- **V-554** · *ósamræmi* · [CQ TF – 28. árg. 2010, 4. tbl, bls. 7](https://www.ira.is/wp-content/uploads/2016/09/cqtf_28arg_2010_04tbl.pdf#page=7)  
+  Í yfirliti um félagsaðstöðuna (bls. 7) eru nýju Markus-stólarnir sagðir keyptir 19. ágúst í lið 9 en 18. ágúst í lið 10.d, og ljósritunarvélin tekin í notkun 7. ágúst í lið 9 en tengd 8. ágúst í lið 10.c.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Markus stólarnir voru keyptir í IKEA 18. ágúst en farið með þá í Skeljanes 19. ágúst. Gamla ljósritunarvélin var flutt upp úr kjallaranum 7. ágúst og tengd daginn eftir, 9. ágúst. Rétt eins og skráð er.  
   *(leyst)*
 - **V-555** · *ósamræmi* · [CQ TF – 28. árg. 2010, 4. tbl, bls. 8](https://www.ira.is/wp-content/uploads/2016/09/cqtf_28arg_2010_04tbl.pdf#page=8)  
   Þátttaka í TF útileikunum 2010 er á bls. 8 sögð svipuð og 2009 (um 20 kallmerki), en í grein TF3KX (bls. 12) var hún minni (11 loggar á móti 20, 21 kallmerki á móti 32) og í fundargerð (bls. 28) heyrðust 23 TF-kallmerki.  
@@ -2487,6 +2310,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-557** · *ósamræmi* · [CQ TF – 28. árg. 2010, 4. tbl, bls. 10](https://www.ira.is/wp-content/uploads/2016/09/cqtf_28arg_2010_04tbl.pdf#page=10)  
   Í pistlinum „Frá formanni“ (bls. 10) er núgildandi reglugerð um starfsemi radíóamatöra sögð nr. 308 frá 19. apríl 2004, en í greininni „QRV á amatörböndum erlendis?“ (bls. 18) nr. 348/2004. Hvort númerið er rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Nr. 348/2004 er rétt (Reglugerð um starfsemi radíóáhugamanna nr. 348/2004, gefin út 19. apríl 2004; staðfest á reglugerd.is / island.is, á bls. 18 sama blaðs, í 2004-c22-03 bls. 8, 2008-c26-02 bls. 28, 2008-c26-04 bls. 28 og víðar í CQ TF 2011–2026; sbr. einnig V-444). „nr. 308“ á bls. 10 er prentvilla (4 → 0).  
+  *(leyst)*
+- **V-558** · *óvíst* · [CQ TF – 28. árg. 2010, 4. tbl, bls. 11](https://www.ira.is/wp-content/uploads/2016/09/cqtf_28arg_2010_04tbl.pdf#page=11)  
+  Í EME-grein TF3CY er nefnt að hann hafi reynt samband við „W1GJ“; gæti verið prentvilla fyrir W7GJ eða W1JJ sem nefndir eru í sömu grein. Kallmerkið er skráð eins og prentað er.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, þetta er rétt það á að vera W7GJ. Rétt eins og skráð er.  
   *(leyst)*
 - **V-559** · *óvíst* · [CQ TF – 28. árg. 2010, 4. tbl, bls. 11](https://www.ira.is/wp-content/uploads/2016/09/cqtf_28arg_2010_04tbl.pdf#page=11)  
   Í EME-greininni er hönnuður loftnetsins nefndur „Pop, YU7EF“ en á bls. 4 „Ljubisa, YU7EF“. Skráð sem Ljubisa, YU7EF; er „Pop“ gælunafn hans?  
@@ -2592,6 +2419,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   „Alþjóðamál radioamatöra“ er undirritað „E. P.“ og skráð á Einar Pálsson, formann félagsins; nafnið kemur ekki fram í blaðinu sjálfu.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, rétt skráð á Einar Pálsson (síðar TF3EA), formann ÍRA. Einar Pálsson er nafngreindur formaður félagsins í viðtali í 15. tbl. Útvarpstíðinda (9.9.1946, bls. 346); í 17. tbl. (7.10.1946, bls. 394) segir að stjórnin sjái um efni í fyrstu tvö blöðin, bls. 395 („Alþjóðamál radioamatöra“) er undirritað „E. P.“ og bls. 396 („Bréf“) undirritað „Form.“; í 18. tbl. (21.10.1946, bls. 418–419) er „Morse kunnátta eða ekki“ einnig undirritað „E. P.“ með beinni tilvísun til „alþjóðamáls radioamatöra“; og Einar Pálsson er eini maðurinn í stjórn og nefndum ÍRA 1946–1947 með upphafsstafina E. P. (10. árg., 1. tbl., 20.1.1947, bls. 10).  
   *(leyst)*
+- **V-586** · *óvíst* · [Útvarpstíðindi – 10. árg. 1947, 1. tbl, bls. 10](https://timarit.is/page/5214232)  
+  Magnús Magnússon í fræðslunefnd 1946: er hann sami maður og Magnús Magnússon TF7MC? Hér skráður án kallmerkis.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, það er rétt þetta var TF7MC. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-587** · *óvíst* · [Útvarpstíðindi – 10. árg. 1947, 1. tbl, bls. 10](https://timarit.is/page/5214232)  
   Jón Sigurðsson, meðstjórnandi 1946: er hann sami maður og Jón Sigurðsson TF3JS (minningargrein segir TF3JS hafa gengið í félagið um 1964)? Hér er hann skráður án kallmerkis og ekki tengdur TF3JS.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Nei, ekki sami maður — rétt er að halda þeim aðskildum. Jón Sigurðsson, TF3JS (ritari ÍRA 1968, stöðvarstjóri 4U1ITU í Genf 1968–1970, síðar framkvæmdastjóri Miklagarðs, lést 9. júní 1999) fæddist 8. desember 1941 (minningargrein í Morgunblaðinu 1999 / Tímarit.is) og var því aðeins 4 ára gamall þegar fyrsta stjórn ÍRA var kjörin 21. nóvember 1946. Þetta fellur einnig fullkomlega að minningargrein TF3JA í 1999-c17-03 bls. 4, sem segir TF3JS hafa gengið í ÍRA árið 1964.  
@@ -2643,6 +2474,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-601** · *óvíst* · [CQ TF – 29. árg. 2011, 3. tbl, bls. 11](https://www.ira.is/wp-content/uploads/2016/09/cqtf_29arg_2011_03tbl.pdf#page=11)  
   Embætti ársins 2009 (TF2JB formaður, TF3SG varaformaður, TF3EE gjaldkeri, TF3SNN meðstjórnandi, TF3DX formaður prófnefndar) eru tekin úr myndatexta á bls. 11 um fund 18. ágúst 2009; gert er ráð fyrir að titlarnir eigi við þann tíma.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, rétt ályktað — öll fimm embættin eiga nákvæmlega við árið 2009 (starfsárið 2009–2010). Staðfest í samtímahausi 2009-c27-03 bls. 2 og stjórnarfundargerð nr. 01/2009 frá 2. júní 2009 (2009-c27-03 bls. 17): TF2JB formaður, TF3SG varaformaður, TF3EE gjaldkeri, TF3SNN meðstjórnandi og TF3DX formaður prófnefndar. (Sama ljósmynd af fundinum 18. ágúst 2009 birtist upphaflega í 2009-c27-04 bls. 6.)  
+  *(leyst)*
+- **V-602** · *ósamræmi* · [CQ TF – 29. árg. 2011, 3. tbl, bls. 13](https://www.ira.is/wp-content/uploads/2016/09/cqtf_29arg_2011_03tbl.pdf#page=13)  
+  Piotr Brzozowski, TF3PLN, er sagður með lögheimili í 200 Kópavogi í prófalistanum á bls. 4 en í 221 Hafnarfirði í töflu nýrra kallmerkja á bls. 13.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Hann átti heima í Kópavogi en flutti í Hafnarfjörð og býr í dag í Keflavík. Rétt eins og skráð er.  
   *(leyst)*
 - **V-603** · *ósamræmi* · [CQ TF – 29. árg. 2011, 3. tbl, bls. 17](https://www.ira.is/wp-content/uploads/2016/09/cqtf_29arg_2011_03tbl.pdf#page=17)  
   Eldra orðalag 16. gr. félagslaga er tilgreint á tvo vegu: „með tölvupósti eða með auglýsingu í CQ TF“ í „Frá formanni“ (bls. 5) en „bréflega eða með auglýsingu í CQ TF“ í fundargerð aðalfundar (bls. 17). Hvort er rétt?  
@@ -2956,6 +2791,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Haraldur Þórðarson, TF3HP, segist á aðalfundi hafa verið formaður „í áratug“ en engin ár eru nefnd. Embættið er því ekki skráð.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Rétt er að skrá ekki embættið úr þessari ótímasettu tilvísun, en nákvæm formannstíð Haralds Þórðarsonar (TF3HP) er þekkt og þegar skráð í data/officials.json: hann tók við formennsku 14. ágúst 1996 (þegar TF3T lét af embætti, sbr. 1996-c14-01 bls. 1) og sat samfellt til aðalfundar 2007 þegar Hrafnkell Eiríksson (TF3HR) tók við (2007-c25-03 bls. 3), þ.e. í tæp 11 ár (1996–2007).  
   *(leyst)*
+- **V-681** · *ósamræmi* · [CQ TF – 30. árg. 2012, 3. tbl, bls. 23](https://www.ira.is/wp-content/uploads/2016/09/cqtf_30arg_2012_03tbl.pdf#page=23)  
+  Tillaga TF3BJ um 23. grein er sögð felld með 13 atkvæðum gegn 4 á bls. 23, en með 11 gegn 4 á bls. 24. Hvor talan er rétt?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Rétt er 11 gegn 4. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-682** · *óvíst* · [CQ TF – 30. árg. 2012, 3. tbl, bls. 24](https://www.ira.is/wp-content/uploads/2016/09/cqtf_30arg_2012_03tbl.pdf#page=24)  
   Nokkrir eru aðeins nefndir með kallmerki í heftinu: TF3KJ og TF6JZ (aðalfundur), TF3IG og TF8TTY (bls. 10), TF3FIN (bls. 13) og TF2CL, TF2CT, TF2MSN og TF3EJ (bls. 15). Hver voru þau?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Allir níu eru ótvírætt staðfestir úr félagatölum og öðrum tölublöðum CQ TF (site/data/cqtf.json): TF3KJ = Karl Jóhann Lilliendahl (einnig ritað Carl Jóhann Lilliendahl; 2005-c23-02 bls. 8); TF6JZ = Jóhann Zoëga (2001-c19-02 bls. 1); TF3IG = Guðmundur Ingi Hjálmtýsson (áður TF3IGN; 2010-c28-02 bls. 4 og 9); TF8TTY = Róbert Harrý Jónsson (2010-c28-04 bls. 5 og 2012-c30-02 bls. 11); TF3FIN = Gunnar Svanur Hjálmarsson (2011-c29-02 bls. 5 og 2012-c30-02 bls. 26); TF2CL = Claudio Corcione (2012-c30-04 bls. 8–9); TF2CT = Ægir Þór Ólafsson (2005-c23-02 bls. 9 og 2022-c36-02 bls. 12); TF2MSN = Óðinn Þór Hallgrímsson (2011-c29-03 bls. 29 og 44); TF3EJ = Jakob Helgason (1989-c7-01 bls. 2–3).  
@@ -3047,6 +2886,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-704** · *leiðrétt* · [CQ TF – 30. árg. 2012, 4. tbl, bls. 37](https://www.ira.is/wp-content/uploads/2016/09/cqtf_30arg_2012_04tbl.pdf#page=37)  
   Meðal mættra á stjórnarfundi nr. 4/2012 er „TF3WIN“; skráð er TF2WIN (Sigurður Óskar Óskarsson, varamaður í stjórn).  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest — „TF3WIN“ á bls. 37 er prentvilla (2 → 3) fyrir TF2WIN (Sigurður Óskar Óskarsson, varamaður í stjórn 2012–2013, rétt skráður TF2WIN í haus á bls. 2 og í 15. lið sömu fundargerðar á bls. 38).  
+  *(leyst)*
+- **V-705** · *ósamræmi* · [CQ TF – 30. árg. 2012, 4. tbl, bls. 37](https://www.ira.is/wp-content/uploads/2016/09/cqtf_30arg_2012_04tbl.pdf#page=37)  
+  Sambönd frá TF8IRA á vitahelginni eru sögð um 400 (bls. 11 og 23) en um 300 í fundargerð stjórnar á bls. 37. Hvor talan er rétt?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Um 300 er rétt, fyrri talan var ágiskun áður en samböndin voru talin í loggnum. Rétt eins og skráð er.  
   *(leyst)*
 - **V-706** · *ósamræmi* · [CQ TF – 30. árg. 2012, 4. tbl, bls. 39](https://www.ira.is/wp-content/uploads/2016/09/cqtf_30arg_2012_04tbl.pdf#page=39)  
   Félagið sem beðið var um leyfi til að nota námsefni frá er nefnt SRAL (Finnland) á bls. 38 en SARL á bls. 39. Líklega er átt við SRAL í báðum tilvikum. Er það rétt?  
@@ -3276,6 +3119,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Í nafnalista aðalfundar 2018 eru nöfn og kallmerki í tveimur aðskildum dálkum í textalaginu. Þau eru pöruð saman eftir röð (33 nöfn og 33 kallmerki).  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Staðfest sjónrænt á PDF bls. 32 — öll 33 nöfnin og 33 kallmerkin standa hlið við hlið í nákvæmri línuröð í töflunni (frá Andrés Þórarinsson TF3AM niður í Þórður Adolfsson TF3DT) og pörunin í skráningunni (2018-c32-01.json) er rétt.  
   *(leyst)*
+- **V-763** · *óvíst* · [CQ TF – 32. árg. 2018, 1. tbl, bls. 33](https://www.ira.is/wp-content/uploads/2018/05/cqtf_32arg_2018_01tbl.pdf#page=33)  
+  Í skýrslu stjórnar segir að TF3DC hafi séð um að halda stöð félagsins í loftinu. Það er skráð sem stöðvarstjóri 2017–2018. Var hann formlega stöðvarstjóri TF3IRA?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** TF3DC var ekki formlega skipaður stöðvarstjóri TF3IRA. Hann var hins vegar varaformaður og lykilhafi að Skeljanesi og hafði oft tíma á daginn til að setja TF3IRA í loftið. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-764** · *ósamræmi* · [CQ TF – 32. árg. 2018, 1. tbl, bls. 36](https://www.ira.is/wp-content/uploads/2018/05/cqtf_32arg_2018_01tbl.pdf#page=36)  
   Þór Þórisson er skráður með tvö kallmerki, TF1GW/TF3GW, í skýrslu prófnefndar. TF1GW er notað hér því það stendur einnig í fundargerðinni á bls. 30. Hvort var aðalkallmerkið 2018?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** TF1GW var aðalkallmerki Þórs Þórissonar árið 2018 (búsettur á Suðurlandi, kallsvæði 1; staðfest í fundargerð bls. 30, 2018-c32-02 bls. 12, 2018-c32-03 bls. 18 [QTH: Stokkseyri], opinberri embættismannatöflu í 2019-c33-04 bls. 43 og í félagatali á ira.is). Hann bar áður TF3GW í Reykjavík (sbr. V-118) og hélt því einnig / það kom áfram fyrir í próf- og EchoLink-umfjöllun.  
@@ -3331,6 +3178,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-778** · *óvíst* · [CQ TF – 32. árg. 2018, 2. tbl, bls. 12](https://www.ira.is/wp-content/uploads/2018/07/cqtf_32arg_2018_02tbl.pdf#page=12)  
   Á lista yfir gesti sýningarinnar í Friedrichshafen er TF1GW án nafns, en á bls. 11 er Þór Þórisson TF3GW. Er þetta sami maður? Nafnið er ekki fyllt út við TF1GW.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, þetta er sami maður — Þór Þórisson (sbr. V-764; hann notaði bæði TF1GW á Suðurlandi og eldra kallmerkið TF3GW, sbr. 2018-c32-01 bls. 36 „TF1GW/TF3GW, Þór Þórisson“ og embættismannatöflu í 2019-c33-04 bls. 43). Má því tengja TF1GW við Þór Þórisson.  
+  *(leyst)*
+- **V-779** · *ósamræmi* · [CQ TF – 32. árg. 2018, 2. tbl, bls. 14](https://www.ira.is/wp-content/uploads/2018/07/cqtf_32arg_2018_02tbl.pdf#page=14)  
+  Í lista yfir stöðu TF stöðva í hnitakeppni ARRL er TF3DC í sæti 10599 á undan TF3PPN í sæti 10567. Önnur hvor talan virðist röng eða röðinni víxlað.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** 10.599 er rétt. Rétt eins og skráð er.  
   *(leyst)*
 - **V-780** · *ósamræmi* · [CQ TF – 32. árg. 2018, 2. tbl, bls. 20](https://www.ira.is/wp-content/uploads/2018/07/cqtf_32arg_2018_02tbl.pdf#page=20)  
   Fyrirhugaður þriðji radíóviti TF3ML á 144 MHz er sagður eiga að vera á sama stað og TF1VHF á bls. 7 en austar á landinu, t.d. nálægt Höfn í Hornafirði, á bls. 20. Hvar var hann settur upp, ef af varð?  
@@ -3397,7 +3248,7 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Staðfest — sami maður (Hinrik Vilhjálmsson, 200 Kópavogur), leyfisuppfærsla: bar nýliðakallmerkið TF3VHN (2003–2011) og uppfærði í G-kallmerkið TF3VH árið 2018 (staðfest orðrétt í 2018-c32-02 bls. 15, 2018-c32-03 bls. 16 og 52 og 2019-c33-01 bls. 28: „TF3VH, Hinrik Vilhjálmsson, 200 Kópav. (áður TF3VHN)“).  
   *(leyst)*
 - **V-796** · *annað*  
-  Málfríður Haraldsdóttir: TF3FH (2018-c32-01); TF3FHT (1978-d14-01, 1997-c15-02, 1998-c16-02, 1999-c17-02, 2001-c19-03, 2023-c37-03). Munurinn er aðeins N eða T aftast, sem táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo þetta er líklega sami maður sem fékk nýtt leyfi. Í skránni eru kallmerkin nú aðskilin.  
+  Málfríður Haraldsdóttir: TF3FH (2018-c32-01); TF3FHT (1978-d14-01, 1997-c15-02, 1998-c16-02, 1999-c17-02, 2001-c19-03, 2004-c22-01, 2009-c27-01, 2023-c37-03). Munurinn er aðeins N eða T aftast, sem táknar líklega leyfisflokk (t.d. nýliðaleyfi), svo þetta er líklega sami maður sem fékk nýtt leyfi. Í skránni eru kallmerkin nú aðskilin.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Staðfest — sama kona (Málfríður „Fríða“ Haraldsdóttir, d. 2017, eiginkona Haraldar Þórðarsonar TF3HP/TF8HP; sbr. V-258). Hún tók T-próf 1977 og fékk kallmerkið TF3FHT (1978-d14-01 bls. 4; félagatöl 1997–1999), en bar síðar TF3FH eftir reglugerðarbreytingu 2004 (staðfest í 2006-c24-04 bls. 3, 2006-c24-05 bls. 13 „Haraldur TF3HP og Málfríður TF3FH“ og aðalfundargerð 2018-c32-01 bls. 30 „Málfríðar Haraldsdóttur TF3FH“; TF3FHT í 2023-c37-03 bls. 50 er við gamla ljósmynd frá 1976–1977).  
   *(leyst)*
 - **V-797** · *ósamræmi* · [CQ TF – 32. árg. 2018, 2. tbl, bls. 44](https://www.ira.is/wp-content/uploads/2018/07/cqtf_32arg_2018_02tbl.pdf#page=44)  
@@ -3544,6 +3395,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   SAC SSB keppnin 2018 er sögð hafa verið 14.–15. október, sem var sunnudagur og mánudagur, en þó er talað um skilyrði á laugardeginum. Var keppnin 13.–14. október?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, SAC SSB keppnin 2018 var haldin laugardaginn 13. til sunnudagsins 14. október 2018 (12:00 UTC til 12:00 UTC), ekki 14.–15. október. Staðfest bæði með dagatali (13. okt. 2018 var laugardagur, 14. okt. sunnudagur, 15. okt. mánudagur) og keppnisdagatali (WA7BNM Contest Calendar / SAC SSB 2018). „14.–15. október“ á bls. 9 er skekkja um einn dag.  
   *(leyst)*
+- **V-833** · *ósamræmi* · [CQ TF – 33. árg. 2019, 1. tbl, bls. 12](https://www.ira.is/wp-content/uploads/2019/01/cqtf_33arg_2019_01tbl.pdf#page=12)  
+  Á bls. 12 segir að 19 handstöðvar og 2 bílstöðvar hafi verið mældar 1. september 2018, en í grein TF3LM (bls. 35) að tíu stöðvar hafi verið prófaðar, þar af tvær bílstöðvar. Hvor fjöldinn er réttur?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** 10 handstöðvar og 2 bílstöðvar voru prófaðar. Hitt er prentvilla. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-834** · *ósamræmi* · [CQ TF – 33. árg. 2019, 1. tbl, bls. 12](https://www.ira.is/wp-content/uploads/2019/01/cqtf_33arg_2019_01tbl.pdf#page=12)  
   Arnþór Wilhelm Sigurðsson er TF8AWS í einum myndatexta á bls. 12 en TF3AWS alls staðar annars staðar. Skráð er TF3AWS.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Skráningin TF3AWS er rétt. Kallmerki Arnþórs Wilhelms Sigurðssonar er TF3AWS (staðfest í félagatali á ira.is og tugi skipta í CQ TF 2018–2026, m.a. 2018-c32-01 bls. 7 og 32, 2018-c32-02 bls. 8, 2018-c32-03 bls. 9 og yfir 20 sinnum í 2019-c33-01). „TF8AWS“ á bls. 12 (sem einnig slæðist inn í myndatexta í 2018-c32-02 bls. 8 — á sömu síðu og TF3AWS birtist þrisvar — og 2018-c32-03 bls. 14) er prentvilla.  
@@ -3684,6 +3539,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Reynir Björnsson er TF3JL í meginmáli og fyrri myndatexta um hraðnámskeiðið en TF3RL í síðari myndatextanum. Skráð er TF3JL. Er það rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, TF3JL er rétt kallmerki Reynis Björnssonar. Staðfest í dánartilkynningu ÍRA 15. október 2024 (2025-c39-01 bls. 10: „Reynir Björnsson, TF3JL ... var handhafi leyfisbréfs radíóamatöra nr. 319“), í aðalfundargerð 2025 (2025-c39-02 bls. 24), í elsta tilviki hans (1986-c5-04 bls. 3) og fjölmörgum tölublöðum 2011–2026. „TF3RL“ (sem slæðist ítrekað inn í myndatexta 2012–2024, oft jafnhliða TF3JL á sömu síðu sbr. 2019-c33-02 bls. 16 og 2021-c35-03 bls. 18) er endurtekin misritun (J → R, væntanlega vegna upphafsstafsins í „Reynir“). (Ath. að TF3RL ætti að leiðrétta/sameina undir TF3JL í gagnagrunni.)  
   *(leyst)*
+- **V-869** · *ósamræmi* · [CQ TF – 33. árg. 2019, 2 tbl, bls. 16](https://www.ira.is/wp-content/uploads/2019/03/cqtf_33arg_2019_02tbl.pdf#page=16)  
+  Í lista yfir ARRL Grid Chase 2018 er TF3IRA nr. 7 með heimssæti 5412, en TF8V er nr. 6 með sæti 5781. Annaðhvort er röðin eða sætistalan röng (kannski 6412). Hvort er það?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, 6412. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-870** · *leiðrétt* · [CQ TF – 33. árg. 2019, 2 tbl, bls. 17](https://www.ira.is/wp-content/uploads/2019/03/cqtf_33arg_2019_02tbl.pdf#page=17)  
   Yngvi Harðarson er TF3YH í myndatexta á bls. 17 en TF3Y annars staðar í blaðinu. Skráð er TF3Y.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest (TF3YH → TF3Y; eldra kallmerki sama manns). Yngvi Harðarson bar kallmerkið TF3YH um áratugaskeið (frá 1975/1977, áður TF3YHN, sbr. 1975-d11-01 bls. 3, 1977-d13-01 bls. 4 og V-120), en fékk síðar einsstafskallmerkið TF3Y (notað alls staðar annars staðar í 2019-c33-02, m.a. bls. 10, 16, 20, 33 og 40). „TF3YH“ í myndatextanum á bls. 17 er því eldra kallmerki hans.  
@@ -3712,6 +3571,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   UHF hlekkurinn á 439.975 MHz í Bláfjöllum er sagður tengdur við TF2RPJ í meginmáli en við TF2RPJ og TF3RPB í skýringu 3 við töfluna. Hvort er rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Skýring 3 er nákvæmari — UHF-hlekkurinn á 439,975 MHz í Bláfjöllum tengir saman báða endurvarpana, TF3RPB (í Bláfjöllum, einnig nefndur TF1RPB) og TF2RPJ (á Mýrum, síðar á Strút). Staðfest í síðari tölublöðum CQ TF (2024-c38-01 bls. 20 og 48: „samtengdur með UHF hlekk við TF2RPJ og TF3RPB“ / „við endurvarpana í Bláfjöllum og á Mýrum“) og á ira.is. Að meginmálið á bls. 33 (og stuttar töfluskýringar í 2020-c34-03 bls. 51, 2023-c37-01 bls. 7 og 2025-c39-04 bls. 35) nefni aðeins tengingu við TF2RPJ stafar af því að hlekkurinn stendur sjálfur í Bláfjöllum (við TF3RPB) og tengir þaðan yfir á TF2RPJ.  
   *(leyst)*
+- **V-877** · *annað* · [CQ TF – 33. árg. 2019, 2 tbl, bls. 33](https://www.ira.is/wp-content/uploads/2019/03/cqtf_33arg_2019_02tbl.pdf#page=33)  
+  Ritstjóri spyr hver sé óþekkti radíóamatörinn (þriðji frá vinstri) á mynd úr félagsaðstöðunni í Dugguvogi frá 1978–1986. Með honum eru TF3FG, TF3Y, TF3SB og Baldvin Þórarinsson. Þekkir einhver manninn?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Nei, það var aldrei borin kennsl á manninn... Rétt eins og skráð er.  
+  *(leyst)*
 - **V-878** · *leiðrétt* · [CQ TF – 33. árg. 2019, 2 tbl, bls. 33](https://www.ira.is/wp-content/uploads/2019/03/cqtf_33arg_2019_02tbl.pdf#page=33)  
   TF3FG er prentaður „Hans Konrad Kristjánson“ í myndatexta. Skráð er Hans Konrad Kristjánsson. Er nafnið rétt ritað þannig?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, Hans Konrad Kristjánsson (með tveimur s-um í Kristjánsson og Konrad án kommu/ð) er rétt ritað. Staðfest í félagatölum og CQ TF 1983–2025 (m.a. 1999-c17-02 bls. 12, 2000-c18-02 bls. 6, 2019-c33-01 bls. 17 og 24, 2020-c34-02 bls. 1), á ira.is og í íslenskum fjölmiðlum (Morgunblaðið/Tímarit.is; millinafnið Konrad kemur frá móður hans, Reinholde Konrad Kristjánsson, og fyrirtæki hans heitir Konrad Engineering). „Kristjánson“ með einu s-i á bls. 33 er prentvilla.  
@@ -3727,6 +3590,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-881** · *leiðrétt* · [CQ TF – 33. árg. 2019, 2 tbl, bls. 37](https://www.ira.is/wp-content/uploads/2019/03/cqtf_33arg_2019_02tbl.pdf#page=37)  
   Í fundargerð stjórnarskiptafundar er TF3GN talinn í viðtakandi stjórn. Það er líklega misritun fyrir TF3GS (Guðmundur Sigurðsson) og er skráð þannig.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest (TF3GN → TF3GS). Viðtakandi nýir stjórnarmenn kosnir á aðalfundi 16. febrúar 2019 voru Guðmundur Sigurðsson TF3GS (meðstjórnandi), Jón Björnsson TF3PW (gjaldkeri), Heimir Konráðsson TF1EIN (varamaður) og Sæmundur E. Þorsteinsson TF3UA (varamaður, fjarverandi á fundinum) — staðfest í blaðhaus á bls. 2, frétt og stjórnarmynd á bls. 12 og aðalfundargerð á bls. 10 og 20. Guðlaugur Ingason (TF3GN) sat ekki í stjórn 2019–2020.  
+  *(leyst)*
+- **V-882** · *óvíst* · [CQ TF – 33. árg. 2019, 2 tbl, bls. 38](https://www.ira.is/wp-content/uploads/2019/03/cqtf_33arg_2019_02tbl.pdf#page=38)  
+  Fróðleikspunktar um CQ TF eru ritaðir í fyrstu persónu („vil ég geta þess“) en enginn höfundur er nefndur. Hver skrifaði þá?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Það var TF3JB. Rétt eins og skráð er.  
   *(leyst)*
 - **V-883** · *ósamræmi* · [CQ TF – 33. árg. 2019, 3 tbl, bls. 1](https://www.ira.is/wp-content/uploads/2019/06/cqtf_33arg_2019_03tbl.pdf#page=1)  
   Á forsíðu stendur „51. árgangur“ en á ira.is er blaðið skráð sem 33. árgangur. Hvor árgangstalan á að gilda?  
@@ -3755,6 +3622,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-889** · *leiðrétt* · [CQ TF – 33. árg. 2019, 3 tbl, bls. 19](https://www.ira.is/wp-content/uploads/2019/06/cqtf_33arg_2019_03tbl.pdf#page=19)  
   Greinin „Páskaleikar 2019“ hefst á orðunum „Páskaleikarnir 2018 fóru fram 20.–21. apríl“, en átt er við leikana 2019. Skráð er 2019.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest (2018 → 2019): 20.–21. apríl 2019 var páskahelgin 2019 (laugardagur 20. apríl og páskadagur 21. apríl), fyrirsögnin er „Páskaleikar 2019“, í næstu setningu á bls. 19 segir „Þetta voru 2. páskaleikar félagsins, en fyrstu leikarnir voru haldnir árið 2018“ og á bls. 14 sama blaðs eru þeir einnig nefndir Páskaleikar ÍRA 2019.  
+  *(leyst)*
+- **V-890** · *ósamræmi* · [CQ TF – 33. árg. 2019, 3 tbl, bls. 21](https://www.ira.is/wp-content/uploads/2019/06/cqtf_33arg_2019_03tbl.pdf#page=21)  
+  Í texta um QSL kort TF3SF segir að 6 kort séu fyrir 10 metra, þar af 2 á AM, og hin 48 öll á morsi á 20 metrum. Í listanum á bls. 22 eru 3 AM kort og er eitt þeirra (XE2NV) skráð á 20 metrum. Hvort er rétt?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Hið síðarnefnda er rétt. Rétt eins og skráð er.  
   *(leyst)*
 - **V-891** · *ósamræmi* · [CQ TF – 33. árg. 2019, 3 tbl, bls. 22](https://www.ira.is/wp-content/uploads/2019/06/cqtf_33arg_2019_03tbl.pdf#page=22)  
   Í lista yfir QSL kort TF3SF er VS6NG skráð á Ceylon og VS7AC í Hong Kong. Löndunum virðist víxlað, því VS6 var forskeyti Hong Kong og VS7 Ceylon. Hægt er að staðfesta það á kortunum sjálfum.  
@@ -3936,6 +3807,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Fjórar myndir af afhendingu viðurkenninga fyrir TF útileikana 17. október 2019 eru án myndatexta. Hverjir eru á myndunum?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Sjónræn skoðun á PDF-síðu 32 (borið saman við nafngreindar ljósmyndir á bls. 31–32 sama blaðs og í 2019-c33-04 bls. 8 og 12, auk lesturs af viðurkenningarskjölunum sjálfum) sýnir eftirfarandi á fjóru ómerktu myndunum: (1) Miðmynd til hægri (5. sæti, félagsstöðin TF3IRA): frá vinstri Jónas Bjarnason TF3JB, Wilhelm Sigurðsson TF3AWS (heldur á skjalinu; starfrækti TF3IRA í útileikunum, sbr. 2019-c33-04 bls. 12) og Georg Magnússon TF2LL; (2) Neðri mynd til vinstri (2. sæti, skjalið lesist „TF útileikarnir 2019 – Georg Magnússon TF2LL“): frá vinstri Jónas Bjarnason TF3JB og Georg Magnússon TF2LL; (3) Neðri mynd í miðju (3. sæti, skjalið lesist „TF útileikarnir 2019 – Jónas Bjarnason TF3JB“): frá vinstri Jónas Bjarnason TF3JB og Georg Magnússon TF2LL; (4) Neðri mynd til hægri (4. sæti): frá vinstri Einar Kjartansson TF3EK (sbr. mynd á bls. 31) og Jónas Bjarnason TF3JB.  
   *(leyst)*
+- **V-936** · *ósamræmi* · [CQ TF – 34. árg. 2020, 1. tbl, bls. 32](https://www.ira.is/wp-content/uploads/2020/01/cqtf_34arg_2020_01tbl.pdf#page=32)  
+  Í greininni um TF útileikana 2019 er skráður fjöldi sambanda sagður 124 (bls. 31), en QSO dálkurinn í úrslitatöflunni á bls. 32 gefur samtals 127. Stigin (360) stemma. Hvor talan er rétt?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** 127 er rétt. Hitt er prentvilla. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-937** · *leiðrétt* · [CQ TF – 34. árg. 2020, 1. tbl, bls. 34](https://www.ira.is/wp-content/uploads/2020/01/cqtf_34arg_2020_01tbl.pdf#page=34)  
   Í greininni um NOTA mótið er verkefnið prentað „NOHFF“ og „Flaura & Fauna“. Á bls. 36 er það nefnt OHFF, og rétt enskt heiti er „Flora & Fauna“. Skráð er OHFF.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest (NOHFF → OHFF; Flaura & Fauna → Flora & Fauna): finnska deild alþjóðaverkefnisins WWFF (World Wide Flora & Fauna in Amateur Radio) heitir OHFF (Flora & Fauna Finland, ohff.fi / wwff.co; einnig rétt ritað OHFF á bls. 36 sama blaðs).  
@@ -4112,6 +3987,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Í frétt um Ham Radio sýninguna stendur „út ágúst 2000“. Það á að vera út ágúst 2020.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest: „út ágúst 2000“ er augljós prentvilla fyrir út ágúst 2020 (vegna COVID-19 ársins 2020, sbr. að Ham Radio 2020 var aflýst 16. apríl 2020 og frestað til júní 2021).  
   *(leyst)*
+- **V-981** · *ósamræmi* · [CQ TF – 34. árg. 2020, 3. tbl, bls. 11](https://www.ira.is/wp-content/uploads/2020/06/cqtf_34arg_2020_03tbl.pdf#page=11)  
+  Í tilkynningu TF8KY um páskaleikana eru 16 TF kallmerki sögð hafa tekið þátt, en á bls. 19 og í úrslitatöflu á bls. 20 eru stöðvarnar 15. Var eitt kallmerki skráð án stiga?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Nei, það tóku bara 15 þátt. 16 voru hins vegar skráð.  
+  *(leyst)*
 - **V-982** · *leiðrétt* · [CQ TF – 34. árg. 2020, 3. tbl, bls. 13](https://www.ira.is/wp-content/uploads/2020/06/cqtf_34arg_2020_03tbl.pdf#page=13)  
   Tíðnibil endurvarpans Búra er prentað „–600Hz“. Það á að vera –600 kHz, samanber lista yfir endurvarpa á bls. 51 (-0,6 MHz).  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest („–600Hz“ → –600 kHz): staðlað tíðnibil á 2 m FM endurvörpum er –600 kHz (–0,6 MHz), eins og rétt stendur í endurvarpatöflunni á bls. 51 sama blaðs.  
@@ -4155,6 +4034,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-992** · *leiðrétt* · [CQ TF – 34. árg. 2020, 3. tbl, bls. 43](https://www.ira.is/wp-content/uploads/2020/06/cqtf_34arg_2020_03tbl.pdf#page=43)  
   „DXCC á 70 dögum“: sýndarviðnám í fæðipunkti bílloftneta er prentað „12-20W“ en á greinilega að vera 12–20 Ω (ohm).  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest („12-20W“ → 12–20 Ω): dæmigerð leturbreytingarvilla þar sem gríski bókstafurinn Ω (kóði W í Symbol-letri) breytist í bókstafinn W; sýndarviðnám er mælt í ómum (Ω).  
+  *(leyst)*
+- **V-993** · *ósamræmi* · [CQ TF – 34. árg. 2020, 3. tbl, bls. 44](https://www.ira.is/wp-content/uploads/2020/06/cqtf_34arg_2020_03tbl.pdf#page=44)  
+  „DXCC á 70 dögum“: fyrirsögn listans yfir Evrópu segir 53 einingar en kallmerkin í listanum eru 52, svo að alls eru talin upp 99 kallmerki en ekki 100. Hvaða kallmerki vantar?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Það vantar 4S7AB. Rétt eins og skráð er.  
   *(leyst)*
 - **V-994** · *ósamræmi* · [CQ TF – 34. árg. 2020, 3. tbl, bls. 44](https://www.ira.is/wp-content/uploads/2020/06/cqtf_34arg_2020_03tbl.pdf#page=44)  
   „DXCC á 70 dögum“, tafla 2: CQ svæði 25 er talið bæði í janúar og febrúar, svo að aðeins 21 mismunandi svæði er í töflunni þótt samtalan sé sögð 22. Hvaða svæði átti að standa í febrúar?  
@@ -4235,6 +4118,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1013** · *óvíst* · [CQ TF – 34. árg. 2020, 4. tbl, bls. 28](https://www.ira.is/wp-content/uploads/2020/09/cqtf_34arg_2020_04tbl.pdf#page=28)  
   Í andlátsfrétt um Bjarna Sverrisson TF3GB segir að hann hafi setið í stjórn ÍRA og verið QSL-stjóri í 19 ár samfellt, en ártöl vantar. Embættin eru því ekki skráð héðan. Hvaða ár voru þetta?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Samkvæmt CQ TF, embættaskrá (officials.json) og ira.is gegndi Bjarni Sverrisson, TF3GB (áður TF3GBN), eftirfarandi embættum: (1) QSL-stjóri: samfellt einn 1988–2007 (19 ár, sbr. 1989-c7-01 bls. 2 og 2020-c34-03 bls. 23–24), og auk þess QSL-stjóri innkominna korta 2008–2013 (þar til TF3MH tók við 5. október 2013 skv. ira.is); (2) Stjórn ÍRA: meðstjórnandi 1989 (1989-c7-01 bls. 3), ritari 1990 (1990-c8-01 bls. 2), formaður 1991 (1991-c9-01 bls. 3 og 2021-c35-03 bls. 30), ritari 1992 (1992-c10-01 bls. 2), varaformaður 2000–2001 (2000-c18-03 bls. 2), meðstjórnandi 2001–2005 (2001-c19-03 bls. 2 til 2005-c23-03 bls. 3), ritari 2004–2006 (2005-c23-01 bls. 4 til 2006-c24-03 bls. 4) og aftur ritari 2014–2015 (lét af stjórnarstörfum 9. júlí 2015 skv. ira.is).  
+  *(leyst)*
+- **V-1014** · *ósamræmi* · [CQ TF – 34. árg. 2020, 4. tbl, bls. 29](https://www.ira.is/wp-content/uploads/2020/09/cqtf_34arg_2020_04tbl.pdf#page=29)  
+  Í „VHF/UHF leikar 2020“ eru virkar stöðvar sagðar 17, en úrslitataflan á bls. 30 telur aðeins 16. Hvaða stöð vantar í töfluna?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Virkar stöðvar urðu aðeins 16 en 17 voru skráðar til leiks í upphafi. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1015** · *leiðrétt* · [CQ TF – 34. árg. 2020, 4. tbl, bls. 29](https://www.ira.is/wp-content/uploads/2020/09/cqtf_34arg_2020_04tbl.pdf#page=29)  
   Í lista yfir lengstu sambönd í VHF/UHF leikunum (bls. 30) eru kallmerkin TF11JI og TF3MSN misprentuð. Skráð eru TF1JI og TF2MSN, eins og í úrslitatöflunni.  
@@ -4368,9 +4255,17 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Fréttin „Horfum til 18. febrúar“ er dagsett 12. janúar í fyrirsögn, en tilkynningin er sögð sett á heimasíðu 18. febrúar. Blaðið kom út í janúar, svo rétt dagsetning er líklega 12. janúar.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, 12. janúar 2021 er rétt dagsetning innsetningarinnar. Í sjálfri tilkynningunni á bls. 26 stendur orðrétt að ný reglugerð taki gildi „á morgun, 13. janúar og gildir til 17. febrúar n.k.“ og stefnt sé að opnun fimmtudaginn 18. febrúar; auk þess er fréttin í dagbókarröð á eftir 11. janúar og blaðið kom út 27. janúar 2021 (2021-c35-02 bls. 6). „18. febrúar“ í inngangslínunni er augljós misritun dregin úr fyrirsögninni („Horfum til 18. febrúar“).  
   *(leyst)*
+- **V-1048** · *óvíst* · [CQ TF – 35. árg. 2021, 1. tbl, bls. 26](https://www.ira.is/wp-content/uploads/2021/01/cqtf_35arg_2021_01tbl.pdf#page=26)  
+  Rammagreinin „TF6GI 1958“ er óundirrituð; TF3SB er þakkað fyrir upplýsingarnar. Enginn höfundur er skráður. Hver skrifaði hana?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Höfundur: TF3JB. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1049** · *leiðrétt* · [CQ TF – 35. árg. 2021, 1. tbl, bls. 41](https://www.ira.is/wp-content/uploads/2021/01/cqtf_35arg_2021_01tbl.pdf#page=41)  
   Í greininni „Fleiri lönd heimila 40 MHz“ er mótun radíóvitans OZ7IGY prentuð „PI41“ (talan 1 er neðanmálsvísun; á að vera PI4) og kallmerkið „OZIGY“ á einum stað. Skráð er PI4 og OZ7IGY.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, bæði rétt leiðrétt. Neðst á bls. 41 stendur neðanmálsgreinin „1 ‚PharusIgnis4;‘ stafræn mótun (MGM) fyrir radíóvita“ (og „PI4“ stendur rétt í næstu málsgrein um EI1KNH), svo talan 1 í „PI41“ er neðanmálsvísun. Eins er „OZIGY“ prentvilla fyrir danska radíóvitann OZ7IGY, sem er rétt skráður annars staðar á sömu síðu og í slóðinni http://www.oz7igy.dk/.  
+  *(leyst)*
+- **V-1050** · *óvíst* · [CQ TF – 35. árg. 2021, 1. tbl, bls. 42](https://www.ira.is/wp-content/uploads/2021/01/cqtf_35arg_2021_01tbl.pdf#page=42)  
+  Greinin „Aukin þátttaka í keppnum 2020“ er óundirrituð. TF3JB er nefndur fyrir útreikningi í töflunni og ljósmynd, en ekki sem höfundur textans, svo enginn höfundur er skráður. Skrifaði Jónas Bjarnason TF3JB hana?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, TF3JB er höfundur. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1051** · *ósamræmi* · [CQ TF – 35. árg. 2021, 1. tbl, bls. 44](https://www.ira.is/wp-content/uploads/2021/01/cqtf_35arg_2021_01tbl.pdf#page=44)  
   Fjarfundur NRAU 2020 er sagður hafa verið 4.–6. september í fundargerðum stjórnar (bls. 44–48) en 5.–6. september í grein TF3KB á bls. 27. Hvor dagsetningin er rétt?  
@@ -4396,6 +4291,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Formaður belgíska félagsins UBA, sem sagði frá andláti ON4UN, er nefndur Claude van Pottelsberghe de la Potterie ON7TK á bls. 53 en „Claude, ON4CK“ á bls. 14. Hvort kallmerkið er rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting þörf í skrá á bls. 14! ON7TK (eins og á bls. 53) er rétt kallmerki — Claude van Pottelsberghe de la Potterie, formaður belgíska félagsins UBA, ber kallmerkið ON7TK (staðfest hjá UBA og IARU Svæði 1). „ON4CK“ á bls. 14 er prentvilla/rugl og ætti að leiðrétta skráninguna á bls. 14 úr „Claude, ON4CK“ í Claude van Pottelsberghe de la Potterie, ON7TK.  
   *(leyst)*
+- **V-1057** · *óvíst* · [CQ TF – 35. árg. 2021, 2. tbl, bls. 4](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=4)  
+  Í „Frá formanni“ segir að Vilhjálmur Þór Kjartansson TF3DX hafi hætt sem formaður prófnefndar 22. febrúar 2021 eftir 48 ár. Upphafsárið 1973 er reiknað út frá því. Er það rétt?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, það er rétt þótt ótrúlegt virðist. Fyrsta nýliðaprófið var reyndar haldið 1972þ Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1058** · *ósamræmi* · [CQ TF – 35. árg. 2021, 2. tbl, bls. 4](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=4)  
   Andrés Þórarinsson er með kallmerkið TF3AM í „Frá formanni“ (um próf 1975) en TF1AM í úrslitum páskaleika á bls. 25. Er TF3AM eldra kallmerki hans?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, TF3AM var upphaflegt almennt kallmerki Andrésar Þórarinssonar (áður nýliðakallmerkið TF3AMN; fékk A-leyfi og TF3AM í desember 1975, sbr. 1975-d11-02 bls. 3, 2021-c35-02 bls. 4 og V-093). Síðar tók hann einnig upp kallmerkið TF1AM vegna starfsemi í 1. kallsvæði (Grímsnesi) — fyrst skráð í CQ TF í 2011-c29-04 bls. 7 — og notar TF1AM í seinni tíð.  
@@ -4415,6 +4314,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1062** · *ósamræmi* · [CQ TF – 35. árg. 2021, 2. tbl, bls. 14](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=14)  
   Fréttin um CQ World-Wide SSB 160m keppnina er dagsett 24. febrúar í fyrirsögn en innsetningin er sögð gerð 21. febrúar. Hvor dagsetningin er rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** 24. febrúar 2021 er rétt dagsetning innsetningarinnar (eins og í fyrirsögn og staðfestist á ira.is). Í dagbókarþættinum „Félagsstarfið í Skeljanesi“ á bls. 13–14 raðast fréttirnar nákvæmlega í tímaröð (19. feb. → 21. feb. → 23. feb. → 24. feb. → 25. feb.), og setningin „Innsetning var gerð á heimasíðu og FB síður 21. febrúar“ á bls. 14 var afrituð óbreytt úr sambærilegri keppnisfrétt frá 21. febrúar á bls. 13 (CQ WPX RTTY).  
+  *(leyst)*
+- **V-1063** · *ósamræmi* · [CQ TF – 35. árg. 2021, 2. tbl, bls. 15](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=15)  
+  Benedikt Sveinsson er með kallmerkið TF1T í myndatexta frá 4. mars en TF3T á bls. 10 og 12. Skráð er TF3T og TF1T haft í kallmerkjalista. Hafði hann bæði kallmerkin?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Þarna er prentvilla. Benedikt hefur bara verið með TF3T. Hins vegar var faðir hans (TF3SG og TF3T) einnig með TF1T. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1064** · *ósamræmi* · [CQ TF – 35. árg. 2021, 2. tbl, bls. 15](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=15)  
   Millinafn Garðars Sveinssonar TF8YY er prentað Valberg á bls. 15 og 16 en Vilberg á bls. 25. Hvort er rétt?  
@@ -4448,6 +4351,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Útreikningur stiga TF2MSN í páskaleikum er prentaður „1142 x 24 = 71.967“ en í textanum segir 2249 stig og 32 margfaldarar, sem gefur 71.968. Skráð er 71.968 eins og í úrslitatöflu.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, rétt skráð 71.968 stig (2249 × 32 = 71.968, eins og í meginmáli og úrslitatöflu 3 á bls. 25). Línan „1142 x 24 = 71.967“ er tvöföld misritun: „1142 x 24“ var gleymt eftir úr sniðmáti Páskaleikanna 2020 (þar sem 3. sæti TF8KY var „1142 x 24 = 27.408 stig“, sbr. 2020-c34-03 bls. 20) og „71.967“ er eins stafs prentvilla fyrir 71.968.  
   *(leyst)*
+- **V-1072** · *óvíst* · [CQ TF – 35. árg. 2021, 2. tbl, bls. 27](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=27)  
+  Prófnefnd er sögð skipuð veturinn 1972/73 og Vilhjálmur Þór Kjartansson TF3DX formaður hennar síðan. Upphafsárið er skráð 1973. Er það rétt?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, Villi varð ekki formlega formaður Prófnefndar fyrr en 1973. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1073** · *óvíst* · [CQ TF – 35. árg. 2021, 2. tbl, bls. 27](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=27)  
   Fundargerð aðalfundar 2021 er ekki undirrituð. Sæmundur E. Þorsteinsson TF3UA er skráður höfundur af því að hann var kosinn fundarritari. Er það rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, rétt skráð — Sæmundur E. Þorsteinsson, TF3UA, ritaði fundargerðina. Það staðfestist beint í fundargerð 1. stjórnarfundar 25. mars 2021 (2021-c35-03 bls. 46, liður 5): „Fundarritari aðalfundar 2021, TF3UA, lagði fram drög að fundargerð aðalfundar. Sæmundur skýrði frá því að fundargerðin verði til birtingar í 2. tbl. CQ TF 2021, sem er í samræmi við ákvæði í 23. gr. laga félagsins.“  
@@ -4463,6 +4370,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1076** · *ósamræmi* · [CQ TF – 35. árg. 2021, 2. tbl, bls. 28](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=28)  
   Í fundargerð aðalfundar segir að eignir félagsins séu um 3 mkr. en í ársreikningi 2020 á bls. 29 eru eignir samtals 3.882.806 kr. Hvor talan er rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** 3.882.806 kr. samkvæmt undirrituðum ársreikningi félagsins fyrir 2020 á bls. 29 (staðfestum af skoðunarmönnum reikninga 11. mars 2021) er rétta, nákvæma talan. Orðalagið „um 3 mkr.“ í fundargerð aðalfundar á bls. 28 er gróf námundun eða misritun í samantekt fundarritara á munnlegri kynningu gjaldkera.  
+  *(leyst)*
+- **V-1077** · *ósamræmi* · [CQ TF – 35. árg. 2021, 2. tbl, bls. 28](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=28)  
+  Í fundargerð aðalfundar segir að 168 félagsmenn hafi greitt félagsgjöld árið 2020 en í fundargerð stjórnar 5. janúar 2021 (bls. 41) eru greidd félagsgjöld sögð 167. Hvor talan er rétt?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Talan 168 er rétt. Hins vegar var 168. félagsgjaldið ekki greitt fyrr en við upphaf aðalfundur 2020, þannig að ársreikningurinn getur bara um þau gjöld sem bárust fyrir áramót. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1078** · *óvíst* · [CQ TF – 35. árg. 2021, 2. tbl, bls. 30](https://www.ira.is/wp-content/uploads/2021/04/cqtf_35arg_2021_02tbl.pdf#page=30)  
   Í myndatexta frá afhendingu gjafar kvennadeildar 1977 eru konurnar aðeins nefndar fornafni eða gælunafni: Anna TF3ALT, Bubba, Fríða TF3FHT, Ester TF3HAT og Sigrún TF3YL, og eiginmenn þriggja þeirra aðeins með kallmerkjum (TF3JJ, TF3EL, TF3HP og TF3HS). Hver eru full nöfn þeirra?  
@@ -4580,6 +4491,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Kallmerkið TF3EIN í fundargerð stjórnarskiptafundar er skráð TF1EIN (Heimir Konráðsson) og TF3EQ í fundargerð 1. fundar á bls. 46 er skráð TF2EQ (Elín Sigurðardóttir).  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Báðar leiðréttingar staðfestar: varamaður í stjórn er Heimir Konráðsson, TF1EIN (rétt prentað fjórum sinnum annars staðar á bls. 45), og ungmennafulltrúi ÍRA er Elín Sigurðardóttir, TF2EQ (staðfest m.a. í 2021-c35-02 bls. 4 og 27 og 2021-c35-03 bls. 20 og 32). „TF3EIN“ og „TF3EQ“ eru kallsvæðisvillur (1/2 → 3).  
   *(leyst)*
+- **V-1107** · *ósamræmi* · [CQ TF – 35. árg. 2021, 3. tbl, bls. 46](https://www.ira.is/wp-content/uploads/2021/07/CQTF2021-3.pdf#page=46)  
+  2. fundur stjórnar 6. maí 2021 er sagður haldinn kl. 18:00 í fyrirsögn en settur kl. 18:13 í texta. Sami tími, 18:13, er í fundargerð 1. fundar og gæti hafa afritast.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** 18:13 er réttur tími því þá byrjaði fundurinn (sem var boðaður kl. 18:00). Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1108** · *ósamræmi* · [CQ TF – 35. árg. 2021, 3. tbl, bls. 46](https://www.ira.is/wp-content/uploads/2021/07/CQTF2021-3.pdf#page=46)  
   Í fundargerð 1. fundar 25. mars 2021 er TF3DX (Vilhjálmur Þór Kjartansson) kallaður formaður prófnefndar, en á bls. 4 er Kristinn Andersen TF3KX formaður. Var TF3DX enn formaður á aðalfundinum 13. mars?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Nei, TF3DX var þá orðinn fráfarandi formaður prófnefndar. Vilhjálmur Þór Kjartansson (TF3DX) baðst lausnar frá formennsku í prófnefnd 22. febrúar 2021 eftir 48 ár í embætti, og Kristinn Andersen (TF3KX) tók við sem formaður prófnefndar í febrúar 2021 (2021-c35-02 bls. 4, 27 og 46 — á 8. stjórnarfundi 2. mars 2021 er TF3KX þegar skráður formaður og TF3DX nefndarmaður). Á aðalfundinum 13. mars 2021 flutti TF3DX hins vegar síðustu starfsskýrslu sína sem fráfarandi formaður fyrir starfsárið 2020/21 (2021-c35-02 bls. 4 og 27), og er því kallaður „formaður prófnefndar“ í samantektinni um aðalfundinn í fundargerð 25. mars.  
@@ -4615,6 +4530,14 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1116** · *ósamræmi* · [CQ TF – 35. árg. 2021, 4. tbl., bls. 17](https://www.ira.is/wp-content/uploads/2021/10/2021-4.pdf#page=17)  
   Andrés Þórarinsson er með kallmerkið TF3AM á bls. 4, 17, 21 og 22 en TF1AM á bls. 31, 33 og 35. Hafði hann bæði kallmerkin árið 2021?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, Andrés Þórarinsson notaði bæði kallmerkin árið 2021 — TF3AM (í Reykjavík, kallsvæði 3) og TF1AM (í sumarbústað sínum í Grímsnesi, kallsvæði 1; sbr. QTH „Grímsnes“ við TF1AM í úrslitatöflu á bls. 33 og umfjöllun í 2021-c35-04 bls. 35–36 og á ira.is). Bæði kallmerkin eru notuð samtímis fyrir hann í CQ TF árin 2018–2023 (í 4. tbl. 2021 kemur TF1AM fyrir 9 sinnum og TF3AM 7 sinnum).  
+  *(leyst)*
+- **V-1117** · *óvíst* · [CQ TF – 35. árg. 2021, 4. tbl., bls. 18](https://www.ira.is/wp-content/uploads/2021/10/2021-4.pdf#page=18)  
+  Í lista EA3NA yfir nær 60 TF kallmerki er oftast ekkert nafn. Nöfn voru aðeins fyllt inn þar sem þau koma fyrir annars staðar í blaðinu, en sambönd listans ná aftur til 1959 og eldri handhafar geta átt í hlut.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Rétt eins og skráð er.  
+  *(leyst)*
+- **V-1118** · *ósamræmi* · [CQ TF – 35. árg. 2021, 4. tbl., bls. 19](https://www.ira.is/wp-content/uploads/2021/10/2021-4.pdf#page=19)  
+  Í „IKØPUL í Skeljanesi“ segir „mánudaginn 17. ágúst“, en 17. ágúst 2021 var þriðjudagur. Hvor dagurinn er réttur?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, þriðjudagur er rétt. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1119** · *leiðrétt* · [CQ TF – 35. árg. 2021, 4. tbl., bls. 22](https://www.ira.is/wp-content/uploads/2021/10/2021-4.pdf#page=22)  
   TF3AB er nefndur Svanur Hjálmsson í myndatexta frá Knarrarósvita en Svanur Hjálmarsson í meginmáli á bls. 21. Skráð er Svanur Hjálmarsson. Er það rétt?  
@@ -4688,6 +4611,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   TF3WZ er aðeins nefndur „Ölvi“ (þágufall) í þökkum fyrir störf við heimasíðuna í fjögur ár. Skráð er Ölvir og umsjón heimasíðu 2017-2021. Er það rétt og hvert er fullt nafn?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, rétt — fullt nafn TF3WZ er Ölvir Styrr Sveinsson (oft ritaður Ölvir Sveinsson eða Ölvir S. Sveinsson; staðfest m.a. í 2018-c32-01 bls. 31, 2021-c35-03 bls. 17, 2022-c36-01 bls. 23, 2022-c36-04 bls. 54 og 57, og 2023-c37-03 bls. 28). Hann setti upp nýja WordPress-heimasíðu ÍRA 9. mars 2017 (2021-c35-03 bls. 17 og 2021-c35-04 bls. 54) og gegndi starfi vefstjóra frá 2017 (og áfram eftir 2021, a.m.k. til 2023, sbr. 2022-c36-04 bls. 57 og 2023-c37-03 bls. 28).  
   *(leyst)*
+- **V-1137** · *ósamræmi* · [CQ TF – 35. árg. 2021, 4. tbl., bls. 54](https://www.ira.is/wp-content/uploads/2021/10/2021-4.pdf#page=54)  
+  Fundur nr. 4 er sagður haldinn 31. ágúst kl. 18:00 en settur kl. 18:50 og honum slitið kl. 20:09 (bls. 55-56). Var fundurinn settur 18:50 vegna myndatöku eða er um prentvillu að ræða?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Það er rétt. Formlegri fundarsetningu seinkaði vegna myndatöku til 18:50. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1138** · *leiðrétt* · [CQ TF – 35. árg. 2021, 4. tbl., bls. 56](https://www.ira.is/wp-content/uploads/2021/10/2021-4.pdf#page=56)  
   Í fundargerð 4. stjórnarfundar er Gunnar Bergþór Pálsson ýmist TF2BE eða TF3BE. Skráð er TF2BE, eins og á bls. 21.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest (TF3BE → TF2BE): rétt kallmerki Gunnars Bergþórs Pálssonar er TF2BE (staðfest í fyrirsögn sama liðar 12d á bls. 56, á bls. 6 og 21 sama blaðs, í 2020-c34-01 bls. 30, 2021-c35-02 bls. 23 og 2023-c37-01 bls. 16 og 44). „TF3BE“ kemur hvergi annars staðar fyrir í CQ TF og er kallsvæðisvilla (2 → 3).  
@@ -4760,6 +4687,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Höfundur bókarinnar QRP Basics, G3RJV, er prentaður „Georg Dobbs“ og er skráður þannig. Líklega er enska nafnmyndin George Dobbs. Á að breyta því?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting þörf í skrá! Já, breyta á í George Dobbs — rétt enskt nafn höfundar QRP Basics (G3RJV, 1943–2019, stofnanda G-QRP klúbbsins) er Rev. George Dobbs (staðfest hjá RSGB og G-QRP Club; nafnið er þegar skráð „George Dobbs“ í eldri færslum í cqtf.json). „Georg Dobbs“ á bls. 42 er íslenskun/prentvilla.  
   *(leyst)*
+- **V-1156** · *óvíst* · [CQ TF – 36. árg. 2022, 1. tbl, bls. 42](https://www.ira.is/wp-content/uploads/2022/01/2022-1.pdf#page=42)  
+  Mynd af Jóhanni Grétari Einarssyni TF6GE og Ómari Magnússyni TF3WK hjá TFY á Seyðisfirði er án dagsetningar og eignuð TF3WK, sem er sjálfur á myndinni. Hvenær var hún tekin og hver tók hana?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** TF3WK tók myndina sumrið 2021. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1157** · *óvíst* · [CQ TF – 36. árg. 2022, 1. tbl, bls. 43](https://www.ira.is/wp-content/uploads/2022/01/2022-1.pdf#page=43)  
   Í „Af smíðaborðinu: morslyklarar“ er vitnað í grein þáverandi formanns í CQ TF um 1997 um tölvu sem sendi mors. Formaðurinn er ekki nafngreindur og er ekki skráður. Hver var það?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Þetta var Haraldur Þórðarson, TF3HP (formaður ÍRA 1996–1999). Greinin sem TF3VS vísar til er „Lykill eða lyklaborð“ (undirrituð 73 de TF3HP) í CQ TF 16. árg., 1. tbl., febrúar 1998 (1998-c16-01 bls. 13), þar sem Haraldur segir frá því að hafa ári áður tengt tölvu með CT-forritinu við sendinn sinn svo allir stafir fengu jöfn bil og „5 urðu með fimm 'dit' ekki fjórum eða sex“.  
@@ -4800,6 +4731,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Þýski gesturinn DC3SHL er nefndur Helge-Jörgen Lammers í meginmáli en Helgi-Jörgen í myndatexta. Skráð er Helge-Jörgen.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Rétt skráð — Helge-Jörgen Lammers (DC3SHL; staðfest í þýsku kallmerkjaskránni hjá Bundesnetzagentur / DARC B13, í meginmáli bls. 11 og í stjórnarfundargerð 2022-c36-03 bls. 43). „Helgi-Jörgen“ í myndatexta er íslenskun/prentvilla.  
   *(leyst)*
+- **V-1167** · *óvíst* · [CQ TF – 36. árg. 2022, 2. tbl, bls. 17](https://www.ira.is/wp-content/uploads/2022/04/CQTF-2022-2.pdf#page=17)  
+  Efnið um norðurljósadaga neðst á bls. 17 er án höfundar. Það byggir á erindi TF3CW og TF3Y 17.2.2011, en óljóst er hver tók það saman fyrir blaðið.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Upplýsingarnar komu fram á glæru sem kynnt var í erindi TF3CW og TF3Y 17.2.2011. TF3JB tók saman textann. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1168** · *ósamræmi* · [CQ TF – 36. árg. 2022, 2. tbl, bls. 18](https://www.ira.is/wp-content/uploads/2022/04/CQTF-2022-2.pdf#page=18)  
   Í fundargerð aðalfundar segir að 75 ára afmæli ÍRA hafi verið 13. ágúst 2021, en á bls. 2 er stofndagur félagsins sagður 14. ágúst 1946.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** 14. ágúst 1946 er hefðbundinn stofndagur ÍRA (staðfest í hausum CQ TF frá 1991 og í öllum afmælisgreinum, m.a. 2021-c35-03 bls. 27 og 2022-c36-01 bls. 4, þar sem 75 ára afmælið er sagt 14. ágúst 2021). „13. ágúst 2021“ í fundargerð aðalfundar á bls. 18 er misritun fundarritara.  
@@ -4824,6 +4759,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Í erindalista stjórnarfundar nr. 7 eru dagsetningarnar „12.22.2021“ og „10.01.2021“ (erindi TF3FG) greinilega misprentaðar; líklega er átt við 22.12.2021 og 10.01.2022.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Rétt leiðrétt — listinn á bls. 40 er í strangri tímaröð milli 6. stjórnarfundar (17.11.2021) og 7. stjórnarfundar (18.01.2022): „12.22.2021“ (milli 10.12.2021 og 25.12.2021) er bandarísk dagsetningarröð fyrir 22.12.2021 og „10.01.2021“ (strax á eftir 31.12.2021) er áramótavilla fyrir 10.01.2022.  
   *(leyst)*
+- **V-1174** · *ósamræmi* · [CQ TF – 36. árg. 2022, 2. tbl, bls. 41](https://www.ira.is/wp-content/uploads/2022/04/CQTF-2022-2.pdf#page=41)  
+  Í fundargerð stjórnar segir að 162 félagsgjöld hafi verið greidd fyrir 2021, en í fundargerð aðalfundar (bls. 19) að 170 félagsmenn hafi greitt. Hvor talan er rétt?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** 170 gjöld er rétt tala. Árgjöldin voru 162 sem greidd voru fyrir áramót, en reikningsár félagsins er almanaksárið. Starfsárið er hins vegar á milli aðalfunda, þ.e. febrúar-febrúar. Þannig að eðlilegt er að misræmi geti verið þar á. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1175** · *ósamræmi* · [CQ TF – 36. árg. 2022, 2. tbl, bls. 42](https://www.ira.is/wp-content/uploads/2022/04/CQTF-2022-2.pdf#page=42)  
   Björgun loftnetsvirkis TF3IRA: í fundargerð stjórnar er lokadagurinn sagður laugardagurinn 16. janúar 2022, en 16. janúar var sunnudagur og á bls. 15 er verkið sagt hafa farið fram 12.–15. janúar. Lauk því 15. janúar?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já — verkinu lauk laugardaginn 15. janúar 2022. Staðfest í samtímafrásögn og myndatextum í 2022-c36-01 bls. 30–31 („15. janúar – Verkefnið í höfn í Skeljanesi. Aftur mættu menn í Skeljanes í birtingu laugardaginn 15. janúar... Verklok laugardaginn 15. janúar“) og í 2022-c36-02 bls. 15 („12.–15. janúar s.l.“), auk almanaks (15. janúar 2022 var laugardagur, 16. janúar sunnudagur). „16. janúar“ á bls. 40 og 42 er prentvilla.  
@@ -4839,6 +4778,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1178** · *ósamræmi* · [CQ TF – 36. árg. 2022, 3. tbl, bls. 5](https://www.ira.is/wp-content/uploads/2022/07/CQTF-2022-3.pdf#page=5)  
   TF útileikarnir 2022 eru sagðir standa 30. júlí til 2. ágúst í pistli formanns (bls. 5) en 30. júlí til 1. ágúst á forsíðu. Hvor dagsetningin er rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** 30. júlí til 1. ágúst 2022 (verslunarmannahelgin, laugardagur–mánudagur) er rétt — staðfest bæði í stjórnarfundargerðum (2022-c36-03 bls. 44, 46 og 47) og eftir á í úrslitagreininni (2022-c36-04 bls. 30 og 56: „dagana 30. júlí til 1. ágúst. Í þetta sinn var tímabil keppninnar stytt úr þremur í tvo sólarhringa“). „30. júlí til 2. ágúst“ á bls. 5 (og í 2022-c36-02 bls. 5) er rangt (2. ágúst 2022 var þriðjudagur).  
+  *(leyst)*
+- **V-1179** · *ósamræmi* · [CQ TF – 36. árg. 2022, 3. tbl, bls. 10](https://www.ira.is/wp-content/uploads/2022/07/CQTF-2022-3.pdf#page=10)  
+  Í úrslitum CQ WW DX SSB 2021 er TF8KY sagður í 148. sæti í Evrópu en 145. sæti í heiminum. Það gengur ekki upp, því heimssætið getur ekki verið betra en Evrópusætið. Hverjar eru réttu tölurnar?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Tölurnar víxluðust... Rétt eins og skráð er.  
   *(leyst)*
 - **V-1180** · *leiðrétt* · [CQ TF – 36. árg. 2022, 3. tbl, bls. 16](https://www.ira.is/wp-content/uploads/2022/07/CQTF-2022-3.pdf#page=16)  
   Kennari á námskeiðinu 27. apríl er prentaður „Vilhjálmur Þór Kjaransson, TF3DX“; skráð Vilhjálmur Þór Kjartansson eins og á bls. 8.  
@@ -4936,6 +4879,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   VHF/UHF leikarnir 2022 eru sagðir hafa byrjað 2. júlí kl. 18 á bls. 10, en föstudaginn 1. júlí kl. 18 á bls. 9 og 31. Miðað er við 1. júlí.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Rétt miðað við föstudaginn 1. júlí 2022 kl. 18:00 (leikarnir stóðu til sunnudagsins 3. júlí kl. 18:00; 1. júlí 2022 var föstudagur). Staðfest í keppnisskýrslu umsjónarmannsins Hrafnkels Sigurðssonar TF8KY á bls. 31, í tilkynningu á bls. 9, í úrslitum á bls. 16 og í fundargerð stjórnar á bls. 55–56. „2. júlí kl. 18“ á bls. 10 er misritun úr dagsetningu fréttarinnar („2. júlí“).  
   *(leyst)*
+- **V-1204** · *ósamræmi* · [CQ TF – 36. árg. 2022, 4. tb, bls. 13](https://www.ira.is/wp-content/uploads/2022/10/CQTF-4-2022.pdf#page=13)  
+  Sambönd TF3HQ í IARU HF Championship keppninni 9. júlí 2022 eru sögð 162 á bls. 13 en 65 á bls. 17. Hvor talan er rétt?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** 162 er rétt tala. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1205** · *leiðrétt* · [CQ TF – 36. árg. 2022, 4. tb, bls. 16](https://www.ira.is/wp-content/uploads/2022/10/CQTF-4-2022.pdf#page=16)  
   Eiður Kristinn Magnússon er prentaður TF1EIM í lista yfir flest sambönd í VHF/UHF leikunum (einnig á bls. 32) en TF1EM annars staðar í blaðinu. Skráð TF1EM.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest (TF1EIM → TF1EM). Rétt kallmerki Eiðs Kristins Magnússonar er TF1EM (staðfest á bls. 16, 30, 32, 45, 47 og 54 sama blaðs, í 2020-c34-01 bls. 30 og víða í CQ TF 2020–2023). „TF1EIM“ er ekki til og er prentvilla í listanum yfir flest sambönd sem einnig afritaðist á bls. 32 og í 2023-c37-01 bls. 9 (sbr. V-1237).  
@@ -5015,6 +4962,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1224** · *leiðrétt* · [CQ TF – 36. árg. 2022, 4. tb, bls. 56](https://www.ira.is/wp-content/uploads/2022/10/CQTF-4-2022.pdf#page=56)  
   Fundargerð 10. ágúst: TF3E er prentaður „Erling Guðmundsson“ en er Erling Guðnason á bls. 32 og 36. Skráð Erling Guðnason.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest (Erling Guðmundsson → Erling Guðnason). Rétt nafn TF3E er Erling Guðnason (staðfest á bls. 16, 30 og 32 sama blaðs, í 2023-c37-02 bls. 8 og 24 og í site/data/cqtf.json; „Guðmundsson“ á bls. 56 er misritun).  
+  *(leyst)*
+- **V-1225** · *ósamræmi* · [CQ TF – 36. árg. 2022, 4. tb, bls. 57](https://www.ira.is/wp-content/uploads/2022/10/CQTF-4-2022.pdf#page=57)  
+  Fundargerð 10. ágúst: næsti stjórnarfundur er sagður verða „fimmtudaginn 18. september“, en 18. september 2022 var sunnudagur. Hvaða dag var átt við?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Á að vera 22. september. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1226** · *ósamræmi* · [CQ TF – 36. árg. 2022, 4. tb, bls. 57](https://www.ira.is/wp-content/uploads/2022/10/CQTF-4-2022.pdf#page=57)  
   Fundargerð 10. ágúst: loftnetaefni sem TF3AO flutti í Skeljanes 7. júlí er sagt úr dánarbúi TF3GB í dagskrá (bls. 55) en frá TF3IT í fundargerðinni (bls. 57). Hvort er rétt?  
@@ -5096,6 +5047,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Höfundur textans um TF3AM í CQ WPX SSB keppninni 2008 er ekki nafngreindur, en hann virðist vera TF3AM sjálfur. Ritstjóri kennir Rjúpnahæðargreinina við TF3AM (bls. 3) en hún er merkt Andrési Þórarinssyni, TF1AM, svo hann er skráður höfundur. Er TF3AM eldra kallmerki Andrésar?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, TF3AM er eldra kallmerki Andrésar Þórarinssonar (staðfest í data/aliases.json: TF3AM, TF3AMN, TF1AM). Hann notaði TF3AM a.m.k. til 2013 (m.a. sem varaformaður ÍRA 2012–2013 og í upprunalegu greininni „Rjúpnahæð kveður“ í 2009-c27-02 bls. 13–14, þar sem textinn um TF3AM í CQ WPX SSB keppninni 2008 birtist upphaflega á bls. 14 eftir hann sjálfan — einnig staðfest í 2022-c36-04 bls. 49: „Andrés skrifaði: ‚Þór, TF3GW var mjög huggulegur...‘“), en skipti síðar yfir í TF1AM. Rétt er því að skrá Andrés Þórarinsson sem höfund beggja textanna.  
   *(leyst)*
+- **V-1246** · *leiðrétt* · [CQ TF – 37. árg. 2023, 1. tbl, bls. 44](https://www.ira.is/wp-content/uploads/2023/01/CQTF-2023-1.pdf#page=44)  
+  Í myndatexta frá jólakaffinu er Benedikt Sveinsson sagður TF1T. Leiðrétt í TF3T eins og annars staðar í blaðinu.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, TF3T er rétt.  
+  *(leyst)*
 - **V-1247** · *ósamræmi* · [CQ TF – 37. árg. 2023, 1. tbl, bls. 46](https://www.ira.is/wp-content/uploads/2023/01/CQTF-2023-1.pdf#page=46)  
   Í myndatexta frá 2010 er Sigurður Steinar Elíasson með hlustaranúmerið TF3-041, en á bls. 6 og 13 er Sigurður Elíasson með TF3-044. Er þetta sami maður og hvort númerið er rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, þetta er sami maður (Sigurður Steinar Elíasson — staðfest sjónrænt með samanburði á ljósmyndum af honum á bls. 6 og bls. 46 í PDF-skjali 2023-c37-01), og rétt hlustaranúmer hans er TF3-044 (skráð sem TF3-044 / TF3-Ø44 samfellt 8 sinnum í CQ TF 2021–2023, m.a. í 2021-c35-03 bls. 6 og 13, 2022-c36-03 bls. 21, 2022-c36-04 bls. 25, 45 og í gestabók bls. 47, og 2023-c37-01 bls. 6 og 13). „TF3-Ø41“ kemur aðeins fyrir þetta eina sinn á bls. 46 í CQ TF og er prentvilla (4 → 1).  
@@ -5136,6 +5091,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Í myndatextum á bls. 7 og 8 er TF3JM nefndur Jóhannes Magnússon, en í 1. tbl. 2023 er TF3JM nefndur Jóhannes Tómasson. Hvort nafnið er rétt? Hér er skráð það sem prentað er.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Jóhannes Magnússon (bls. 7 og 8) er rétt nafn TF3JM (staðfest á HamQTH, ira.is, í 2023-c37-02 bls. 7–8 og í 2023-c37-03 bls. 12). „Jóhannes Tómasson“ í myndatexta í 2023-c37-01 bls. 13 er misritun á föðurnafni.  
   *(leyst)*
+- **V-1257** · *ósamræmi* · [CQ TF – 37. árg. 2023, 2. tbl, bls. 9](https://www.ira.is/wp-content/uploads/2023/04/2023-2.pdf#page=9)  
+  Í úrslitum WAE RTTY 2022 er TF3PPN sagður með 68.928 punkta í 186. sæti en TF3IRA með aðeins 2.914 punkta í 183. sæti og TF2CT með 10.274 í 166. sæti. Er sæti eða stigatala TF3PPN misprentuð?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Þetta er allt rétt. Skýringin felst í þátttöku í mismunandi keppnisflokkum. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1258** · *leiðrétt* · [CQ TF – 37. árg. 2023, 2. tbl, bls. 13](https://www.ira.is/wp-content/uploads/2023/04/2023-2.pdf#page=13)  
   Fyrirsögnin á bls. 13 er „CQ WPX RTTY keppnin 2013“ en textinn á við keppnina 2023. Leiðrétt í 2023.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest (2013 → 2023). Fréttin er dagsett 7. febrúar 2023, segir „CQ WPX RTTY keppnin verður haldin helgina 11.-12. febrúar n.k.“ (11.–12. febrúar 2023 var helgi, en 11.–12. feb. 2013 var mánudagur–þriðjudagur) og vísar til keppninnar „í fyrra (2022)“. „2013“ í fyrirsögn er augljós prentvilla (2 → 1).  
@@ -5167,6 +5126,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1265** · *ósamræmi* · [CQ TF – 37. árg. 2023, 2. tbl, bls. 25](https://www.ira.is/wp-content/uploads/2023/04/2023-2.pdf#page=25)  
   Í fundargerð aðalfundar segir að gjald fyrir QSL kort þurfi að hækka um eina krónu, en á bls. 22 er tilkynnt hækkun úr 12 í 14 krónur, þ.e. um tvær.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Ekki endilega prentvilla heldur endurskoðuð ákvörðun eftir aðalfund: á aðalfundi 19. febrúar 2023 nefndi QSL-stjóri (TF3MH) að hækka þyrfti gjaldið um eina krónu vegna hækkunar burðargjalda (bls. 25), en í tilkynningunni 9. mars (bls. 22) stendur orðrétt: „Mathías Hagvaag, TF3MH QSL stjóri ... tilkynnti á aðalfundi félagsins 19. febrúar s.l. um væntanlega hækkun á gjaldskrá stofunnar vegna hækkunar verðskrár Póstsins þann 1.1.2023. Forsendur hafa nú verið skoðaðar og hefur QSL stjóri ákveðið að kostnaður fyrir hvert QSL kort hækki frá og með 1. apríl n.k. úr 12 krónum í 14 krónur.“ (Fyrra gjald var 12 kr. frá 1. desember 2021, sbr. 2022-c36-01 bls. 21.) Endanleg hækkun 1. apríl 2023 var því 2 krónur (úr 12 í 14 kr.).  
+  *(leyst)*
+- **V-1266** · *óvíst* · [CQ TF – 37. árg. 2023, 2. tbl, bls. 32](https://www.ira.is/wp-content/uploads/2023/04/2023-2.pdf#page=32)  
+  Í „Þættir í þróun amatörradíós“ segir að Ólafur Axelsson TF3AW hafi verið formaður ÍRA þegar W1RU kom til landsins „skömmu eftir 1970“. Ártalið er ekki nefnt og embættið því ekki skráð. Hvaða ár var heimsóknin?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** 1972. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1267** · *ósamræmi* · [CQ TF – 37. árg. 2023, 2. tbl, bls. 37](https://www.ira.is/wp-content/uploads/2023/04/2023-2.pdf#page=37)  
   Mót/afmælishátíð SYLRA í Kaupmannahöfn 2023 er sögð 16. ágúst á bls. 37 en 19. ágúst á bls. 17 og 25. Hvor dagsetningin er rétt, eða á önnur við upphaf mótsins?  
@@ -5271,6 +5234,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1294** · *ósamræmi* · [CQ TF – 37. árg. 2023, 3. tbl, bls. 56](https://www.ira.is/wp-content/uploads/2023/06/2023-3.pdf#page=56)  
   Fyrra kallmerki Erlings Guðnasonar TF3E er ritað TF3EET þegar hann fékk T-prófið en TF3EE neðar í viðtalinu. Bæði eru skráð; T-ið gæti táknað leyfisflokkinn. Er það rétt skilið?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, rétt skilið. Erling Guðnason fékk fyrst nýliðaleyfiskallmerkið TF3EEN (N-leyfi) og síðan tæknileyfiskallmerkið TF3EET (T-leyfi, þar sem T táknaði tæknileyfisflokkinn; sbr. 1995-c13-01 bls. 4 og 8, félagatöl 1997–2000 og V-121, V-132). Eftir A-prófið féll T-ið niður og hann bar kallmerkið TF3EE (frá 2001, sbr. 2001-c19-04 bls. 7 og síðar) uns það styttist í TF3E.  
+  *(leyst)*
+- **V-1295** · *óvíst* · [CQ TF – 37. árg. 2023, 3. tbl, bls. 56](https://www.ira.is/wp-content/uploads/2023/06/2023-3.pdf#page=56)  
+  Í viðtali við TF3E er æskufélagi hans með CB stöð nefndur Stefán Sæmundsson án kallmerkis. Er það sami maður og Stefán Sæmundsson TF3SE sem nefndur er á bls. 49 og 50? Kallmerki er ekki skráð.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Nei, það er Stefán nokkur (sonur Sæmundar rafmagnsverkefærðings) sem var búsettur í Hvassaleitinu þannig að ekki er um TF3SE að ræða. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1296** · *leiðrétt* · [CQ TF – 37. árg. 2023, 3. tbl, bls. 56](https://www.ira.is/wp-content/uploads/2023/06/2023-3.pdf#page=56)  
   Í viðtali við TF3E er gervihnötturinn ritaður „OQ-100“ á einum stað. Leiðrétt í QO-100 eins og annars staðar í greininni.  
@@ -5411,6 +5378,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1330** · *óvíst* · [CQ TF – 37. árg. 2023, 4. tbl, bls. 69](https://www.ira.is/wp-content/uploads/2023/09/CQTF2023-04.pdf#page=69)  
   „Keli“ í tilvitnuðum þökkum eftir flóamarkaðinn er skráður Hrafnkell Sigurðsson TF8KY, því hann undirritar sig svo í blaðinu, og „Ari“ er talinn TF1A. Hverjir eru „Benni“, „Garðar“ og Ingi TF8-019?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Ingi TF8-019 er Þröstur Ingi Antonsson (síðar með N-leyfiskallmerkið TF1TX, sbr. 2024-c38-01 bls. 25, 29–30); hann er nefndur fullu nafni í myndatexta af sama flóamarkaði 7. maí 2023 í 2023-c37-03 bls. 25 („Ari Þórólfur Jóhannesson TF1A og Þröstur Ingi Antonsson TF8-019. Fjær: Andrés Þórarinsson TF1AM og Hrafnkell Sigurðsson TF8KY“ — myndatextinn staðfestir jafnframt að Ari = TF1A og Keli = TF8KY voru á staðnum). (Læt „Benni“ og „Garðar“ ósvarað: tveir félagsmenn bera nafnið Benedikt [TF3T og TF3TNT] og þótt Garðar Valberg Sveinsson TF8YY sé eini virki félagsmaðurinn með nafninu Garðar í CQ TF 2022–2025 er hvorugur á birtum myndum frá flóamarkaðnum 7. maí.)  
+  *(leyst)*
+- **V-1331** · *ósamræmi* · [CQ TF – 37. árg. 2023, 4. tbl, bls. 69](https://www.ira.is/wp-content/uploads/2023/09/CQTF2023-04.pdf#page=69)  
+  Benedikt Sveinsson, sem gaf turninn, er hér skráður TF1T en annars staðar í blaðinu TF3T. Skráð er TF3T og TF1T haft með í kallmerkjum. Er TF1T prentvilla eða annað kallmerki hans?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Týpísk villa JB. Þetta á að sjáfsögðu að vera TF3T. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1332** · *ósamræmi* · [CQ TF – 37. árg. 2023, 4. tbl, bls. 70](https://www.ira.is/wp-content/uploads/2023/09/CQTF2023-04.pdf#page=70)  
   Í upptalningu á efni 3. tbl. 2023 er QSL kort sagt frá TF3SF, en framar í sama blaði (í Félagsstarfinu) er það sagt frá TF3SG. Hvort kallmerkið er rétt?  
@@ -5572,6 +5543,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Í töflunni um skráningar á QRZ (grein TF2LL) eru allar uppflettingatölur 2020 og 2021 nær eins (126.914, 63.457 og 226.256 bæði árin), þótt fjöldi kallmerkja sé 3 og 6 samkvæmt bls. 38. Líklega hefur dálkur verið afritaður. Hvort árið er rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Árið 2021 er rétt fyrir neðstu þrjár línurnar (126.914, 63.457 og 226.256), sem voru fyrir mistök afritaðar yfir í dálkinn 2020. Þetta sannast stærðfræðilega af töflunni sjálfri á bls. 37: fyrir öll árin 2000–2022 er „Meðaltal frá skráningu“ reiknað sem uppflettingar / (2023 − ár) — þ.e. deilt með 3 fyrir 2020 (1.785 / 3 = 595) en með 2 fyrir 2021 (2.017 / 2 = 1.008,5 ≈ 1.009). Fyrir 126.914 gildir nákvæmlega 126.914 / 2 = 63.457 (deiling með 2 á við 2021; deiling með 3 fyrir 2020 hefði gefið 42.305). Efstu þrjár línur dálksins 2020 (meðalaldur 50, fæstar 1.785, meðaltal 595) tilheyra hins vegar raunverulega 2020.  
   *(leyst)*
+- **V-1372** · *ósamræmi* · [CQ TF – 38. árg. 2024, 2. tbl., bls. 40](https://www.ira.is/wp-content/uploads/2024/04/CQTF-2024-2.pdf#page=40)  
+  Í grein TF2LL segir að fylgni sé milli Icom IC-7610 og RF-KIT magnara, en RF-KIT vantar í töfluna yfir magnara á sömu síðu. Gleymdist að setja þá í töfluna?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, það gleymdist. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1373** · *ósamræmi* · [CQ TF – 38. árg. 2024, 2. tbl., bls. 45](https://www.ira.is/wp-content/uploads/2024/04/CQTF-2024-2.pdf#page=45)  
   Í fundargerð 7. stjórnarfundar er liður 14 (l) sagður um framboð til formanns og varaformanns IARU, en í bókuninni er Thomas Wrede, DF2OO studdur sem ritari IARU. Hvort embættið er rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Varaformaður IARU (Vice President) er rétt — fyrirsögn liðar 14 (l) er rétt en „ritara“ í bókuninni er misritun. Staðfest af opinberu skjali IARU (IARU Calendar No. 204, 4. des. 2023, Proposal No. 265: tilnefning Thomas Wrede, DF2OO, í embætti Vice President IARU til fimm ára frá 9. maí 2024 í stað Ole Garpestad, LA2RR) og einnig í frétt um kjörið í 2024-c38-03 bls. 13–14 („framboð Thomas Wrede, DF2OO sem varaformaður IARU“).  
@@ -5595,6 +5570,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1378** · *ósamræmi* · [CQ TF – 38. árg. 2024, 3. tbl., bls. 2](https://www.ira.is/wp-content/uploads/2024/07/CQTF-2024-3.pdf#page=2)  
   Í haus stendur „Stjórn ÍRA starfsárið 2022-2023 skipa“ þótt blaðið sé frá júlí 2024. Stjórnin er skráð eftir verkaskiptingu 4. apríl 2024 á bls. 36-37; sömu menn gegna sömu embættum á báðum stöðum.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Rétt skráð — sama óuppfærða fyrirsögn („2022-2023“) í blaðasniði og í 1. og 2. tbl. 2024 (lagfært í „2024-2025“ í 2024-c38-04 bls. 2; sbr. V-1337 og V-1357). Nöfnin og embættin í hausnum samsvara nákvæmlega verkaskiptingu stjórnar 2024/25 á bls. 36–37.  
+  *(leyst)*
+- **V-1379** · *ósamræmi* · [CQ TF – 38. árg. 2024, 3. tbl., bls. 4](https://www.ira.is/wp-content/uploads/2024/07/CQTF-2024-3.pdf#page=4)  
+  Í formannspistli er IARU HF keppnin sögð 24 klst. löng en viðvera TF3CW þar 27 klst. Hver var viðveran?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Prentvilla. Á að vera 24 klst. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1380** · *ósamræmi* · [CQ TF – 38. árg. 2024, 3. tbl., bls. 6](https://www.ira.is/wp-content/uploads/2024/07/CQTF-2024-3.pdf#page=6)  
   Frásögn af ferð til Friedrichshafen í CQ TF 4. tbl. 2019 er sögð á bls. 35 í lið á bls. 6 en á bls. 25 í lið á bls. 16. Hvort er rétt?  
@@ -5639,6 +5618,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1390** · *leiðrétt* · [CQ TF – 38. árg. 2024, 3. tbl., bls. 16](https://www.ira.is/wp-content/uploads/2024/07/CQTF-2024-3.pdf#page=16)  
   Ham Radio sýningin er sögð verða „28.–20. júní“ í lið frá 10. júní. Rétt er 28.–30. júní eins og á bls. 6.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Rétt leiðrétt — HAM RADIO 2024 sýningin í Friedrichshafen fór fram 28.–30. júní 2024 (föstudagur–sunnudagur; staðfest á bls. 6 sama blaðs og af almanaki). „28.–20.“ á bls. 16 er augljós prentvilla (3 → 2).  
+  *(leyst)*
+- **V-1391** · *ósamræmi* · [CQ TF – 38. árg. 2024, 3. tbl., bls. 21](https://www.ira.is/wp-content/uploads/2024/07/CQTF-2024-3.pdf#page=21)  
+  Fjöldi sambanda í Páskaleikum 2024 er 741 á bls. 10 en 732 á bls. 21. Skráð kallmerki eru sögð 18 í texta en 19 í töflu 1 á bls. 21. Hvað er rétt?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Fjöldi sambanda var 741 en 18 kallmerki skiluðu inn fjarskiptadagbók. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1392** · *óvíst* · [CQ TF – 38. árg. 2024, 3. tbl., bls. 33](https://www.ira.is/wp-content/uploads/2024/07/CQTF-2024-3.pdf#page=33)  
   Í grein um radíóskáta er „Sæla (TF3AO)“ þakkað en fullt nafn hans kemur hvergi fram í blaðinu. Hvað heitir hann fullu nafni? Sama á við um „Óla“, TF3ML og „Ölvi“, TF3WZ á bls. 12.  
@@ -5712,6 +5695,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Þátttakendur í Sumarleikum 2024 eru sagðir 24, einum fleiri en 2023, en í töflu á bls. 8 eru þeir 22 árið 2023. Var fjöldinn 2023 22 eða 23?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** 22 stöðvar sendu inn dagbókarupplýsingar árið 2023 (en 23 voru skráðar til leiks). Í úrslitagrein um VHF/UHF leika ÍRA 2023 (2023-c37-04 bls. 31–32) segir beinlínis: „alls voru 23 kallmerki skráð til leiks en 22 sendu inn dagbókarupplýsingar“, og úrslitataflan á bls. 32 telur 22 stöðvar (1. TF1AM – 22. TF3HR). Taflan á bls. 8 í 2024-c38-04 (22) er því rétt hvað innsendar dagbækur varðar, en á bls. 20 er ruglað saman skráðum stöðvum 2023 (23) og þeim sem sendu inn gögn (22; 24 árið 2024 er tveimur fleiri en 22).  
   *(leyst)*
+- **V-1411** · *ósamræmi* · [CQ TF – 38. árg. 2024, 4. tbl., bls. 21](https://www.ira.is/wp-content/uploads/2024/10/2024-4.pdf#page=21)  
+  Í úrslitatöflu Sumarleika 2024 vantar 21. sæti; taflan hleypur úr 20. (TF3Y) í 22. (TF3KB) svo að aðeins 23 stöðvar eru taldar. Hver var í 21. sæti?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** 21. kallmerkið skilaði ekki inn fjarskiptadagbók. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1412** · *ósamræmi* · [CQ TF – 38. árg. 2024, 4. tbl., bls. 23](https://www.ira.is/wp-content/uploads/2024/10/2024-4.pdf#page=23)  
   Samanlagður stigafjöldi í TF útileikum er sagður 120.838 en QSO stig í töflu 1 eru samtals 121.565. Munurinn er 727, jafn QSO stigum TF3SG í 11. sæti.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Rétt summa QSO-stiga allra 11 stöðvanna í Töflu 1 er 121.565 (og samanlagður heildarstigafjöldi „Stig alls“ er 506.673). Summa QSO-stiga 1.–10. sætis er nákvæmlega 120.838 (21.572 + 16.486 + 9.268 + 14.639 + 12.983 + 12.735 + 11.040 + 9.227 + 9.064 + 3.824), svo „120.838“ í textanum á bls. 23 sleppir 11. línunni (TF3SG, 727 QSO-stig).  
@@ -5760,6 +5747,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Sigmundur Karlsson er TF3VE í myndatexta en TF8VE í verðlaunatöflu á sömu síðu. Skráður sem TF3VE. Hvort er rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** TF3VE er rétt kallmerki Sigmundar Karlssonar (Hafnarfirði). Staðfest í um 100 tilvísunum í CQ TF (m.a. 2024-c38-04 bls. 9, 19, 21–23; 2025-c39-01 bls. 9 myndatexti; 2025-c39-02 bls. 22, 24–25) og á ira.is. TF8VE í verðlaunatöflunni er prentvilla (3 → 8).  
   *(leyst)*
+- **V-1424** · *ósamræmi* · [CQ TF – 39. árg. 2025, 1., bls. 11](https://www.ira.is/wp-content/uploads/2025/01/CQTF-2025-1.pdf#page=11)  
+  Hér og á bls. 32 er talað um mánudaginn 13. október 2024, en á bls. 32 er 13. október líka sagður sunnudagur, sem er rétt. Var rætt við TF2LL um bilaða rótorinn 13. eða 14. október?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Það var sunnudaginn 13. október. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1425** · *óvíst* · [CQ TF – 39. árg. 2025, 1., bls. 14](https://www.ira.is/wp-content/uploads/2025/01/CQTF-2025-1.pdf#page=14)  
   Í myndatexta segir að Prófnefnd hafi hafið störf: TF3VS, Bjarni frá FST, TF3KX, TF3Y og TF3EK. TF3VS, TF3Y og TF3EK eru því skráðir í Prófnefnd ÍRA 2024. Áttu þeir allir sæti í nefndinni?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, þeir áttu allir sæti í Prófnefnd ÍRA árið 2024. Samkvæmt skipan Prófnefndar ÍRA í 2022-c36-03 bls. 38 skipuðu nefndina Kristinn Andersen TF3KX (formaður), Vilhjálmur Þór Kjartansson TF3DX, Einar Kjartansson TF3EK, Vilhjálmur Í. Sigurjónsson TF3VS (ritari) og Yngvi Harðarson TF3Y, og sömu nefndarmenn eru staðfestir að störfum við próf í nóvember 2023 (2024-c38-01 bls. 24), mars 2024 (2024-c38-02 bls. 15) og nóvember 2024 (2025-c39-01 bls. 14; embættismenn sátu óbreyttir 2024/25).  
@@ -5788,6 +5779,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Kristján Benediktsson, TF3KB er sagður hafa verið kjörinn formaður ÍRA 1973 og er nefndur þáverandi formaður í tengslum við grein í 1. tbl. CQ TF 1975. Skráð er 1973–1975. Hvenær lét hann af embætti?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting þörf í embættaskrá! Kristján Benediktsson, TF3KB, gegndi formennsku ÍRA í fyrra sinn árin 1973–1976 (ekki 1973–1975) og lét af embætti á aðalfundi 15. febrúar 1976 þegar Jón Þóroddur Jónsson, TF3JA, tók við (staðfest í 1976-d12-01 bls. 3: „Aðalfundur Í.R.A. 1976 var haldinn að Hótel Loftleiðum 15. febr. sl. … Formaður var kjörinn Jón Þóroddur Jónsson, TF3JA. … Þá voru fráfarandi formanni TF3KB þökkuð vel unnin störf í þágu félagsins“). Hann var síðar aftur kjörinn formaður árið 1979 (1979-c1-01 bls. 1).  
   *(leyst)*
+- **V-1432** · *ósamræmi* · [CQ TF – 39. árg. 2025, 1., bls. 27](https://www.ira.is/wp-content/uploads/2025/01/CQTF-2025-1.pdf#page=27)  
+  Í texta um opnunina 2. nóvember er lengsta samband sagt 5.848 km (Louisiana) og stysta 4.557 km (Virginia), en í töflunni eru 5.891 km til Mississippi og 4.166 km til Pennsylvania. Hvaða tölur eru réttar?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Þarna eru léleg vinnubrögð JB...hi-hi. Það má endurraða til að rétt sé. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1433** · *ósamræmi* · [CQ TF – 39. árg. 2025, 1., bls. 29](https://www.ira.is/wp-content/uploads/2025/01/CQTF-2025-1.pdf#page=29)  
   Fjöldi þeirra sem skráðu sig eingöngu í próf haustið 2024 er sagður 4 á bls. 29 og 31 en 5 á bls. 3, 5, 14 og 32. Hvor talan er rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** 5 er endanlegur fjöldi þeirra sem skráðu sig eingöngu í prófið haustið 2024 (alls 24 skráðir: 19 á námskeið + 5 eingöngu í próf). Talan 4 á bls. 29 (stjórnarfundur 9. október) var staðan í september/október (sbr. 2024-c38-04 bls. 4 og 18) og sat eftir í endurtekinni inngangsgrein í lið 5 á bls. 31, en í sjálfri prófskýrslunni um prófið 2. nóvember í næsta lið (bls. 32, liður 6) og á bls. 3, 5 og 14 er endanleg tala samhljóða 5 (19 + 5 = 24).  
@@ -5803,6 +5798,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1436** · *ósamræmi* · [CQ TF – 39. árg. 2025, 1., bls. 31](https://www.ira.is/wp-content/uploads/2025/01/CQTF-2025-1.pdf#page=31)  
   Endurvarpinn frá Finnlandi er ýmist nefndur Motorola DR300 (bls. 31 og 33) eða DR3000 (bls. 18 og fyrirsögn liðar á bls. 31). DR3000 er væntanlega rétt.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Staðfest: rétt tegundarheiti UHF DMR-endurvarpans frá Motorola er MOTOTRBO DR3000 (staðfest í gögnum Motorola Solutions og á bls. 18 og í fyrirsögn liðar 11.i á bls. 31 í sama blaði). „DR300“ á bls. 31 og í tilvitnun á bls. 33 er prentvilla þar sem eitt núll féll niður.  
+  *(leyst)*
+- **V-1437** · *ósamræmi* · [CQ TF – 39. árg. 2025, 1., bls. 32](https://www.ira.is/wp-content/uploads/2025/01/CQTF-2025-1.pdf#page=32)  
+  Í fundargerð segir að 31 félagsmaður eigi efni í 4. tbl. CQ TF 2024 en á bls. 9 eru þeir sagðir 29.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Það sem átt er við er, að alls eigi 31 félagsmaður efni í blaðinu þegar allt er talið, t.d. ljósmndir. Hins vegar eru 9 sem eiga beinlínis efni sem er merkt þeim. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1438** · *ósamræmi* · [CQ TF – 39. árg. 2025, 1., bls. 35](https://www.ira.is/wp-content/uploads/2025/01/CQTF-2025-1.pdf#page=35)  
   Undir minningarorð um Rosel, DL3KWR skrifa „Anna TF3VB og Vala TF3VB“. TF3VB er Anna Henriksdóttir samkvæmt bls. 33. Hvert er kallmerki og fullt nafn Völu?  
@@ -5944,6 +5943,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Í myndatexta úr fundarsal (erindi TF3T) er Mathías Hagvaag skráður TF3MA; leiðrétt í TF3MH eins og annars staðar í blaðinu.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Staðfest — rétt leiðrétting. Kallmerki Mathíasar Hagvaag er TF3MH (leyfisbréf nr. 411, sbr. bls. 11, 22, 23, 35 og yfir 340 færslur í CQ TF). Kallmerkið TF3MA tilheyrði Marteini Sverrissyni. „TF3MA“ í myndatextanum á bls. 10 er prentvilla (H → A).  
   *(leyst)*
+- **V-1473** · *leiðrétt* · [CQ TF – 39. árg. 2025, 3. tbl, bls. 11](https://www.ira.is/wp-content/uploads/2025/07/CQTF-2025-3.pdf#page=11)  
+  Í myndatexta um kW magnarann er Benedikt Sveinsson skráður TF1T; leiðrétt í TF3T eins og í greininni sjálfri.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, TF3T er rétt.  
+  *(leyst)*
 - **V-1474** · *ósamræmi* · [CQ TF – 39. árg. 2025, 3. tbl, bls. 11](https://www.ira.is/wp-content/uploads/2025/07/CQTF-2025-3.pdf#page=11)  
   APRS-stöð félagsins er ýmist nefnd TF3IRA-1Ø/TF3IRA-10 eða TF3IRA-1 í fréttum á bls. 11 og 14. Á bls. 22 kemur fram að kallmerkinu hafi verið breytt í TF3IRA-1 hinn 19. júní 2025, en það er þó þegar notað í texta fréttarinnar frá 11. maí.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Rétt tímaröð er að APRS-stöðin bar kallmerkið TF3IRA-10 (oft ritað TF3IRA-1Ø) frá desember 2018 (2020-c34-01 bls. 42) fram til 19. júní 2025, þegar Hrafnkell Eiríksson (TF3HR) breytti því í TF3IRA-1 (staðfest á bls. 22 og í síðari blöðum, sbr. 2025-c39-04 bls. 19 og 2026-c40-01/04). Í stjórnarfundargerð í 2025-c39-04 bls. 41 er stöðin enn nefnd TF3IRA-1Ø í tengslum við 26. apríl og 11. maí („TF3IRA-1Ø QRV á ný (26.4. OG 11.5.)“). „TF3IRA-1“ í meginmáli fréttarinnar 11. maí á bls. 14 (undir fyrirsögninni „TF3IRA-10 QRV á ný“) er því annaðhvort prentvilla (0 fallið niður) eða afturvirk uppfærsla við vinnslu júlíblaðsins eftir 19. júní.  
@@ -5971,6 +5974,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1480** · *leiðrétt* · [CQ TF – 39. árg. 2025, 3. tbl, bls. 16](https://www.ira.is/wp-content/uploads/2025/07/CQTF-2025-3.pdf#page=16)  
   Einar Sandoz TF3ES er skráður „Santoz“ í þakkarorðum og Ari Þórólfur Jóhannesson TF1A „Jóhannsson“ á bls. 16. Leiðrétt eins og annars staðar í blaðinu.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Staðfest — báðar leiðréttingarnar eru réttar. Rétt nöfn eru Einar Sandoz (TF3ES, sbr. bls. 11, 13, 21, 23) og Ari Þórólfur Jóhannesson (TF1A, sbr. bls. 8, 9, 10, 14, 16 efst, 22, 28, 35, 62). „Santoz“ og „Jóhannssonar“ á bls. 16 eru prentvillur.  
+  *(leyst)*
+- **V-1481** · *ósamræmi* · [CQ TF – 39. árg. 2025, 3. tbl, bls. 20](https://www.ira.is/wp-content/uploads/2025/07/CQTF-2025-3.pdf#page=20)  
+  „Opnanir á 50 MHz“: sagt er að opið hafi verið laugardaginn 6. júní, en 6. júní 2025 var föstudagur. Hvor dagurinn er réttur?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Prentvilla. Á að standa föstudaginn 6. júní. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1482** · *ósamræmi* · [CQ TF – 39. árg. 2025, 3. tbl, bls. 21](https://www.ira.is/wp-content/uploads/2025/07/CQTF-2025-3.pdf#page=21)  
   Gunnar B. TF5NN er Guðlaugsson á bls. 21 og 28 en Guðleifsson á bls. 22. Skráð sem Guðlaugsson.  
@@ -6116,6 +6123,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Í myndatexta frá samráðsfundi ÍRA og Fjarskiptastofu stendur „Hans Blondeel Timmerma, PB2T“; skráð sem Hans Blondeel Timmerman.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Staðfest — rétt leiðrétting. Rétt nafn PB2T (fyrrverandi forseta IARU Svæðis 1) er Hans Blondeel Timmerman (staðfest á blondeeltimmerman.nl, hjá ARRL og í 20 færslum í CQ TF). „Timmerma“ vantar aðeins lokastafinn -n.  
   *(leyst)*
+- **V-1518** · *ósamræmi* · [CQ TF – 39. árg. 2025, 4. tbl, bls. 24](https://www.ira.is/wp-content/uploads/2025/10/CQTF-2025-4.pdf#page=24)  
+  Í töflu 1 yfir TF útileikana 2025 er TF3EK með 8487 punkta og margfaldara 5, sem gefur 42.435 stig, en prentað er 42.425. Hvor talan er rétt? Röðin breytist ekki.  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** 42.435 er rétt tala. Hin er prentvilla. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1519** · *óvíst* · [CQ TF – 39. árg. 2025, 4. tbl, bls. 28](https://www.ira.is/wp-content/uploads/2025/10/CQTF-2025-4.pdf#page=28)  
   Í úrslitatöflu Sumarleika 2025 er nafnið við TF3IRA „Sjak“. Líklega er það gælunafn á fjarskiptaherberginu (e. shack) en ekki maður, svo það er ekki skráð sem nafn. Er það rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Staðfest — rétt ályktað og rétt skráð. „Sjak“ (íslenskun á „shack“, fjarskiptaherbergi félagsstöðvarinnar TF3IRA í Skeljanesi; algengt í CQ TF allt frá 1973) er ekki mannsnafn. Á bls. 5 og 6 í sama blaði kemur fram að Sigurður R. Jakobsson, TF3CW, virkjaði TF3IRA í Sumarleikunum 2025 (4.–6. júlí).  
@@ -6172,6 +6183,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
   Fundarboð aðalfundar 2026 segir kl. 14:00, en í fundargerðum stjórnar á bls. 56 og 57 er fundurinn sagður kl. 13:00. Hvenær hófst fundurinn?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Fundurinn hófst kl. 14:00 (sunnudaginn 15. febrúar 2026). Þetta er staðfest beint í fundargerð aðalfundarins sjálfs í 2026-c40-02 bls. 39 („Fundargerð aðalfundar ÍRA 2026. Dags.: 15.2.2026 kl. 14:00“). Stjórnin hafði upphaflega samþykkt kl. 13:00 á fundum 23. október og 27. nóvember 2025 (2026-c40-01 bls. 56–57), en fundartímanum var breytt í kl. 14:00 fyrir endanlegt fundarboð (bls. 7).  
   *(leyst)*
+- **V-1533** · *ósamræmi* · [CQ TF – 40. árg. 2026, 1., bls. 8](https://www.ira.is/wp-content/uploads/2026/01/CQTF-2026-1.pdf#page=8)  
+  Viðgerð á stóra turninum er sögð hafa lokið 18. september 2025 (bls. 8 og 26), en 13. september í fundargerð á bls. 55. Hvor dagurinn er réttur?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Rétt dagsetning er 18. september. Hin dagsetningin er prentvilla. Rétt eins og skráð er.  
+  *(leyst)*
 - **V-1534** · *ósamræmi* · [CQ TF – 40. árg. 2026, 1., bls. 8](https://www.ira.is/wp-content/uploads/2026/01/CQTF-2026-1.pdf#page=8)  
   Skilafrestur efnis í 4. tbl. 2025 er sagður 15. janúar 2025 í frétt frá 12. september 2025. Það getur ekki verið rétt; hver var fresturinn?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Skilafrestur efnis í 4. tbl. CQ TF 2025 var 14. september 2025. Þetta er staðfest á forsíðu næsta blaðs á undan (2025-c39-03 bls. 1: „Skilafrestur efnis í næsta CQ TF er til 14. sept.“) og á vef ÍRA (ira.is). „15. janúar 2025“ í endursögninni á bls. 8 er rangt afritað úr öðru ákalli (skilafrestur 1. tbl. 2026 var 15. janúar 2026, sbr. 2025-c39-04 bls. 1 og 2026-c40-02 bls. 7).  
@@ -6207,6 +6222,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1542** · *leiðrétt* · [CQ TF – 40. árg. 2026, 1., bls. 22](https://www.ira.is/wp-content/uploads/2026/01/CQTF-2026-1.pdf#page=22)  
   Erindi TF3T er sagt hafa verið „fimmtudaginn 13. október“ í texta, en fyrirsögnin segir 13. nóvember, sem var fimmtudagur. Nóvember er notaður.  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Leiðrétting staðfest (13. október → 13. nóvember 2025): dagatal staðfestir að 13. nóvember 2025 var fimmtudagur (en 13. október mánudagur), kemur heim við fyrirsögn („13. nóv.“), frétt á ira.is (birt 14.11.2025) og þá staðreynd á bls. 23 að 5 nýir amatörar eftir prófið 1. nóvember sóttu erindið.  
+  *(leyst)*
+- **V-1543** · *ósamræmi* · [CQ TF – 40. árg. 2026, 1., bls. 23](https://www.ira.is/wp-content/uploads/2026/01/CQTF-2026-1.pdf#page=23)  
+  Meðal nýrra radíóamatöra á erindi TF3T er nefndur „Sveinbjörn Antonsson“, en á lista yfir þá sem stóðust prófið (bls. 20) eru Sveinbjörn Halldórsson og Þröstur Ingi Antonsson. Hvor þeirra var á staðnum?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Þetta á að vera Þröstur Ingi Antonsson, TF1TX. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1544** · *ósamræmi* · [CQ TF – 40. árg. 2026, 1., bls. 24](https://www.ira.is/wp-content/uploads/2026/01/CQTF-2026-1.pdf#page=24)  
   Handhafi TF1TF er ritaður Gísli Freyr Þórðarson á bls. 24, en Gísli Freyr Þorsteinsson á bls. 12, 20 og 56. Skráður sem Þorsteinsson; er það rétt?  
@@ -6303,6 +6322,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1567** · *óvíst* · [CQ TF – 40. árg. 2026, 2. tbl., bls. 6](https://www.ira.is/wp-content/uploads/2026/04/CQTF-2026-2.pdf#page=6)  
   Í kaflanum um nýjan heiðursfélaga segir að TF3VS hafi orðið tengiliður við PFS eftir að stjórnarsetu lauk, til ársins 2009. Upphafsárið er ekki nefnt; skráð er 2003 af því að stjórnarsetu lauk þá. Er það rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, upphafsárið 2003 er rétt. Vilhjálmur Í. Sigurjónsson, TF3VS, gekk úr stjórn á aðalfundi 17. maí 2003 (2003-c21-03 bls. 5) og í skýrslu stjórnar fyrir starfsárið 2003–2004 (aðalfundur 15. maí 2004, 2004-c22-03 bls. 3) stendur orðrétt: „TF3KB var alþjóðatengill og TF3VS tengill við íslensk stjórnvöld.“ Hann gegndi embættinu til 2009 þegar TF3GL tók við (2009-c27-03 bls. 15).  
+  *(leyst)*
+- **V-1568** · *ósamræmi* · [CQ TF – 40. árg. 2026, 2. tbl., bls. 7](https://www.ira.is/wp-content/uploads/2026/04/CQTF-2026-2.pdf#page=7)  
+  Fyrirsögnin segir að TF5B hafi verið með 23.073 QSO árið 2025 en textinn segir 23.072. Hvor talan er rétt?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** 23.073 er rétt. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1569** · *leiðrétt* · [CQ TF – 40. árg. 2026, 2. tbl., bls. 10](https://www.ira.is/wp-content/uploads/2026/04/CQTF-2026-2.pdf#page=10)  
   Í DXCC-töflunni (dálkurinn MIXED) er prentað TF1DT með 191 einingu, en TF3DT í öðrum dálkum. Lesið sem TF3DT í báðum tilvikum; er það rétt?  
@@ -6491,6 +6514,10 @@ Augljósar prentvillur eða lestrarvillur sem voru leiðréttar við skráningu.
 - **V-1615** · *ósamræmi* · [CQ TF – 40. árg. 2026, 3. tbl., bls. 12](https://www.ira.is/wp-content/uploads/2026/07/CQTF-2026-3.pdf#page=12)  
   TF1GW er nefndur Þór Þórisson í tveimur myndatextum en Þór Þórsson í þeim þriðja. Skráður Þór Þórisson; er það rétt?  
   **Svar (AI-rannsókn 25.12.2026 (óstaðfest af ÍRA)):** Já, Þór Þórisson (TF1GW, áður TF5GW og TF3GW) er rétt — staðfest samfellt í CQ TF frá 1978 (m.a. 1978-d14-01 bls. 4, 1985-c4-02 bls. 6, félagatölum og stjórnarlistum 1996–2005 [varaformaður 2004–2005], 2004-c22-04 bls. 2 og í hinum tveimur myndatextunum á bls. 12). „Þór Þórsson“ í neðsta myndatextanum er prentvilla.  
+  *(leyst)*
+- **V-1616** · *ósamræmi* · [CQ TF – 40. árg. 2026, 3. tbl., bls. 12](https://www.ira.is/wp-content/uploads/2026/07/CQTF-2026-3.pdf#page=12)  
+  Benedikt Sveinsson er sagður TF1T í myndatexta á bls. 12 (og TF1T er í myndatexta á bls. 25), en TF3T á bls. 19, 25 og 26. Skráður sem TF3T. Er TF1T prentvilla eða annað kallmerki hans?  
+  **Svar (Jónas Bjarnason, TF3JB, formaður ÍRA (30.12.2026)):** Já, prentvilla. Benedikt er TF3T. Rétt eins og skráð er.  
   *(leyst)*
 - **V-1617** · *ósamræmi* · [CQ TF – 40. árg. 2026, 3. tbl., bls. 14](https://www.ira.is/wp-content/uploads/2026/07/CQTF-2026-3.pdf#page=14)  
   Fyrirsögnin um VUSHF fundinn segir 17.–19. maí, en textinn og hópmyndin segja 15.–17. maí 2026. Seinni dagsetningin er notuð.  

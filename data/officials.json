@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T12:34Z",
+ "generated": "2026-12-30T21:08Z",
  "note": "ÍRA officials as recorded in CQ TF and, for 1946–1947, in the club's column in Útvarpstíðindi (built by scripts/build.py from data/articles/*.json; sources list the issue ids)",
  "by_year": {
   "1946": [
@@ -90,6 +90,13 @@
    {
     "role": "annað",
     "role_text": "fræðslunefnd",
+    "key": "TF7MC",
+    "name": "Magnús Magnússon",
+    "callsign": "TF7MC"
+   },
+   {
+    "role": "annað",
+    "role_text": "fræðslunefnd",
     "key": "n:gudjon tomasson (útv.)",
     "name": "Guðjón Tómasson",
     "callsign": null
@@ -106,13 +113,6 @@
     "role_text": "fræðslunefnd",
     "key": "n:jon magnusson (útv.)",
     "name": "Jón Magnússon",
-    "callsign": null
-   },
-   {
-    "role": "annað",
-    "role_text": "fræðslunefnd",
-    "key": "n:magnus magnusson (útv.)",
-    "name": "Magnús Magnússon",
     "callsign": null
    },
    {
@@ -10072,13 +10072,6 @@
     "callsign": "TF3MH"
    },
    {
-    "role": "stöðvarstjóri",
-    "role_text": null,
-    "key": "TF3DC",
-    "name": "Óskar Sverrisson",
-    "callsign": "TF3DC"
-   },
-   {
     "role": "prófnefnd",
     "role_text": null,
     "key": "TF3DX",
@@ -10112,6 +10105,13 @@
     "key": "TF3JA",
     "name": "Jón Þóroddur Jónsson",
     "callsign": "TF3JA"
+   },
+   {
+    "role": "annað",
+    "role_text": "sá um að halda stöð félagsins í loftinu (ekki formlega skipaður stöðvarstjóri)",
+    "key": "TF3DC",
+    "name": "Óskar Sverrisson",
+    "callsign": "TF3DC"
    },
    {
     "role": "annað",
@@ -10219,13 +10219,6 @@
     "key": "TF3MH",
     "name": "Mathías Hagvaag",
     "callsign": "TF3MH"
-   },
-   {
-    "role": "stöðvarstjóri",
-    "role_text": null,
-    "key": "TF3DC",
-    "name": "Óskar Sverrisson",
-    "callsign": "TF3DC"
    },
    {
     "role": "VHF-stjóri",
@@ -10345,6 +10338,13 @@
     "key": "TF3YH",
     "name": "Yngvi Harðarson",
     "callsign": "TF3YH"
+   },
+   {
+    "role": "annað",
+    "role_text": "sá um að halda stöð félagsins í loftinu (ekki formlega skipaður stöðvarstjóri)",
+    "key": "TF3DC",
+    "name": "Óskar Sverrisson",
+    "callsign": "TF3DC"
    },
    {
     "role": "annað",
@@ -18674,8 +18674,8 @@
      ]
     },
     {
-     "role": "stöðvarstjóri",
-     "role_text": "sá um að halda stöð félagsins í loftinu",
+     "role": "annað",
+     "role_text": "sá um að halda stöð félagsins í loftinu (ekki formlega skipaður stöðvarstjóri)",
      "from": 2017,
      "to": 2018,
      "sources": [
@@ -36478,6 +36478,27 @@
     }
    ]
   },
+  "TF7MC": {
+   "names": [
+    "Magnús Magnússon"
+   ],
+   "callsign": "TF7MC",
+   "terms": [
+    {
+     "role": "annað",
+     "role_text": "fræðslunefnd",
+     "from": 1946,
+     "to": 1946,
+     "sources": [
+      {
+       "issue": "1947-u10-01",
+       "page": 10,
+       "source": "aðalfundur"
+      }
+     ]
+    }
+   ]
+  },
   "TF8KD": {
    "names": [
     "Kristinn Daníelsson",
@@ -37685,27 +37706,6 @@
     {
      "role": "meðstjórnandi",
      "role_text": "meðstjórnandi (kosinn til eins árs)",
-     "from": 1946,
-     "to": 1946,
-     "sources": [
-      {
-       "issue": "1947-u10-01",
-       "page": 10,
-       "source": "aðalfundur"
-      }
-     ]
-    }
-   ]
-  },
-  "n:magnus magnusson (útv.)": {
-   "names": [
-    "Magnús Magnússon"
-   ],
-   "callsign": null,
-   "terms": [
-    {
-     "role": "annað",
-     "role_text": "fræðslunefnd",
      "from": 1946,
      "to": 1946,
      "sources": [

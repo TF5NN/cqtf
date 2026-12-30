@@ -275,7 +275,7 @@
  "authors": [{"name": "Georg Magnússon", "callsign": "TF2LL", "role": "höfundur"}],
  "mentioned": [{"name": "Fred Lloyd", "callsign": "AA7BQ"}, {"name": "Rusty Carruth", "callsign": "N7IKQ"}, {"name": "Woodrow Smith", "callsign": "W6BCX"}, {"name": null, "callsign": "K9AY"}],
  "callsigns": ["TF2LL", "AA7BQ", "N7IKQ", "W6BCX", "K9AY"], "tags": ["QRZ.COM", "40 m", "ARRL DX", "keppni", "loftnet", "sendiviðtæki", "magnari", "SSB"],
- "pdf_page_start": 36, "pdf_page_end": 41, "printed_page_start": 36, "confidence": "high", "notes": "Með fylgja töflur um uppflettingar (bls. 37), aldur og loftnet (bls. 38) og magnara og sendiviðtæki (bls. 40). Lýst er m.a. Bobtail Curtain, Four Square og K9AY móttökulykkju."},
+ "pdf_page_start": 36, "pdf_page_end": 41, "printed_page_start": 36, "confidence": "high", "notes": "Með fylgja töflur um uppflettingar (bls. 37), aldur og loftnet (bls. 38) og magnara og sendiviðtæki (bls. 40). Lýst er m.a. Bobtail Curtain, Four Square og K9AY móttökulykkju. Staðfest af TF3JB 30.12.2026 (V-1372): RF-KIT gleymdist í töflunni yfir magnara."},
 {"title": "Bókahorn ÍRA: Grounding and Bonding for the Radio Amateur", "title_inferred": false, "type": "tækni",
  "summary": "Umsögn um 2. útgáfu bókar H. Ward Silver, N0AX um jarð- og samtengingar, útgefna af ARRL 2023, 190 blaðsíður. Bókin fjallar um rafmagnsöryggi, eldingavarnir og RF truflanir. Bent er á að þar vanti efni um hleðslu vírloftneta í éljaveðri. TF3TB gaf ÍRA eintak á aðalfundi 2024.",
  "authors": [{"name": "Sæmundur E. Þorsteinsson", "callsign": "TF3UA", "role": "höfundur"}],

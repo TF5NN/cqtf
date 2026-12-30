@@ -367,7 +367,7 @@
       "pdf_page_end": 8,
       "printed_page_start": 7,
       "confidence": "high",
-      "notes": "Liðir 9 og 10.a–10.e í pistlinum „Frá formanni“."
+      "notes": "Liðir 9 og 10.a–10.e í pistlinum „Frá formanni“. Staðfest af TF3JB 30.12.2026 (V-554): Markus-stólarnir voru keyptir 18. ágúst og fluttir í Skeljanes 19. ágúst; ljósritunarvélin var flutt úr kjallaranum 7. ágúst og tengd daginn eftir."
     },
     {
       "title": "Fréttir af endurvörpum í metrabylgjusviðinu",
@@ -435,14 +435,21 @@
       "type": "tækni",
       "summary": "TF3CY segir frá EME-samböndum sínum á 6 m sumarið 2010 með JT65A: heimasmíðað 10 stika Yagi-loftnet á 15,5 m bómu, sambönd við W7GJ og W1JJ frá Gróttu og síðar við ZL3NW á Nýja-Sjálandi frá Hliðsnesi með 600 W. Hann lýsir áhrifum sporadic-E og Faraday-snúnings og boðar fyrirlestur 28. október.",
       "authors": [{"name": "Benedikt Sveinsson", "callsign": "TF3CY", "role": "höfundur"}],
-      "mentioned": [{"name": "Lance Collister", "callsign": "W7GJ"}, {"name": "Ljubisa", "callsign": "YU7EF"}, {"name": "Guðmundur Sveinsson", "callsign": "TF3SG"}, {"name": "Sveinn Guðmundsson", "callsign": "TF3T"}, {"name": "John Manus", "callsign": "W1JJ"}, {"name": null, "callsign": "W1GJ"}, {"name": "Rob", "callsign": "ZL3NW"}],
-      "callsigns": ["TF3CY", "W7GJ", "YU7EF", "TF3SG", "TF3T", "W1JJ", "W1GJ", "ZL3NW"],
+      "mentioned": [
+        {"name": "Lance Collister", "callsign": "W7GJ"},
+        {"name": "Ljubisa", "callsign": "YU7EF"},
+        {"name": "Guðmundur Sveinsson", "callsign": "TF3SG"},
+        {"name": "Sveinn Guðmundsson", "callsign": "TF3T"},
+        {"name": "John Manus", "callsign": "W1JJ"},
+        {"name": "Rob", "callsign": "ZL3NW"}
+      ],
+      "callsigns": ["TF3CY", "W7GJ", "YU7EF", "TF3SG", "TF3T", "W1JJ", "ZL3NW"],
       "tags": ["EME", "6 m", "50 MHz", "JT65A", "Yagi", "smíði"],
       "pdf_page_start": 11,
       "pdf_page_end": 11,
       "printed_page_start": 11,
       "confidence": "high",
-      "notes": "Hönnuður loftnetsins er hér nefndur „Pop, YU7EF“; nafnið Ljubisa er úr bls. 4. Nafn W1JJ (John Manus) er úr bls. 4."
+      "notes": "Hönnuður loftnetsins er hér nefndur „Pop, YU7EF“; nafnið Ljubisa er úr bls. 4. Nafn W1JJ (John Manus) er úr bls. 4. Staðfest af TF3JB 30.12.2026 (V-558): „W1GJ“ er prentvilla fyrir W7GJ."
     },
     {
       "title": "TF útileikarnir 2010",
