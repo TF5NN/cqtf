@@ -7,6 +7,9 @@ club's column in Útvarpstíðindi 1946–1947 (the precursor of CQ TF) are incl
 "pub": "Útvarpstíðindi", the printed page and a link to the page on Tímarit.is (CQ TF citations: "pub": "CQ TF"). idord.py loads it
 with `import-cqtf` as the collection CQTF (see build.sh there).
 
+Verdicts of the check pass (data/term_check.json, scripts/termcheck.py) are applied here: a settled word loses its flag,
+gets the checked meaning first, and "checked" says on what basis. Words judged not to belong or still unknown stay flagged.
+
 Run by scripts/nightly.py after each night (the user asked on 2026-12-17 that each night's progress be saved to
 the repo). Commits only when the file changed.   Options:  --no-push   --no-commit
 """
@@ -18,6 +21,7 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 IDORD = Path.home() / "Work/idord"
 OUT = IDORD / "raw/cqtf/cqtf-ordfaeri.jsonl"
+VERDICTS = R / "data/term_check.json"
 AUTHOR = ["-c", "user.name=TF5NN", "-c", "user.email=TF5NN@users.noreply.github.com"]
 
 
@@ -45,7 +49,7 @@ def collect():
             return None
         for w in d["terms"]:
             g = groups.setdefault(fold(w["term"]), {"forms": Counter(), "kinds": Counter(), "variants": [],
-                                                    "en": [], "meanings": [], "cites": [], "check": False})
+                                                    "en": [], "meanings": [], "cites": [], "check": False, "flagged": {}})
             g["forms"][w["term"].strip()] += 1
             g["kinds"][w["kind"]] += 1
             for k in ("variants", "en"):
@@ -53,6 +57,8 @@ def collect():
                     if x.strip() and x.strip().lower() not in (y.lower() for y in g[k]):
                         g[k].append(x.strip())
             g["check"] = g["check"] or bool(w.get("check"))
+            if w.get("check"):
+                g["flagged"].setdefault(f"{d['issue']} p{w['page']}", set()).add(w["meaning"].strip())
             if w["meaning"].strip() and w["meaning"].strip() not in g["meanings"]:
                 g["meanings"].append(w["meaning"].strip())
             if ut:   # pages are printed page numbers; Tímarit.is page ids run on within a volume
@@ -63,6 +69,7 @@ def collect():
                                "printed_page": w["page"] if ut else printed(w["page"]), "label": meta["label"], "url": url,
                                "pub": "Útvarpstíðindi" if ut else "CQ TF", "quote": w["quote"].strip()})
     rows = []
+    verdicts = json.load(open(VERDICTS)) if VERDICTS.exists() else {}
     for key, g in groups.items():
         term = g["forms"].most_common(1)[0][0]
         cites = sorted(g["cites"], key=lambda c: (c["year"], c["issue"], c["page"]))
@@ -71,8 +78,23 @@ def collect():
                      "variants": list(dict.fromkeys(variants)), "en": g["en"], "meanings": g["meanings"],
                      "first_year": cites[0]["year"], "last_year": cites[-1]["year"],
                      "issues": len({c["issue"] for c in cites}), "check": g["check"], "citations": cites})
+        if key in verdicts:
+            apply_verdict(rows[-1], verdicts[key], g["flagged"])
     rows.sort(key=lambda r: r["id"])
     return rows, files
+
+
+def apply_verdict(row, v, flagged):
+    """Put one verdict of the check pass on a word. Flagged entries collected after the check keep the flag."""
+    if v["verdict"] in ("staðfest", "leiðrétt"):
+        row["check"] = not set(flagged) <= set(v["flagged"])
+        doubtful = {m for where, ms in flagged.items() if where in v["flagged"] for m in ms}
+        row["meanings"] = [v["meaning"]] + [m for m in row["meanings"] if m != v["meaning"] and m not in doubtful]
+        row["en"] = v["en"] + [x for x in row["en"] if x.lower() not in (y.lower() for y in v["en"])]
+        if v["term"] and v["term"] != row["term"]:
+            row["variants"] = [row["term"]] + [x for x in row["variants"] if x != v["term"]]
+            row["term"] = v["term"]
+    row["checked"] = {"verdict": v["verdict"], "by": "AI, óstaðfest af ÍRA", "date": v["date"], "basis": v["basis"], "note": v["note"]}
 
 
 def git(*a, check=True):

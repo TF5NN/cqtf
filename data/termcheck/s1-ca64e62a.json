@@ -1,0 +1,9 @@
+{"results": [
+ {"id": "yfirsveifla", "verdict": "staðfest", "term": "", "en": ["harmonic", "overtone"],
+  "meaning": "Sveifla eða merki á heilu margfeldi grunntíðni; í útsendingu yfirleitt óæskileg og getur valdið truflunum.",
+  "basis": [{"type": "cqtf", "ref": "1979-d15-01 p15", "quote": "Yfirsveiflur af 3.5 MHz eru:"},
+            {"type": "cqtf", "ref": "2003-c21-02 p5", "quote": "háa spennu með truflunum, yfirsveiflum"},
+            {"type": "cqtf", "ref": "1985-c4-03 p2", "quote": "Yfirsveiflur skulu dempaðar"},
+            {"type": "idord", "ref": "RAFT: yfirsveifla", "quote": ""}],
+  "note": ""}
+]}

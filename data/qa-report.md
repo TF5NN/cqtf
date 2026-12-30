@@ -1,6 +1,6 @@
 # QA report – CQ TF index
 
-Generated 2026-12-27T04:20Z
+Generated 2026-12-30T12:34Z
 
 - Issues done: 188 / 188
 - Articles: 4109
@@ -217,16 +217,16 @@ Generated 2026-12-27T04:20Z
 
 - 1953 formaður: Ásgeir Magnússon / Árni Egilsson
 - 1976 formaður: Jón Þóroddur Jónsson / Kristján Benediktsson
-- 1978 gjaldkeri: Björgúlfur Bachmann / Sæmundur E. Þorsteinsson
 - 1978 formaður: Axel Sölvason / Jón Þóroddur Jónsson
+- 1978 gjaldkeri: Björgúlfur Bachmann / Sæmundur E. Þorsteinsson
 - 1979 formaður: Axel Sölvason / Kristján Benediktsson
-- 1980 gjaldkeri: Helgi V. Karlsson / Gísli G. Ófeigsson
 - 1980 ritari: Sigurður R. Jakobsson / Jónas Bjarnason
 - 1980 varaformaður: Sigurður R. Jakobsson / Jónas Bjarnason
-- 1981 gjaldkeri: Helgi V. Karlsson / Yngvi Harðarson
+- 1980 gjaldkeri: Helgi V. Karlsson / Gísli G. Ófeigsson
 - 1981 varaformaður: Sigurður R. Jakobsson / Helgi V. Karlsson
-- 1983 gjaldkeri: Ómar Frits Erikson / Óskar Sverrisson
+- 1981 gjaldkeri: Helgi V. Karlsson / Yngvi Harðarson
 - 1983 varaformaður: Guðjón Einarsson / Steingrímur Sigfússon
+- 1983 gjaldkeri: Ómar Frits Erikson / Óskar Sverrisson
 - 1991 formaður: Bjarni Sverrisson / Kristján Benediktsson
 - 1995 formaður: Kjartan H. Bjarnason / Sæmundur E. Þorsteinsson
 - 1996 formaður: Haraldur Þórðarson / Sveinn Guðmundsson
@@ -236,8 +236,8 @@ Generated 2026-12-27T04:20Z
 - 1998 ritari: Ársæll Óskarsson / Vilhjálmur Í. Sigurjónsson
 - 1998 varaformaður: Heimir S. Jónsson / Sveinbjörn Jónsson
 - 2000 varaformaður: Bjarni Sverrisson / Heimir S. Jónsson
-- 2001 gjaldkeri: Ársæll Óskarsson / Guðjón H. Egilsson
 - 2001 varaformaður: Bjarni Sverrisson / Sveinbjörn Jónsson
+- 2001 gjaldkeri: Ársæll Óskarsson / Guðjón H. Egilsson
 - 2003 ritari: Benedikt Guðnason / Vilhjálmur Í. Sigurjónsson
 - 2004 ritari: Bjarni Sverrisson / Benedikt Guðnason
 - 2004 varaformaður: Þór Þórisson / Sveinbjörn Jónsson
@@ -247,17 +247,17 @@ Generated 2026-12-27T04:20Z
 - 2007 ritari: Georg Magnússon / Hrafnkell Eiríksson
 - 2008 ritari: Georg Magnússon / Guðmundur Löve
 - 2008 varaformaður: Þór Þórisson / Guðmundur Sveinsson
-- 2009 gjaldkeri: Ársæll Óskarsson / Erling Guðnason
 - 2009 formaður: Hrafnkell Eiríksson / Jónas Bjarnason
-- 2010 gjaldkeri: Erling Guðnason / Gísli G. Ófeigsson
+- 2009 gjaldkeri: Ársæll Óskarsson / Erling Guðnason
 - 2010 ritari: Guðmundur Löve / Sæmundur E. Þorsteinsson
 - 2010 varaformaður: Erling Guðnason / Guðmundur Sveinsson
+- 2010 gjaldkeri: Erling Guðnason / Gísli G. Ófeigsson
 - 2011 varaformaður: Kjartan H. Bjarnason / Erling Guðnason
-- 2012 gjaldkeri: Kjartan H. Bjarnason / Gísli G. Ófeigsson
 - 2012 varaformaður: Andrés Þórarinsson / Kjartan H. Bjarnason
-- 2013 gjaldkeri: Kjartan H. Bjarnason / Benedikt Sveinsson / Guðmundur Sveinsson
+- 2012 gjaldkeri: Kjartan H. Bjarnason / Gísli G. Ófeigsson
 - 2013 formaður: Jónas Bjarnason / Guðmundur Sveinsson
 - 2013 ritari: Sigurbjörn Þór Bjarnason / Sæmundur E. Þorsteinsson
+- 2013 gjaldkeri: Kjartan H. Bjarnason / Benedikt Sveinsson / Guðmundur Sveinsson
 - 2014 formaður: Haraldur Þórðarson / Guðmundur Sveinsson
 - 2015 formaður: Haraldur Þórðarson / Jón Þóroddur Jónsson
 - 2018 formaður: Jón Þóroddur Jónsson / Jónas Bjarnason

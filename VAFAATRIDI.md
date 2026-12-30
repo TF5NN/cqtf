@@ -2,7 +2,7 @@
 
 Hér er haldið utan um það sem kom upp við skráningu blaðanna og þarf að skoða: ólæsilegar síður, ósamræmi í blöðunum, ágiskanir um höfunda eða kallmerki, og leiðréttingar sem voru gerðar. Hvert atriði hefur fast auðkenni (t.d. **V-012**) sem breytist aldrei. Vísið í það þegar svarað er, t.d. „V-012: rétt kallmerki er TF3ATT“.
 
-Uppfært 2026-12-27. **79** atriði þarfnast upplýsinga, **0** koma úr samanburði milli blaða, **0** eru líklega nýr leyfisflokkur, **2** leiðréttingar bíða staðfestingar og **1577** eru afgreidd.
+Uppfært 2026-12-30. **79** atriði þarfnast upplýsinga, **0** koma úr samanburði milli blaða, **0** eru líklega nýr leyfisflokkur, **2** leiðréttingar bíða staðfestingar og **1577** eru afgreidd.
 
 Hlekkirnir opna PDF-skjalið á vef ÍRA á réttri síðu.
 

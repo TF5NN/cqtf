@@ -1,6 +1,8 @@
 {
   "_help": "Settings for scripts/nightly.py, read at the start of each run. max_cost_usd = how much work per night, measured in API-equivalent dollars as reported by Claude Code (last night's 39 minutes = ~$18). No new unit starts once tonight's total plus an average unit would pass it. max_hours = time cap. skip_dates = nights to skip (YYYY-MM-DD of the run's start).",
   "max_cost_usd": 11,
+  "term_check": true,
+  "term_check_steps": [1, 2],
   "max_hours": 4.75,
   "skip_dates": []
 }

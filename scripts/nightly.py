@@ -14,6 +14,8 @@ pages (the index and the questions page) through scripts/publish.py, but only wh
 vocabulary (`terms`) to the idord repository (scripts/idord_sync.py: commit + push, only when it changed).
 When the queue is done, the rest of the budget goes to the vocabulary backfill (the user's go-ahead 2026-12-25): word
 lists for the older files without `terms`, Opus up to 1989 and Sonnet from 1990 (scripts/vocab.py, VOCAB_BRIEF.md).
+After that comes the check pass over the flagged words (scripts/termcheck.py, CHECK_BRIEF.md), only when nightly.json has
+"term_check": true ("term_check_steps": which of the steps 1–3 to run; default all).
 Everything goes to logs/nightly-YYYY-MM-DD.log.
 
 Options:  --max-units N   (for testing)    --dry-run   (print what would run)
@@ -24,7 +26,7 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(R / "scripts"))
-import vocab
+import termcheck, vocab
 
 CLAUDE = "/home/tf5nn/.local/state/omarchy/agent-accounts/bin/claude"
 MODEL = "claude-opus-5-6"
@@ -115,7 +117,13 @@ def main():
     if vb or skipped:
         log(f"vocabulary: {len(vocab.lacking())} files left, {len(vb)} calls"
             + (f"; SKIPPED after {vocab.MAX_TRIES} failed tries: {', '.join(skipped)}" if skipped else ""))
-    work = [("bf", b) for b in batches] + [("unit", u) for u in todo] + [("vocab", b) for b in vb]
+    ck = []
+    if cfg.get("term_check"):
+        ck, skipped = termcheck.batches(cfg.get("term_check_steps", [1, 2, 3]))
+        log(f"check pass: {sum(len(j['ids']) for j in ck)} words left in {len(ck)} calls"
+            + (f"; SKIPPED after {termcheck.MAX_TRIES} failed tries: {', '.join(skipped)}" if skipped else ""))
+    work = ([("bf", b) for b in batches] + [("unit", u) for u in todo] + [("vocab", b) for b in vb]
+            + [("check", j) for j in ck])
     for kind, u in work:
         if done_units >= max_units:
             log("max-units reached, stopping"); break
@@ -137,6 +145,12 @@ def main():
             log(f"vocabulary ({u['model']}): " + ", ".join(f"{j['base']} p{j['pages'][0]}-{j['pages'][1]}" for j in need))
             remaining = lambda: [j for j in need if not vocab.ready(j)]
             targets = None
+        elif kind == "check":
+            need = [u]
+            prompt = termcheck.prompt(u)
+            log(f"check pass step {u['step']} ({u['model']}): {len(u['ids'])} words, {u['name']}")
+            remaining = lambda: [j for j in need if not termcheck.ready(j)]
+            targets = None
         else:
             need = missing(u)
             prompt = subprocess.run([sys.executable, str(R / "scripts/unit_prompt.py"), str(u["unit"])],
@@ -150,6 +164,9 @@ def main():
         model, allowed, mode = MODEL, ALLOWED, "acceptEdits"
         if kind == "vocab":
             model, allowed, mode = u["model"], VOCAB_ALLOWED, "dontAsk"
+        elif kind == "check":
+            model, allowed, mode = u["model"], termcheck.allowed(u["step"]), "dontAsk"
+        if kind in ("vocab", "check"):
             before = articles_state()
         t0 = time.time()
         try:
@@ -174,9 +191,9 @@ def main():
             result, usage = (out or "")[-2000:], {}
         still = remaining()
         ok_files = len(need) - len(still)
-        if kind == "vocab" and articles_state() != before:
-            log("  STOP: the vocabulary call changed data/articles, nothing was merged; look at this by hand"); break
-        vfiles = [] if kind == "vocab" else targets if targets else [R / "data/articles" / fname(it) for it in need if it not in still]
+        if kind in ("vocab", "check") and articles_state() != before:
+            log(f"  STOP: the {kind} call changed data/articles, nothing was merged; look at this by hand"); break
+        vfiles = [] if kind in ("vocab", "check") else targets if targets else [R / "data/articles" / fname(it) for it in need if it not in still]
         val = subprocess.run([sys.executable, str(R / "scripts/validate.py")] + [str(f) for f in vfiles],
                              capture_output=True, text=True).stdout if vfiles and ok_files else ""
         bad = [l for l in val.splitlines() if "ERROR" in l]
@@ -193,6 +210,8 @@ def main():
         if kind == "vocab":
             for line in vocab.merge_ready():
                 log(f"  {line}")
+        if kind == "check" and not still:
+            log(f"  {termcheck.merge(u)}")
         done_units += 1
         if cost:
             spent += cost; costs.append(cost)
@@ -201,6 +220,8 @@ def main():
                 log("usage limit reached (or API refused), stopping for tonight"); break
             if kind == "vocab":
                 vocab.failed(still)
+            if kind == "check":
+                termcheck.failed(u)
             fails += 1
             if fails >= 2:
                 log("two units in a row did not finish, stopping to be safe"); break

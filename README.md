@@ -136,3 +136,20 @@ the page text) and adds them to the article file as `terms`; a quote that is not
 A job that fails three times is skipped and named in the log (`data/vocab/tries.json`).
 
     python3 scripts/vocab.py status     # what is left
+
+## Check pass over the flagged words (built 2026-12-29)
+
+Words collected with `"check": true` are settled with evidence by `scripts/termcheck.py` (the model's instructions:
+`CHECK_BRIEF.md`). Step 1 compares a flagged entry with unflagged entries of the same word (Sonnet), step 2 uses every
+use in CQ TF and the idord collections (Opus), step 3 is web research (Opus). The model only writes result files in
+`data/termcheck/`; the script checks every quote and collects the verdicts in `data/term_check.json`. A verdict whose
+quotes cannot be found falls back to `óvíst`. Article files are never changed; `idord_sync.py` applies the verdicts to
+the exported word list (delete `data/term_check.json` to undo everything). Verdicts are AI work, not confirmed by ÍRA.
+
+It is OFF until `nightly.json` has `"term_check": true`; `"term_check_steps": [1, 2]` limits the steps.
+
+    python3 scripts/termcheck.py status     # what is left
+
+The pass finished 2026-12-30 (1,284 words). `python3 scripts/word_lists.py` writes two lists from it: `word-review/index.html`
+(the 120 unknown words as a page the club can answer, fixed numbers O-001 …) and `ORD-SEM-EIGA-EKKI-VID.md` (the 89 words
+judged not to belong). Neither is published automatically.
